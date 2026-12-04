@@ -6,21 +6,34 @@
     query: "",
     category: "ALL",
     field: "ALL",
-    university: "ALL",
-    broadTag: "",
-    specificTag: "",
+    universities: new Set(),
+    broadTags: new Set(),
+    specificTags: new Set(),
+    tagMatchMode: "ANY", // "ANY" or "ALL"
     onlyWithPapers: false,
     sortBy: "papers",
     visibleCount: 36,
   };
 
-  // Pre-build search index string per person for instant filtering
+  // Pre-build search index and tag sets per person for instant filtering
   const INDEXED = DATA.map((item, idx) => {
+    const allBroad = new Set(item.bt || []);
+    const allSpecific = new Set(item.st || []);
     const paperText = (item.p || [])
-      .map((pp) => `${pp.t || ""} ${pp.a || ""} ${(pp.b || []).join(" ")} ${(pp.s || []).join(" ")}`)
+      .map((pp) => {
+        (pp.b || []).forEach((t) => allBroad.add(t));
+        (pp.s || []).forEach((t) => allSpecific.add(t));
+        return `${pp.t || ""} ${pp.a || ""} ${(pp.b || []).join(" ")} ${(pp.s || []).join(" ")}`;
+      })
       .join(" ");
     const blob = `${item.n} ${item.u} ${item.f} ${item.c} ${item.r} ${item.sp} ${(item.bt || []).join(" ")} ${(item.st || []).join(" ")} ${paperText}`.toLowerCase();
-    return { ...item, _idx: idx, _blob: blob };
+    return {
+      ...item,
+      _idx: idx,
+      _blob: blob,
+      _broadSet: allBroad,
+      _specSet: allSpecific,
+    };
   });
 
   // Elements
@@ -30,11 +43,8 @@
   const elLoadMoreWrap = document.getElementById("load-more-wrap");
   const elLoadMoreBtn = document.getElementById("btn-load-more");
   const elSearch = document.getElementById("search-input");
-  const elUniSelect = document.getElementById("university-select");
-  const elSpecificInput = document.getElementById("specific-tag-input");
   const elOnlyPapers = document.getElementById("only-papers-checkbox");
   const elSort = document.getElementById("sort-select");
-  const elTopicCloud = document.getElementById("broad-tag-cloud");
   const elReset = document.getElementById("btn-reset-filters");
   const elHeaderStats = document.getElementById("header-stats");
 
@@ -54,6 +64,153 @@
       .replace(/"/g, "&quot;");
   }
 
+  // Reusable Searchable Multi-Select Dropdown
+  const openDropdowns = new Set();
+
+  function createMultiSelect({ containerId, placeholder, pluralLabel, searchPlaceholder, options, selectedSet, onChange }) {
+    const wrap = document.getElementById(containerId);
+    let filterText = "";
+
+    wrap.innerHTML = `
+      <button type="button" class="ms-trigger" aria-haspopup="listbox" aria-expanded="false">
+        <span class="ms-trigger-text">${esc(placeholder)}</span>
+        <svg class="ms-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </button>
+      <div class="ms-menu" role="listbox" aria-multiselectable="true">
+        <div class="ms-search-box">
+          <input type="text" class="ms-search-input" placeholder="${esc(searchPlaceholder)}" autocomplete="off" />
+          <button type="button" class="ms-clear-btn">Clear</button>
+        </div>
+        <div class="ms-options"></div>
+      </div>
+    `;
+
+    const trigger = wrap.querySelector(".ms-trigger");
+    const triggerText = wrap.querySelector(".ms-trigger-text");
+    const searchInput = wrap.querySelector(".ms-search-input");
+    const clearBtn = wrap.querySelector(".ms-clear-btn");
+    const optionsEl = wrap.querySelector(".ms-options");
+
+    function updateTriggerLabel() {
+      const n = selectedSet.size;
+      if (n === 0) {
+        triggerText.textContent = placeholder;
+        triggerText.classList.remove("has-selection");
+      } else if (n === 1) {
+        triggerText.textContent = Array.from(selectedSet)[0];
+        triggerText.classList.add("has-selection");
+      } else {
+        triggerText.textContent = `${n} ${pluralLabel} selected`;
+        triggerText.classList.add("has-selection");
+      }
+    }
+
+    function renderOptions() {
+      const q = filterText.trim().toLowerCase();
+      // Show selected items first, then filtered options (cap DOM at 150 for huge specific-tag lists)
+      const matched = options.filter(([val]) => !q || val.toLowerCase().includes(q));
+      const sorted = matched.sort((a, b) => {
+        const as = selectedSet.has(a[0]) ? 0 : 1;
+        const bs = selectedSet.has(b[0]) ? 0 : 1;
+        if (as !== bs) return as - bs;
+        return b[1] - a[1] || a[0].localeCompare(b[0]);
+      });
+      const shown = sorted.slice(0, 150);
+
+      if (shown.length === 0) {
+        optionsEl.innerHTML = `<div class="ms-empty">No matching options</div>`;
+        return;
+      }
+
+      optionsEl.innerHTML = shown
+        .map(([val, count]) => {
+          const checked = selectedSet.has(val) ? "checked" : "";
+          return `
+            <label class="ms-option" title="${esc(val)}">
+              <input type="checkbox" value="${esc(val)}" ${checked} />
+              <span class="ms-option-label">${esc(val)}</span>
+              <span class="ms-option-count">${count}</span>
+            </label>
+          `;
+        })
+        .join("");
+
+      if (sorted.length > 150) {
+        optionsEl.insertAdjacentHTML(
+          "beforeend",
+          `<div class="ms-empty">Type to search ${(sorted.length - 150).toLocaleString()} more...</div>`
+        );
+      }
+    }
+
+    function close() {
+      wrap.classList.remove("open");
+      trigger.setAttribute("aria-expanded", "false");
+      openDropdowns.delete(api);
+    }
+
+    function open() {
+      openDropdowns.forEach((other) => {
+        if (other !== api) other.close();
+      });
+      wrap.classList.add("open");
+      trigger.setAttribute("aria-expanded", "true");
+      openDropdowns.add(api);
+      renderOptions();
+      searchInput.focus();
+    }
+
+    trigger.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (wrap.classList.contains("open")) close();
+      else open();
+    });
+
+    wrap.addEventListener("click", (e) => e.stopPropagation());
+
+    searchInput.addEventListener("input", () => {
+      filterText = searchInput.value;
+      renderOptions();
+    });
+
+    clearBtn.addEventListener("click", () => {
+      selectedSet.clear();
+      filterText = "";
+      searchInput.value = "";
+      updateTriggerLabel();
+      renderOptions();
+      onChange();
+    });
+
+    optionsEl.addEventListener("change", (e) => {
+      const cb = e.target;
+      if (cb.type !== "checkbox") return;
+      if (cb.checked) selectedSet.add(cb.value);
+      else selectedSet.delete(cb.value);
+      updateTriggerLabel();
+      onChange();
+    });
+
+    const api = {
+      refresh() {
+        updateTriggerLabel();
+        if (wrap.classList.contains("open")) renderOptions();
+      },
+      close,
+    };
+
+    updateTriggerLabel();
+    return api;
+  }
+
+  document.addEventListener("click", () => {
+    openDropdowns.forEach((dd) => dd.close());
+  });
+
+  let msUni, msBroad, msSpecific;
+
   function initMetadata() {
     const totalPeople = INDEXED.length;
     const totalPhds = INDEXED.filter((x) => x.c === "PhD").length;
@@ -61,55 +218,87 @@
     elHeaderStats.innerHTML = `
       <span><strong>${totalPeople.toLocaleString()}</strong> Profiles</span>
       <span><strong>${totalPhds.toLocaleString()}</strong> PhD Students</span>
-      <span><strong>${totalPapers.toLocaleString()}</strong> Tagged Papers</span>
+      <span><strong>${totalPapers.toLocaleString()}</strong> Papers</span>
     `;
 
-    // Populate University dropdown
+    // Counts for Universities, Broad Tags, Specific Tags
     const uniCounts = {};
+    const broadCounts = {};
+    const specCounts = {};
+
     INDEXED.forEach((x) => {
       uniCounts[x.u] = (uniCounts[x.u] || 0) + 1;
-    });
-    Object.keys(uniCounts)
-      .sort()
-      .forEach((u) => {
-        const opt = document.createElement("option");
-        opt.value = u;
-        opt.textContent = `${u} (${uniCounts[u]})`;
-        elUniSelect.appendChild(opt);
+      x._broadSet.forEach((t) => {
+        broadCounts[t] = (broadCounts[t] || 0) + 1;
       });
+      x._specSet.forEach((t) => {
+        specCounts[t] = (specCounts[t] || 0) + 1;
+      });
+    });
 
-    // Populate Broad Topic Tags cloud
-    const tagCounts = {};
-    INDEXED.forEach((x) => {
-      (x.bt || []).forEach((t) => {
-        tagCounts[t] = (tagCounts[t] || 0) + 1;
-      });
+    const uniOpts = Object.entries(uniCounts).sort((a, b) => a[0].localeCompare(b[0]));
+    const broadOpts = Object.entries(broadCounts).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+    const specOpts = Object.entries(specCounts).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+
+    msUni = createMultiSelect({
+      containerId: "ms-university",
+      placeholder: "All 12 Irish Universities",
+      pluralLabel: "universities",
+      searchPlaceholder: "Filter universities...",
+      options: uniOpts,
+      selectedSet: state.universities,
+      onChange: () => {
+        state.visibleCount = 36;
+        render();
+      },
     });
-    const topTags = Object.entries(tagCounts).sort((a, b) => b[1] - a[1]);
-    elTopicCloud.innerHTML = topTags
-      .map(
-        ([t, c]) =>
-          `<button type="button" class="topic-chip" data-broad="${esc(t)}">${esc(t)} (${c})</button>`
-      )
-      .join("");
+
+    msBroad = createMultiSelect({
+      containerId: "ms-broad",
+      placeholder: "Any broad topic",
+      pluralLabel: "broad topics",
+      searchPlaceholder: "Search broad topics...",
+      options: broadOpts,
+      selectedSet: state.broadTags,
+      onChange: () => {
+        state.visibleCount = 36;
+        render();
+      },
+    });
+
+    msSpecific = createMultiSelect({
+      containerId: "ms-specific",
+      placeholder: "Any specific tag",
+      pluralLabel: "specific tags",
+      searchPlaceholder: "Search specific paper tags...",
+      options: specOpts,
+      selectedSet: state.specificTags,
+      onChange: () => {
+        state.visibleCount = 36;
+        render();
+      },
+    });
+  }
+
+  function matchesTagSet(itemSet, selectedSet, mode) {
+    if (selectedSet.size === 0) return true;
+    const arr = Array.from(selectedSet);
+    if (mode === "ALL") {
+      return arr.every((t) => itemSet.has(t));
+    }
+    return arr.some((t) => itemSet.has(t));
   }
 
   function getFiltered() {
     const q = state.query.trim().toLowerCase();
-    const specQ = state.specificTag.trim().toLowerCase();
 
     let list = INDEXED.filter((x) => {
       if (state.category !== "ALL" && x.c !== state.category) return false;
       if (state.field !== "ALL" && x.f !== state.field) return false;
-      if (state.university !== "ALL" && x.u !== state.university) return false;
+      if (state.universities.size > 0 && !state.universities.has(x.u)) return false;
       if (state.onlyWithPapers && !(x.pc > 0)) return false;
-      if (state.broadTag && !(x.bt || []).includes(state.broadTag)) return false;
-      if (specQ) {
-        const hasSpec =
-          (x.st || []).some((t) => t.toLowerCase().includes(specQ)) ||
-          (x.p || []).some((pp) => (pp.s || []).some((t) => t.toLowerCase().includes(specQ)));
-        if (!hasSpec) return false;
-      }
+      if (!matchesTagSet(x._broadSet, state.broadTags, state.tagMatchMode)) return false;
+      if (!matchesTagSet(x._specSet, state.specificTags, state.tagMatchMode)) return false;
       if (q) {
         const terms = q.split(/\s+/).filter(Boolean);
         for (const term of terms) {
@@ -133,10 +322,50 @@
     const pills = [];
     if (state.category !== "ALL") pills.push({ label: `Role: ${state.category}`, clear: () => setCategory("ALL") });
     if (state.field !== "ALL") pills.push({ label: `Field: ${state.field}`, clear: () => setField("ALL") });
-    if (state.university !== "ALL") pills.push({ label: state.university, clear: () => { state.university = "ALL"; elUniSelect.value = "ALL"; render(); } });
-    if (state.broadTag) pills.push({ label: `Topic: ${state.broadTag}`, clear: () => setBroadTag("") });
-    if (state.specificTag) pills.push({ label: `Specific: ${state.specificTag}`, clear: () => { state.specificTag = ""; elSpecificInput.value = ""; render(); } });
-    if (state.onlyWithPapers) pills.push({ label: "Has Papers", clear: () => { state.onlyWithPapers = false; elOnlyPapers.checked = false; render(); } });
+
+    state.universities.forEach((u) => {
+      pills.push({
+        label: u,
+        clear: () => {
+          state.universities.delete(u);
+          msUni.refresh();
+          render();
+        },
+      });
+    });
+
+    state.broadTags.forEach((t) => {
+      pills.push({
+        label: `Topic: ${t}`,
+        clear: () => {
+          state.broadTags.delete(t);
+          msBroad.refresh();
+          render();
+        },
+      });
+    });
+
+    state.specificTags.forEach((t) => {
+      pills.push({
+        label: `Tag: ${t}`,
+        clear: () => {
+          state.specificTags.delete(t);
+          msSpecific.refresh();
+          render();
+        },
+      });
+    });
+
+    if (state.onlyWithPapers) {
+      pills.push({
+        label: "Has Papers",
+        clear: () => {
+          state.onlyWithPapers = false;
+          elOnlyPapers.checked = false;
+          render();
+        },
+      });
+    }
 
     elActiveFilters.innerHTML = "";
     pills.forEach((p) => {
@@ -164,7 +393,7 @@
       elGrid.innerHTML = `
         <div class="empty-state" style="grid-column: 1 / -1;">
           <p style="margin: 0 0 8px; font-weight: 600; color: var(--ink-primary);">No matching profiles found</p>
-          <p style="margin: 0;">Try clearing one of your active filters or broadening your search terms.</p>
+          <p style="margin: 0;">Try removing one of your active filters or switching Multi-tag match to "Any".</p>
         </div>
       `;
       elLoadMoreWrap.style.display = "none";
@@ -315,12 +544,19 @@
     render();
   }
 
-  function setBroadTag(val) {
-    state.broadTag = state.broadTag === val ? "" : val;
+  function toggleBroadTag(val) {
+    if (state.broadTags.has(val)) state.broadTags.delete(val);
+    else state.broadTags.add(val);
     state.visibleCount = 36;
-    document.querySelectorAll("[data-broad]").forEach((btn) => {
-      btn.classList.toggle("active", btn.dataset.broad === state.broadTag);
-    });
+    msBroad.refresh();
+    render();
+  }
+
+  function toggleSpecificTag(val) {
+    if (state.specificTags.has(val)) state.specificTags.delete(val);
+    else state.specificTags.add(val);
+    state.visibleCount = 36;
+    msSpecific.refresh();
     render();
   }
 
@@ -333,9 +569,15 @@
     btn.addEventListener("click", () => setField(btn.dataset.field));
   });
 
-  elTopicCloud.addEventListener("click", (e) => {
-    const btn = e.target.closest("[data-broad]");
-    if (btn) setBroadTag(btn.dataset.broad);
+  document.querySelectorAll("[data-tag-mode]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.tagMatchMode = btn.dataset.tagMode;
+      document.querySelectorAll("[data-tag-mode]").forEach((b) => {
+        b.classList.toggle("active", b.dataset.tagMode === state.tagMatchMode);
+      });
+      state.visibleCount = 36;
+      render();
+    });
   });
 
   let searchTimer = null;
@@ -346,18 +588,6 @@
       state.visibleCount = 36;
       render();
     }, 120);
-  });
-
-  elUniSelect.addEventListener("change", () => {
-    state.university = elUniSelect.value;
-    state.visibleCount = 36;
-    render();
-  });
-
-  elSpecificInput.addEventListener("input", () => {
-    state.specificTag = elSpecificInput.value;
-    state.visibleCount = 36;
-    render();
   });
 
   elOnlyPapers.addEventListener("change", () => {
@@ -380,18 +610,22 @@
     state.query = "";
     state.category = "ALL";
     state.field = "ALL";
-    state.university = "ALL";
-    state.broadTag = "";
-    state.specificTag = "";
+    state.universities.clear();
+    state.broadTags.clear();
+    state.specificTags.clear();
+    state.tagMatchMode = "ANY";
     state.onlyWithPapers = false;
     state.visibleCount = 36;
     elSearch.value = "";
-    elUniSelect.value = "ALL";
-    elSpecificInput.value = "";
     elOnlyPapers.checked = false;
+    document.querySelectorAll("[data-tag-mode]").forEach((b) => {
+      b.classList.toggle("active", b.dataset.tagMode === "ANY");
+    });
+    msUni.refresh();
+    msBroad.refresh();
+    msSpecific.refresh();
     setCategory("ALL");
     setField("ALL");
-    document.querySelectorAll("[data-broad]").forEach((b) => b.classList.remove("active"));
     render();
   });
 
@@ -404,15 +638,12 @@
     }
     const bTag = e.target.closest("[data-broad-click]");
     if (bTag) {
-      setBroadTag(bTag.dataset.broadClick);
+      toggleBroadTag(bTag.dataset.broadClick);
       return;
     }
     const sTag = e.target.closest("[data-spec-click]");
     if (sTag) {
-      state.specificTag = sTag.dataset.specClick;
-      elSpecificInput.value = state.specificTag;
-      state.visibleCount = 36;
-      render();
+      toggleSpecificTag(sTag.dataset.specClick);
     }
   });
 
@@ -421,24 +652,23 @@
     const bTag = e.target.closest("[data-drawer-broad]");
     if (bTag) {
       closeDrawer();
-      state.broadTag = "";
-      setBroadTag(bTag.dataset.drawerBroad);
+      toggleBroadTag(bTag.dataset.drawerBroad);
       return;
     }
     const sTag = e.target.closest("[data-drawer-spec]");
     if (sTag) {
       closeDrawer();
-      state.specificTag = sTag.dataset.drawerSpec;
-      elSpecificInput.value = state.specificTag;
-      state.visibleCount = 36;
-      render();
+      toggleSpecificTag(sTag.dataset.drawerSpec);
     }
   });
 
   elDrawerClose.addEventListener("click", closeDrawer);
   elBackdrop.addEventListener("click", closeDrawer);
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") closeDrawer();
+    if (e.key === "Escape") {
+      closeDrawer();
+      openDropdowns.forEach((dd) => dd.close());
+    }
   });
 
   initMetadata();

@@ -48,21 +48,25 @@
       </div>
 
       <div class="filter-group">
-        <label class="filter-label" for="university-select">University</label>
-        <select id="university-select" class="select-input">
-          <option value="ALL">All 12 Irish Universities</option>
-        </select>
+        <span class="filter-label">Universities (select 1 or more)</span>
+        <div class="ms-wrap" id="ms-university"></div>
       </div>
 
       <div class="filter-group">
-        <label class="filter-label" for="specific-tag-input">Specific Paper Tag</label>
-        <input
-          type="text"
-          id="specific-tag-input"
-          class="text-input"
-          placeholder="e.g. GDPR, LLM, Quantum, Refugee..."
-          autocomplete="off"
-        />
+        <span class="filter-label">Broad Research Topics (select 1 or more)</span>
+        <div class="ms-wrap" id="ms-broad"></div>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Specific Paper Tags (select 1 or more)</span>
+        <div class="ms-wrap" id="ms-specific"></div>
+        <div class="match-mode-row">
+          <span>Multi-tag match:</span>
+          <div class="match-mode-btns" role="group" aria-label="Tag match mode">
+            <button type="button" class="match-mode-btn active" data-tag-mode="ANY">Any</button>
+            <button type="button" class="match-mode-btn" data-tag-mode="ALL">All</button>
+          </div>
+        </div>
       </div>
 
       <div class="filter-group">
@@ -70,11 +74,6 @@
           <input type="checkbox" id="only-papers-checkbox" />
           <span>Only show profiles with indexed papers</span>
         </label>
-      </div>
-
-      <div class="filter-group">
-        <span class="filter-label">Broad Research Topics</span>
-        <div class="tag-cloud" id="broad-tag-cloud"></div>
       </div>
     </aside>
 
