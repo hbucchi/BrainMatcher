@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BrainMatcher Ireland — Find Law &amp; Computer Science Students, PhDs &amp; Faculty</title>
+  <meta name="description" content="Search and filter Law and Computer Science PhD students, researchers, and faculty across all 12 Irish universities by university, field, research topic, and paper tags." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <h1 class="brand-title">BrainMatcher Ireland</h1>
+        <span class="brand-sub">Law &amp; Computer Science · PhD Students, Researchers &amp; Faculty</span>
+      </div>
+      <div class="header-stats" id="header-stats"></div>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <aside class="filters-panel" aria-label="Directory Filters">
+      <div class="filters-header">
+        <h2 class="filters-title">Filters</h2>
+        <button type="button" class="btn-reset" id="btn-reset-filters">Reset all</button>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Who are you looking for?</span>
+        <div class="seg-group" role="group" aria-label="Category filter">
+          <button type="button" class="chip-btn active" data-category="ALL">All</button>
+          <button type="button" class="chip-btn" data-category="PhD">PhD Students</button>
+          <button type="button" class="chip-btn" data-category="Faculty">Faculty</button>
+          <button type="button" class="chip-btn" data-category="Researcher">Researchers</button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Field</span>
+        <div class="seg-group" role="group" aria-label="Field filter">
+          <button type="button" class="chip-btn active" data-field="ALL">All Fields</button>
+          <button type="button" class="chip-btn" data-field="Computer Science">Computer Science</button>
+          <button type="button" class="chip-btn" data-field="Law">Law</button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <label class="filter-label" for="university-select">University</label>
+        <select id="university-select" class="select-input">
+          <option value="ALL">All 12 Irish Universities</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label class="filter-label" for="specific-tag-input">Specific Paper Tag</label>
+        <input
+          type="text"
+          id="specific-tag-input"
+          class="text-input"
+          placeholder="e.g. GDPR, LLM, Quantum, Refugee..."
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="filter-group">
+        <label class="checkbox-row">
+          <input type="checkbox" id="only-papers-checkbox" />
+          <span>Only show profiles with indexed papers</span>
+        </label>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Broad Research Topics</span>
+        <div class="tag-cloud" id="broad-tag-cloud"></div>
+      </div>
+    </aside>
+
+    <section class="results-area" aria-label="Search Results">
+      <div class="search-bar-wrap">
+        <div class="search-box">
+          <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            placeholder="Search by student/faculty name, specialty, paper title, abstract, or tag..."
+            autocomplete="off"
+          />
+        </div>
+        <div class="sort-wrap">
+          <label for="sort-select">Sort:</label>
+          <select id="sort-select" class="select-input">
+            <option value="papers">Most Papers First</option>
+            <option value="name">Name (A–Z)</option>
+            <option value="university">University (A–Z)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="results-meta">
+        <div id="results-count">Loading directory...</div>
+        <div class="active-filters" id="active-filters"></div>
+      </div>
+
+      <div class="cards-grid" id="cards-grid"></div>
+
+      <div class="load-more-wrap" id="load-more-wrap" style="display:none;">
+        <button type="button" class="btn-load-more" id="btn-load-more">Load more</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="drawer" id="detail-drawer" aria-hidden="true" aria-label="Researcher Papers and Tags">
+    <div class="drawer-header">
+      <div>
+        <h2 class="person-name" id="drawer-title" style="font-size:23px;"></h2>
+        <div class="person-role" id="drawer-subtitle" style="margin-top:4px; font-size:13.5px;"></div>
+      </div>
+      <button type="button" class="drawer-close" id="drawer-close" aria-label="Close panel">&times;</button>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
