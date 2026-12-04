@@ -1,0 +1,1284 @@
+[
+  {
+    "paper_id": "0da69c315f64",
+    "broad_tags": ["Education", "Law"],
+    "specific_tags": [
+      "human rights education",
+      "legal literacy",
+      "epistemologies of ignorance",
+      "school curricula",
+      "strategic ignorance",
+      "legal knowledge in schooling"
+    ]
+  },
+  {
+    "paper_id": "dc118274ec28",
+    "broad_tags": ["Law"],
+    "specific_tags": [
+      "Indian refugee law",
+      "international refugee law",
+      "judicial response to refugee claims",
+      "constitutional law obligations",
+      "refugee protection",
+      "executive deference"
+    ]
+  },
+  {
+    "paper_id": "db455b3170f7",
+    "broad_tags": ["Education", "Business"],
+    "specific_tags": [
+      "digital authentic assessment",
+      "sustainability literacy",
+      "UN Sustainable Development Goals",
+      "business school pedagogy",
+      "responsible business education",
+      "wicked sustainability problems"
+    ]
+  },
+  {
+    "paper_id": "231b189795e8",
+    "broad_tags": ["Education", "Sustainability"],
+    "specific_tags": [
+      "Communities of Practice",
+      "SDG literacy",
+      "sustainability education",
+      "cross-disciplinary collaboration",
+      "higher education pedagogy",
+      "wicked sustainability problems"
+    ]
+  },
+  {
+    "paper_id": "fad12cca4c19",
+    "broad_tags": ["Law", "Education"],
+    "specific_tags": [
+      "judicial education",
+      "Irish judiciary",
+      "Judicial Council of Ireland",
+      "informal judicial learning",
+      "judgecraft skills",
+      "judicial culture"
+    ]
+  },
+  {
+    "paper_id": "c04c64a4a9b0",
+    "broad_tags": ["Law", "Public Policy"],
+    "specific_tags": [
+      "AI and copyright policy",
+      "EU copyright directive opt-out",
+      "collective licensing models",
+      "AI training data transparency",
+      "machine-readable opt-out standards",
+      "UK House of Lords AI report"
+    ]
+  },
+  {
+    "paper_id": "b9a15a0e7d95",
+    "broad_tags": ["Law"],
+    "specific_tags": [
+      "copyright law",
+      "pastiche exception",
+      "sound sampling",
+      "related rights",
+      "artistic dialogue",
+      "creative reuse of protected works"
+    ]
+  },
+  {
+    "paper_id": "5f7a4004bdc4",
+    "broad_tags": ["Law"],
+    "specific_tags": [
+      "EU copyright law",
+      "access to knowledge",
+      "synallagmatic copyright",
+      "copyright barriers to research and education",
+      "information intermediaries",
+      "access rights"
+    ]
+  },
+  {
+    "paper_id": "c78a06a70ef1",
+    "broad_tags": ["Education", "Migration Studies"],
+    "specific_tags": [
+      "higher education inclusion",
+      "Universities of Sanctuary Ireland",
+      "refugees and international protection applicants",
+      "forced migration",
+      "higher education access barriers"
+    ]
+  },
+  {
+    "paper_id": "a5dad5c74aa8",
+    "broad_tags": ["Education", "Migration Studies"],
+    "specific_tags": [
+      "higher education inclusion",
+      "Universities of Sanctuary Ireland",
+      "refugees and international protection applicants",
+      "forced migration",
+      "higher education access barriers"
+    ]
+  },
+  {
+    "paper_id": "7253cad518ab",
+    "broad_tags": ["Law"],
+    "specific_tags": [
+      "Irish legal system",
+      "rule of law",
+      "sources of law",
+      "judicial review",
+      "access to justice",
+      "EU and international law in Ireland",
+      "alternative dispute resolution"
+    ]
+  },
+  {
+    "paper_id": "d319cc407914",
+    "broad_tags": ["Law", "Public Policy"],
+    "specific_tags": [
+      "Direct Provision system in Ireland",
+      "White Paper on Ending Direct Provision",
+      "economic and social rights",
+      "asylum seekers and temporary protection",
+      "Freedom of Information evaluation",
+      "right to work and housing"
+    ]
+  },
+  {
+    "paper_id": "cf214e9975b5",
+    "broad_tags": ["Computer Science", "Energy Engineering"],
+    "specific_tags": [
+      "peer-to-peer energy trading",
+      "multi-agent reinforcement learning",
+      "dairy farm renewable energy",
+      "Proximal Policy Optimization",
+      "Deep Q-Networks",
+      "decentralized energy management"
+    ]
+  },
+  {
+    "paper_id": "9b534781b213",
+    "broad_tags": ["Computer Science", "Energy Engineering"],
+    "specific_tags": [
+      "peer-to-peer energy trading",
+      "multi-agent reinforcement learning",
+      "Knowledge Transformer with Uncertainty",
+      "heteroscedastic probabilistic forecasting",
+      "uncertainty quantification",
+      "stochastic trading optimization"
+    ]
+  },
+  {
+    "paper_id": "96bb1602260d",
+    "broad_tags": ["Computer Science", "Energy Engineering"],
+    "specific_tags": [
+      "peer-to-peer energy trading",
+      "reinforcement learning",
+      "dairy farm renewable energy",
+      "multi-agent energy simulation",
+      "MAPDES simulator",
+      "electricity cost reduction"
+    ]
+  },
+  {
+    "paper_id": "d32ae276b87a",
+    "broad_tags": ["Biophysics", "Oncology", "Computational Biology"],
+    "specific_tags": [
+      "breast cancer spheroid growth",
+      "mechanoresponsive cell proliferation",
+      "cellular volume checkpoint",
+      "actively controlled osmolarity",
+      "discrete particle simulation",
+      "neural-network-accelerated finite element solver",
+      "hydrostatic and osmotic pressure"
+    ]
+  },
+  {
+    "paper_id": "cefb49271129",
+    "broad_tags": ["Computer Science", "Epidemiology", "Public Health"],
+    "specific_tags": [
+      "multi-objective reinforcement learning",
+      "COVID-19 epidemic mitigation",
+      "Pareto Conditioned Networks",
+      "Pareto front approximation",
+      "epidemic policy optimization",
+      "multi-criteria public health decision-making"
+    ]
+  },
+  {
+    "paper_id": "7bfa98bd5476",
+    "broad_tags": ["Computer Science"],
+    "specific_tags": [
+      "multi-agent systems engineering",
+      "genetic programming",
+      "Evolved Gossip Contracts",
+      "decentralised cooperation protocol",
+      "self-organisation",
+      "Bin Packing Problem"
+    ]
+  },
+  {
+    "paper_id": "9490079bf9dc",
+    "broad_tags": ["Biophysics", "Computational Biology"],
+    "specific_tags": [
+      "chemo-mechanical cell modelling",
+      "multicellular simulation",
+      "free-energy single-cell models",
+      "mechanical agent-based models",
+      "tumour remodelling",
+      "cancer cell invasion",
+      "stem cell differentiation"
+    ]
+  },
+  {
+    "paper_id": "3c830437d13b",
+    "broad_tags": ["Computer Science"],
+    "specific_tags": [
+      "high-performance computing I/O",
+      "MPI-I/O bandwidth prediction",
+      "neural networks",
+      "Lustre file system",
+      "ExSeisDat library",
+      "SEG-Y seismic data"
+    ]
+  },
+  {
+    "paper_id": "60e93b6eeb22",
+    "broad_tags": ["Computer Science", "Decision Theory"],
+    "specific_tags": [
+      "multi-objective reinforcement learning",
+      "expected scalarised returns dominance",
+      "first-order stochastic dominance",
+      "expected utility maximisation",
+      "unknown utility functions",
+      "multi-objective decision making"
+    ]
+  },
+  {
+    "paper_id": "b506f88eddda",
+    "broad_tags": ["Human Factors", "Transportation Engineering"],
+    "specific_tags": [
+      "conditionally automated driving",
+      "driver fatigue",
+      "takeover performance",
+      "driving simulator experiment",
+      "physiological activity",
+      "driver workload and vigilance"
+    ]
+  },
+  {
+    "paper_id": "9a842668138b",
+    "broad_tags": ["Human Factors", "Transportation Engineering"],
+    "specific_tags": [
+      "Level 3 automated vehicles",
+      "passive driver fatigue",
+      "takeover performance",
+      "non-driving-related tasks",
+      "driving simulator study",
+      "Karolinska Sleepiness Scale",
+      "age differences in driving monitoring"
+    ]
+  },
+  {
+    "paper_id": "3f3fd7c03eed",
+    "broad_tags": ["Biomedical Engineering", "Computer Science", "Transportation Engineering"],
+    "specific_tags": [
+      "driver reaction time prediction",
+      "pre-stimulus EEG",
+      "driver drowsiness",
+      "1D convolutional neural network",
+      "EEG frequency bands",
+      "sustained attention driving task",
+      "advanced driver assistance systems"
+    ]
+  },
+  {
+    "paper_id": "2d46e9a85682",
+    "broad_tags": ["Computer Science"],
+    "specific_tags": [
+      "synthetic face ageing",
+      "face recognition robustness",
+      "age-related algorithmic bias",
+      "facial authentication",
+      "long-interval face recognition"
+    ]
+  },
+  {
+    "paper_id": "83d69938d70c",
+    "broad_tags": ["Criminology", "Social Policy"],
+    "specific_tags": [
+      "justice-involved women",
+      "short-term imprisonment",
+      "Photovoice methodology",
+      "Irish penal policy",
+      "Corston Report",
+      "community-based criminal justice practices"
+    ]
+  },
+  {
+    "paper_id": "bff911281b79",
+    "broad_tags": ["Computer Science", "Automotive Engineering"],
+    "specific_tags": [
+      "autonomous driving",
+      "large language models",
+      "in-cabin user command reasoning",
+      "system requirement inference",
+      "few-shot multivariate binary classification",
+      "prompt design"
+    ]
+  },
+  {
+    "paper_id": "778303e39f79",
+    "broad_tags": ["Computer Science", "Transportation Engineering"],
+    "specific_tags": [
+      "motion prediction",
+      "autonomous driving",
+      "random mask pretraining",
+      "trajectory prediction",
+      "occluded traffic participants",
+      "Argoverse evaluation"
+    ]
+  },
+  {
+    "paper_id": "068eb37ca01e",
+    "broad_tags": ["Computer Science"],
+    "specific_tags": [
+      "facial wrinkle detection",
+      "facial image inpainting",
+      "computer vision survey",
+      "wrinkle localisation",
+      "Coherence Sensitivity Hashing",
+      "exemplar-based inpainting"
+    ]
+  },
+  {
+    "paper_id": "9a9ee2a6a23a",
+    "broad_tags": ["Law"],
+    "specific_tags": [
+      "domestic surrogacy regulation",
+      "Irish family law",
+      "legislative proposals",
+      "hybrid regulatory model"
+    ]
+  },
+  {
+    "paper_id": "bafca95973db",
+    "broad_tags": ["Law"],
+    "specific_tags": [
+      "cohabitation regulation",
+      "Irish family law",
+      "Civil Partnership and Certain Rights and Obligations of Cohabitants Act 2010",
+      "non-marital relationship autonomy",
+      "constitutional protection of marriage",
+      "cohabitant redress scheme"
+    ]
+  },
+  {
+    "paper_id": "ed7be98beecc",
+    "broad_tags": ["Law"],
+    "specific_tags": [
+      "same-sex couples law",
+      "civil partnership legislation",
+      "European Convention on Human Rights",
+      "same-sex adoption",
+      "comparative family law",
+      "England and Ireland legal developments"
+    ]
+  },
+  {
+    "paper_id": "53e3f46fdddd",
+    "broad_tags": ["Civil Engineering", "Computer Science"],
+    "specific_tags": [
+      "visual pavement surface rating",
+      "Pavement Surface Condition Index",
+      "deep learning",
+      "ordinal classification",
+      "pavement segmentation",
+      "regional road maintenance"
+    ]
+  },
+  {
+    "paper_id": "38f022cef263",
+    "broad_tags": ["Civil Engineering", "Computer Science"],
+    "specific_tags": [
+      "road surface classification",
+      "pavement surface materials",
+      "computer vision",
+      "deep learning image classification",
+      "road maintenance planning",
+      "Stone Mastic Asphalt and Hot Rolled Asphalt"
+    ]
+  },
+  {
+    "paper_id": "cbd59fd9d22a",
+    "broad_tags": ["Biomedical Engineering", "Robotics"],
+    "specific_tags": [
+      "passive knee prosthesis",
+      "bio-inspired auto-adaptive control",
+      "gait phase classification",
+      "deep learning",
+      "damping control mechanism",
+      "fall prevention"
+    ]
+  },
+  {
+    "paper_id": "db46ef791fb2",
+    "broad_tags": ["Law", "Political Science"],
+    "specific_tags": [
+      "Common European Asylum System",
+      "EU Pact on Migration and Asylum",
+      "Irish asylum policy",
+      "EU opt-in and opt-out mechanisms",
+      "EU asylum law"
+    ]
+  },
+  {
+    "paper_id": "8b87bf76a2fc",
+    "broad_tags": ["Law", "Education"],
+    "specific_tags": [
+      "legal education",
+      "lawyering skills",
+      "artificial intelligence in legal practice",
+      "client-centered legal services",
+      "post-pandemic legal practice",
+      "non-linear case progression"
+    ]
+  },
+  {
+    "paper_id": "ce8082ed491e",
+    "broad_tags": ["Law", "Public Administration"],
+    "specific_tags": [
+      "Hungarian competition law",
+      "Competition Council institutional reform",
+      "competition authority governance",
+      "unified versus split enforcement models",
+      "administrative procedure efficiency"
+    ]
+  },
+  {
+    "paper_id": "8d82b7aafa02",
+    "broad_tags": ["Law", "Public Policy"],
+    "specific_tags": [
+      "competition law enforcement",
+      "public asset protection",
+      "anti-corruption policy",
+      "public procurement collusion",
+      "Hungarian asset recovery legislation"
+    ]
+  },
+  {
+    "paper_id": "52d77f231e98",
+    "broad_tags": ["Law"],
+    "specific_tags": [
+      "EU competition law",
+      "Allianz doctrine",
+      "anticompetitive object",
+      "Court of Justice of the European Union",
+      "object versus effects analysis"
+    ]
+  },
+  {
+    "paper_id": "c14c92fe74ed",
+    "broad_tags": ["Law"],
+    "specific_tags": [
+      "US constitutional law",
+      "federalism",
+      "incorporation doctrine",
+      "substantive due process",
+      "fundamental liberties",
+      "state-level legal diversity"
+    ]
+  },
+  {
+    "paper_id": "c090979a11e3",
+    "broad_tags": ["Philosophy", "Political Theory"],
+    "specific_tags": [
+      "post-historical boredom",
+      "end of history",
+      "Jean-Jacques Rousseau",
+      "Francis Fukuyama",
+      "drive for recognition",
+      "political freedom"
+    ]
+  },
+  {
+    "paper_id": "f3b740432ef7",
+    "broad_tags": ["Law", "Political Theory"],
+    "specific_tags": [
+      "constituent power",
+      "integration referendums",
+      "constitutional theory",
+      "political identity formation",
+      "relational constituent power"
+    ]
+  },
+  {
+    "paper_id": "4ff8a33a56f0",
+    "broad_tags": ["Law"],
+    "specific_tags": [
+      "abstract constitutional review",
+      "Article 26 of the Irish Constitution",
+      "executive dominance",
+      "constitutional contestation",
+      "legislative review procedures"
+    ]
+  },
+  {
+    "paper_id": "ccf46bb6e1ed",
+    "broad_tags": ["Political Theory", "Law", "Sociology"],
+    "specific_tags": [
+      "French laïcité",
+      "2010 French face-veiling ban",
+      "republican normativity",
+      "fraternalism",
+      "religious displays in public",
+      "iconography of Marianne"
+    ]
+  },
+  {
+    "paper_id": "a860e6772404",
+    "broad_tags": ["Law", "Economics"],
+    "specific_tags": [
+      "behavioral law and economics",
+      "rational choice theory",
+      "endogenous versus exogenous predictive power",
+      "decision-making anomalies",
+      "uniform legal governance"
+    ]
+  },
+  {
+    "paper_id": "2a22a48d372c",
+    "broad_tags": ["Nutrition", "Public Health", "Environmental Studies"],
+    "specific_tags": [
+      "EAT-Lancet food system transformation",
+      "food and nutrition security",
+      "structural equity in food systems",
+      "planetary health",
+      "climate-resilient food production",
+      "localized small-scale food systems"
+    ]
+  },
+  {
+    "paper_id": "970c9403eda9",
+    "broad_tags": ["Peace and Conflict Studies", "Environmental Studies"],
+    "specific_tags": [
+      "environmental peacebuilding",
+      "anti-extractivism",
+      "climate-resilient peace",
+      "environmental conflict transformation",
+      "Casa Pueblo in Puerto Rico",
+      "Movimento Bem Viver in Brazil"
+    ]
+  },
+  {
+    "paper_id": "2c57f7efc242",
+    "broad_tags": ["Environmental Studies", "Anthropology"],
+    "specific_tags": [
+      "island biocultural diversity",
+      "food sovereignty",
+      "traditional ecological knowledge",
+      "small island developing states",
+      "food system laborers",
+      "agrobiodiversity",
+      "decolonization"
+    ]
+  },
+  {
+    "paper_id": "a3697fd2cec2",
+    "broad_tags": ["Disability Studies", "Law", "Sociology"],
+    "specific_tags": [
+      "hierarchies of impairment",
+      "workplace disability discrimination",
+      "physical versus mental impairment",
+      "employment rights of disabled workers",
+      "social construction of disability"
+    ]
+  },
+  {
+    "paper_id": "690a239e30cc",
+    "broad_tags": ["Social Work"],
+    "specific_tags": [
+      "trauma-informed care",
+      "child welfare practice",
+      "participatory practice development",
+      "Irish Child Welfare Agency",
+      "iterative concept mapping",
+      "knowledge translation"
+    ]
+  },
+  {
+    "paper_id": "861e7167cd1c",
+    "broad_tags": ["Social Work", "Psychology"],
+    "specific_tags": [
+      "TARA practice model",
+      "trauma-informed practice",
+      "child welfare and residential care",
+      "attachment and resilience",
+      "mentalising",
+      "reflective supervision"
+    ]
+  },
+  {
+    "paper_id": "70469eca9cb2",
+    "broad_tags": ["Social Work", "Disability Studies"],
+    "specific_tags": [
+      "domestic violence services accessibility",
+      "disabled women",
+      "intimate partner abuse",
+      "help-seeking barriers",
+      "inclusive service provision",
+      "Republic of Ireland"
+    ]
+  },
+  {
+    "paper_id": "95b270c63829",
+    "broad_tags": ["Law", "Public Health"],
+    "specific_tags": [
+      "COVID-19 vaccine compensation scheme",
+      "vaccine hesitancy",
+      "public trust in vaccines",
+      "legal safeguards for vaccine injury",
+      "UK vaccine rollout"
+    ]
+  },
+  {
+    "paper_id": "6c6a1383a858",
+    "broad_tags": ["Law"],
+    "specific_tags": [
+      "medical products liability",
+      "European Product Liability Directive",
+      "COVID-19 emergency medical products",
+      "defect and causation standards",
+      "pandemic regulatory frameworks"
+    ]
+  },
+  {
+    "paper_id": "bcb5a8fde255",
+    "broad_tags": ["Psychology", "Psychiatry"],
+    "specific_tags": [
+      "Five Dimensional Altered States of Consciousness Rating Scale",
+      "Mandarin translation and cultural adaptation",
+      "patient-reported outcome measures",
+      "psychedelic research",
+      "altered states of consciousness"
+    ]
+  },
+  {
+    "paper_id": "b39e391e04a7",
+    "broad_tags": ["Psychiatry", "Neuroscience"],
+    "specific_tags": [
+      "Allostatic Triage Model of Psychopathology",
+      "brain bioenergetics",
+      "psychological stress",
+      "allostatic-interoceptive system",
+      "psychiatric and cardiometabolic comorbidity",
+      "mitochondrial energy allocation"
+    ]
+  },
+  {
+    "paper_id": "b27f6d09cd59",
+    "broad_tags": ["Psychology", "Public Health"],
+    "specific_tags": [
+      "early life stressors",
+      "stressful life events",
+      "chronic low-grade inflammation",
+      "youth residential care alumni",
+      "health behaviors",
+      "C-reactive protein and interleukin-6"
+    ]
+  },
+  {
+    "paper_id": "3b0aba69cd0a",
+    "broad_tags": ["Neuroscience", "Psychiatry"],
+    "specific_tags": [
+      "pituitary adenylate cyclase-activating polypeptide",
+      "posttraumatic stress disorder",
+      "mild traumatic brain injury",
+      "interleukin-6 inflammation",
+      "sex differences in trauma response",
+      "neuroendocrine mediation"
+    ]
+  },
+  {
+    "paper_id": "e5f02d7800ce",
+    "broad_tags": ["Psychiatry", "Public Health"],
+    "specific_tags": [
+      "posttraumatic stress disorder",
+      "COVID-19 protective behaviors",
+      "perceived threat",
+      "older military veterans",
+      "Mind Your Heart Study"
+    ]
+  },
+  {
+    "paper_id": "ed0c06330537",
+    "broad_tags": ["Neurology", "Psychiatry"],
+    "specific_tags": [
+      "psilocybin-assisted psychotherapy",
+      "Parkinson's disease mood dysfunction",
+      "depression and anxiety in neurodegenerative disease",
+      "open-label pilot clinical trial",
+      "treatment safety and feasibility"
+    ]
+  },
+  {
+    "paper_id": "e1082e8e3981",
+    "broad_tags": ["Sociology", "Criminology"],
+    "specific_tags": [
+      "hustle culture",
+      "precarious labor",
+      "platformization",
+      "cryptocurrency culture",
+      "exploitative entrepreneurialism",
+      "informal and illegitimate earning"
+    ]
+  },
+  {
+    "paper_id": "124a31765668",
+    "broad_tags": ["Sociology", "Gender Studies"],
+    "specific_tags": [
+      "fatherhood and caregiving",
+      "masculinity norms",
+      "International Men's Day panel",
+      "men's caring roles",
+      "work-family tensions"
+    ]
+  },
+  {
+    "paper_id": "5a25b25a555d",
+    "broad_tags": ["Criminology", "Public Policy"],
+    "specific_tags": [
+      "urban violence reduction",
+      "Integrated Gangs Team",
+      "actuarial risk models",
+      "epidemiological public health approach",
+      "multi-agency policing",
+      "UK gang intervention"
+    ]
+  },
+  {
+    "paper_id": "fe992592421b",
+    "broad_tags": ["Criminology", "Sociology", "Religious Studies"],
+    "specific_tags": [
+      "English road culture",
+      "Islam and street spirituality",
+      "desistance from crime",
+      "Deen and Dunya dichotomy",
+      "socio-economic marginalisation",
+      "redemption narratives"
+    ]
+  },
+  {
+    "paper_id": "f89eb10b1bbe",
+    "broad_tags": ["Computer Science", "Energy Policy"],
+    "specific_tags": [
+      "agent-based modeling",
+      "large language models",
+      "solar photovoltaic adoption",
+      "Irish dairy farms",
+      "behavioural scenario analysis",
+      "techno-economic energy modeling"
+    ]
+  },
+  {
+    "paper_id": "544450446b06",
+    "broad_tags": ["Computer Science", "Energy Policy"],
+    "specific_tags": [
+      "reinforcement learning",
+      "solar photovoltaic policy design",
+      "stochastic agent-based modeling",
+      "renewable energy subsidies and feed-in tariffs",
+      "sequential decision-making under uncertainty",
+      "PPO, SAC, and TD3 algorithms"
+    ]
+  },
+  {
+    "paper_id": "f8daf7e89e76",
+    "broad_tags": ["Computer Science"],
+    "specific_tags": [
+      "multi-objective reinforcement learning",
+      "Hindsight Preference Replay",
+      "preference-conditioned actor-critic",
+      "off-policy replay augmentation",
+      "MO-Gymnasium locomotion benchmarks",
+      "hypervolume and expected utility"
+    ]
+  },
+  {
+    "paper_id": "ee4dc68f8caf",
+    "broad_tags": ["Disability Studies", "Law", "Political Science"],
+    "specific_tags": [
+      "intellectual disability self-advocacy",
+      "right to political participation",
+      "UN Convention on the Rights of Persons with Disabilities",
+      "National Platform of Self Advocates",
+      "disability policy consultation in Ireland"
+    ]
+  },
+  {
+    "paper_id": "1c0f836eb4a6",
+    "broad_tags": ["Disability Studies", "Health and Social Care"],
+    "specific_tags": [
+      "disability-inclusive communication",
+      "health and social care professionals",
+      "supported decision-making",
+      "accessibility of support services",
+      "lived experience of disability"
+    ]
+  },
+  {
+    "paper_id": "513cd99dbf6b",
+    "broad_tags": ["Disability Studies", "Law"],
+    "specific_tags": [
+      "reproductive justice",
+      "disabled people's reproductive choices",
+      "regulatory barriers in Ireland",
+      "disability rights",
+      "Re(al) Productive Justice project"
+    ]
+  },
+  {
+    "paper_id": "7d03ec30fc13",
+    "broad_tags": ["Disability Studies", "Law"],
+    "specific_tags": [
+      "reproductive justice",
+      "disability rights",
+      "reproductive decision-making",
+      "access to medical, social work, and legal services",
+      "rights awareness guide"
+    ]
+  },
+  {
+    "paper_id": "77e80565112f",
+    "broad_tags": ["Disability Studies", "Health and Social Care", "Law"],
+    "specific_tags": [
+      "reproductive justice",
+      "pregnancy and birth support for disabled people",
+      "medical, social work, and legal service provision",
+      "disability rights in Ireland",
+      "practitioner toolkit"
+    ]
+  },
+  {
+    "paper_id": "797ccdf706e3",
+    "broad_tags": ["Law", "Migration Studies"],
+    "specific_tags": [
+      "Aegean border violence",
+      "European migration management",
+      "weaponized rescue rafts",
+      "Greek coastguard operations",
+      "international protection",
+      "materiality of border control"
+    ]
+  },
+  {
+    "paper_id": "e42a0dd2072e",
+    "broad_tags": ["Law"],
+    "specific_tags": [
+      "law of neutrality",
+      "qualified neutrality",
+      "arms transfers to Ukraine",
+      "Russian invasion of Ukraine",
+      "international humanitarian law",
+      "non-participating state obligations"
+    ]
+  },
+  {
+    "paper_id": "937d30ecdd67",
+    "broad_tags": ["Law"],
+    "specific_tags": [
+      "law of neutrality",
+      "jus ad bellum",
+      "jus in bello",
+      "use of force in international law",
+      "Russian invasion of Ukraine"
+    ]
+  },
+  {
+    "paper_id": "698ed700154e",
+    "broad_tags": ["Law"],
+    "specific_tags": [
+      "International Criminal Court",
+      "territorial jurisdiction",
+      "Palestine",
+      "West Bank and Gaza Strip",
+      "international criminal law"
+    ]
+  },
+  {
+    "paper_id": "c42a17182983",
+    "broad_tags": ["Gerontology", "Public Health"],
+    "specific_tags": [
+      "unmet long-term care needs",
+      "older adults in Europe",
+      "SHARE longitudinal survey",
+      "activities of daily living",
+      "latent profile analysis",
+      "care need trajectories"
+    ]
+  },
+  {
+    "paper_id": "66d06864499a",
+    "broad_tags": ["Sociology", "Gerontology", "Social Policy"],
+    "specific_tags": [
+      "age discrimination",
+      "anti-discrimination policy and legislation",
+      "ageism in Austria and Ireland",
+      "expert qualitative interviews",
+      "equal participation of older persons"
+    ]
+  },
+  {
+    "paper_id": "7563734e59a7",
+    "broad_tags": ["Gerontology", "Sociology", "Public Health"],
+    "specific_tags": [
+      "ageism during COVID-19",
+      "older adults' well-being",
+      "homogenization of older people",
+      "stigmatization, paternalism, and scapegoating",
+      "Austria and Ireland comparative study"
+    ]
+  },
+  {
+    "paper_id": "2502b567a23f",
+    "broad_tags": ["Law", "Gerontology"],
+    "specific_tags": [
+      "UN Convention on the Rights of Older Persons",
+      "ageism",
+      "age imperialism",
+      "older persons' human rights",
+      "equal legal recognition",
+      "ageing policy"
+    ]
+  },
+  {
+    "paper_id": "4717dec87ccd",
+    "broad_tags": ["Law", "Gerontology"],
+    "specific_tags": [
+      "UN Convention on the Rights of Older Persons",
+      "human rights in older age",
+      "UN Open-Ended Working Group on Ageing",
+      "ageism critique",
+      "anti-discrimination protection"
+    ]
+  },
+  {
+    "paper_id": "6434338ea0c0",
+    "broad_tags": ["Computer Science"],
+    "specific_tags": [
+      "large language models for code",
+      "runtime and memory-aware code selection",
+      "pairwise code comparison",
+      "execution efficiency evaluation",
+      "Project CodeNet",
+      "Computer Language Benchmark Game"
+    ]
+  },
+  {
+    "paper_id": "6670adaa73b9",
+    "broad_tags": ["Computer Science"],
+    "specific_tags": [
+      "developer experience",
+      "software engineering interventions",
+      "systematic mapping study",
+      "developer productivity and burnout",
+      "software quality",
+      "organizational KPIs"
+    ]
+  },
+  {
+    "paper_id": "9c15453a960e",
+    "broad_tags": ["Computer Science"],
+    "specific_tags": [
+      "code clone type recognition",
+      "metric-level explainability",
+      "cross-language code similarity",
+      "Tree-sitter ASTs",
+      "CodeBERT and CodeT5 embeddings",
+      "GPTCloneBench"
+    ]
+  },
+  {
+    "paper_id": "05a8a1ebc737",
+    "broad_tags": ["Computer Science"],
+    "specific_tags": [
+      "code clone type recognition",
+      "metric-level explainability",
+      "cross-language code similarity",
+      "Tree-sitter ASTs",
+      "CodeBERT and CodeT5 embeddings",
+      "GPTCloneBench"
+    ]
+  },
+  {
+    "paper_id": "4f9612af592c",
+    "broad_tags": ["Medicine", "Biomedical Science"],
+    "specific_tags": [
+      "endometriosis biomarkers",
+      "non-invasive plasma diagnostics",
+      "gynaecological disease diagnosis",
+      "laparoscopy alternatives",
+      "clinical biomarker discovery"
+    ]
+  },
+  {
+    "paper_id": "b4afbf300994",
+    "broad_tags": ["Medicine", "Reproductive Biology"],
+    "specific_tags": [
+      "sperm cryopreservation",
+      "post-thaw sperm recovery rates",
+      "fertility preservation",
+      "andrology",
+      "semen parameters",
+      "gonadotoxic treatment"
+    ]
+  },
+  {
+    "paper_id": "a999624c3593",
+    "broad_tags": ["Medicine", "Reproductive Biology"],
+    "specific_tags": [
+      "static oxidation-reduction potential",
+      "seminal oxidative stress",
+      "MiOXSYS analyser validation",
+      "reactive oxygen species",
+      "semen analysis",
+      "andrology"
+    ]
+  },
+  {
+    "paper_id": "fdc3032b8749",
+    "broad_tags": ["Medicine", "Reproductive Biology"],
+    "specific_tags": [
+      "human semen redox potential",
+      "MiOXSYS assay validation",
+      "static oxidation-reduction potential",
+      "male infertility",
+      "seminal oxidative stress",
+      "assay reproducibility"
+    ]
+  },
+  {
+    "paper_id": "ecfbeb98642f",
+    "broad_tags": ["Education", "Computer Science"],
+    "specific_tags": [
+      "virtual reality in education",
+      "blended learning",
+      "post-COVID-19 pedagogy",
+      "I-Ulysses Virtual Learning Environment",
+      "immersive distance learning"
+    ]
+  },
+  {
+    "paper_id": "b6b21e72a3c3",
+    "broad_tags": ["Psychology", "Information Systems"],
+    "specific_tags": [
+      "human values",
+      "job satisfaction",
+      "employee well-being",
+      "Thai IT professionals",
+      "mixed-methods workplace study"
+    ]
+  },
+  {
+    "paper_id": "11df951e6f2e",
+    "broad_tags": ["Computer Science", "Psychology"],
+    "specific_tags": [
+      "software engineer well-being",
+      "occupational mental health",
+      "mixed-methods study",
+      "workplace stress in software engineering",
+      "personal and organizational well-being factors"
+    ]
+  },
+  {
+    "paper_id": "868af8008402",
+    "broad_tags": ["Psychology", "Organizational Studies"],
+    "specific_tags": [
+      "knowledge worker well-being",
+      "breathwork intervention",
+      "Constructive Grounded Theory",
+      "stress reduction and resilience",
+      "self-discovery and personal growth"
+    ]
+  },
+  {
+    "paper_id": "763620ce0070",
+    "broad_tags": ["Computer Science", "Education"],
+    "specific_tags": [
+      "software engineering education",
+      "student mental health and well-being",
+      "sustainability in computing curricula",
+      "human-centred software projects",
+      "reflective classroom interventions"
+    ]
+  },
+  {
+    "paper_id": "6d11122ef77b",
+    "broad_tags": ["Computer Science", "Human-Computer Interaction"],
+    "specific_tags": [
+      "conversational AI assistants",
+      "visually impaired adolescents",
+      "context-adaptive interaction",
+      "assistive technology",
+      "multi-stakeholder interview study",
+      "accessibility design"
+    ]
+  },
+  {
+    "paper_id": "b5c22fade387",
+    "broad_tags": ["Journalism", "Media Studies"],
+    "specific_tags": [
+      "journalistic truth",
+      "actor-network theory",
+      "investigative journalism",
+      "news-making as black-boxing",
+      "information disorder",
+      "journalistic chains"
+    ]
+  },
+  {
+    "paper_id": "e494c267e848",
+    "broad_tags": ["Computer Science", "Electrical Engineering"],
+    "specific_tags": [
+      "grammatical evolution",
+      "automatic digital circuit design",
+      "test case selection",
+      "self-adaptive evolutionary learning",
+      "circuit synthesis scalability"
+    ]
+  },
+  {
+    "paper_id": "c9d3f02b113c",
+    "broad_tags": ["Computer Science"],
+    "specific_tags": [
+      "explainable AI",
+      "transformer model interpretability",
+      "evolutionary optimization",
+      "feature corruption sequences",
+      "Symmetric Relevance Gain",
+      "post hoc explanation fidelity"
+    ]
+  },
+  {
+    "paper_id": "028500426a54",
+    "broad_tags": ["Electrical Engineering", "Computer Science"],
+    "specific_tags": [
+      "transistor-level circuit synthesis",
+      "grammatical evolution",
+      "Cadence SKILL automation",
+      "analogue and digital integrated circuits",
+      "evolutionary search space symmetry"
+    ]
+  },
+  {
+    "paper_id": "b8ee0f989a5c",
+    "broad_tags": ["Computer Science"],
+    "specific_tags": [
+      "explainable AI",
+      "tabular data classification",
+      "XGBoost feature selection",
+      "shallow decision trees",
+      "rule-based model compression",
+      "GlassBoost framework"
+    ]
+  },
+  {
+    "paper_id": "bfc976259780",
+    "broad_tags": ["Computer Science", "Electrical Engineering"],
+    "specific_tags": [
+      "Multi-Genome Grammatical Evolution",
+      "multi-output digital circuits",
+      "genetic programming",
+      "evolutionary circuit design",
+      "Backus-Naur Form grammar"
+    ]
+  },
+  {
+    "paper_id": "9980654f362f",
+    "broad_tags": ["Philosophy", "Music"],
+    "specific_tags": [
+      "digital musical instruments",
+      "post-phenomenology",
+      "human-instrument relationship",
+      "performer skill and virtuosity",
+      "aesthetics of digital artistic tools"
+    ]
+  },
+  {
+    "paper_id": "dc80650c965c",
+    "broad_tags": ["Education", "Gender Studies"],
+    "specific_tags": [
+      "women in STEM",
+      "WiSTEM2D intervention programme",
+      "female undergraduate students",
+      "STEM career confidence and networking",
+      "higher education gender equity"
+    ]
+  },
+  {
+    "paper_id": "20b7191c1f08",
+    "broad_tags": ["Computer Science"],
+    "specific_tags": [
+      "scalable code clone detection",
+      "BERT code embeddings",
+      "nearest-neighbor search",
+      "Type 3 and Type 4 code clones",
+      "industrial software maintenance",
+      "SSCD approach"
+    ]
+  },
+  {
+    "paper_id": "cf98b9e281ad",
+    "broad_tags": ["Computer Science"],
+    "specific_tags": [
+      "large-scale code clone detection",
+      "ensemble inference",
+      "neural network code models",
+      "approximate nearest-neighbor search",
+      "recall and precision optimization"
+    ]
+  },
+  {
+    "paper_id": "125fd2290958",
+    "broad_tags": ["Education", "Gender Studies"],
+    "specific_tags": [
+      "women in STEM",
+      "STEM intervention programmes",
+      "WiSTEM2D programme",
+      "gender imbalance in STEM",
+      "higher education and workplace inclusion"
+    ]
+  },
+  {
+    "paper_id": "5ec8c3cdd936",
+    "broad_tags": ["Computer Science"],
+    "specific_tags": [
+      "static feature location",
+      "software maintenance",
+      "systematic literature review",
+      "empirical software engineering evaluation",
+      "source code analysis techniques"
+    ]
+  },
+  {
+    "paper_id": "cc64d64dbf32",
+    "broad_tags": ["Computer Science"],
+    "specific_tags": [
+      "feature clone detection",
+      "software module re-unification",
+      "hybrid textual-static feature location",
+      "CoRA tool",
+      "industrial software maintenance",
+      "action research"
+    ]
+  },
+  {
+    "paper_id": "a0b5ecfe291f",
+    "broad_tags": ["Computer Science"],
+    "specific_tags": [
+      "legacy code refactoring",
+      "procedural to object-oriented reverse engineering",
+      "procedure similarity matrix",
+      "synchronization dynamics",
+      "software modularity and cohesion"
+    ]
+  }
+]

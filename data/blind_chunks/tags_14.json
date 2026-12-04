@@ -1,0 +1,1543 @@
+[
+  {
+    "paper_id": "bd00a8d6a247",
+    "broad_tags": [
+      "Human-Computer Interaction",
+      "Educational Technology",
+      "Psychology"
+    ],
+    "specific_tags": [
+      "gamification design framework",
+      "motivational affordances",
+      "self-determination theory",
+      "educational software design",
+      "game design elements",
+      "behavior change motivation"
+    ]
+  },
+  {
+    "paper_id": "431b737e355e",
+    "broad_tags": [
+      "Software Engineering"
+    ],
+    "specific_tags": [
+      "software architecture consistency",
+      "empirical software engineering",
+      "practitioner interview study",
+      "architecture conformance tools",
+      "informal architecture practices",
+      "software architecture alignment"
+    ]
+  },
+  {
+    "paper_id": "acf06133f03c",
+    "broad_tags": [],
+    "specific_tags": []
+  },
+  {
+    "paper_id": "47d986a16d03",
+    "broad_tags": [
+      "Law",
+      "Human Rights"
+    ],
+    "specific_tags": [
+      "legal observers",
+      "right to protest",
+      "human rights monitoring",
+      "human rights defenders",
+      "police transparency",
+      "Irish legal observer network"
+    ]
+  },
+  {
+    "paper_id": "b1d14cdf5926",
+    "broad_tags": [
+      "Law",
+      "Legal Theory",
+      "Critical Theory"
+    ],
+    "specific_tags": [
+      "critical legal theory",
+      "Costas Douzinas",
+      "critical praxis",
+      "immanent critique",
+      "legal orders and power structures",
+      "Oubliez Critique"
+    ]
+  },
+  {
+    "paper_id": "442d52743bb4",
+    "broad_tags": [
+      "Law",
+      "Legal Theory",
+      "Critical Theory"
+    ],
+    "specific_tags": [
+      "critical legal theory",
+      "Costas Douzinas",
+      "critical praxis",
+      "immanent critique",
+      "legal orders and power structures",
+      "Oubliez Critique"
+    ]
+  },
+  {
+    "paper_id": "c6b22728af13",
+    "broad_tags": [
+      "Computer Science",
+      "Software Engineering"
+    ],
+    "specific_tags": [
+      "programming language feature model",
+      "programming paradigms",
+      "actor-oriented programming",
+      "agent-oriented programming",
+      "functional and object-oriented languages",
+      "programming language comparison"
+    ]
+  },
+  {
+    "paper_id": "958a8bc92eb1",
+    "broad_tags": [
+      "Software Engineering",
+      "Machine Learning",
+      "Natural Language Processing"
+    ],
+    "specific_tags": [
+      "automated text classification",
+      "content analysis",
+      "open source software project data",
+      "supervised machine learning",
+      "ensemble text classifier",
+      "unstructured software data"
+    ]
+  },
+  {
+    "paper_id": "97cb52fd1c48",
+    "broad_tags": [
+      "Software Engineering"
+    ],
+    "specific_tags": [
+      "global software development",
+      "software development patterns",
+      "communication and coordination scenarios",
+      "knowledge sharing platform",
+      "GSD community web",
+      "distributed team collaboration"
+    ]
+  },
+  {
+    "paper_id": "04e26ccce187",
+    "broad_tags": [
+      "Software Engineering"
+    ],
+    "specific_tags": [
+      "global software engineering",
+      "research-to-practice gap",
+      "industry practitioner interviews",
+      "software project management",
+      "practitioner information sources",
+      "research impact evaluation"
+    ]
+  },
+  {
+    "paper_id": "940d5f1909e8",
+    "broad_tags": [
+      "Software Engineering",
+      "Information Systems"
+    ],
+    "specific_tags": [
+      "decision support system",
+      "global team management",
+      "global software development",
+      "expert usability evaluation",
+      "software engineering tool prototype",
+      "practitioner research transfer"
+    ]
+  },
+  {
+    "paper_id": "b83bebf255d0",
+    "broad_tags": [
+      "Software Engineering"
+    ],
+    "specific_tags": [
+      "open source software repository mining",
+      "qualitative data analysis",
+      "developer and user forum analysis",
+      "natural language archival data",
+      "open source electronic medical record",
+      "repeatable qualitative methodology"
+    ]
+  },
+  {
+    "paper_id": "d8c321f1516a",
+    "broad_tags": [
+      "Health Sciences",
+      "Gerontology",
+      "Digital Health"
+    ],
+    "specific_tags": [
+      "technology-enabled care",
+      "community-dwelling older adults",
+      "ageing in place",
+      "assistive and monitoring technologies",
+      "technology acceptability",
+      "rapid literature review"
+    ]
+  },
+  {
+    "paper_id": "c2120da41ed9",
+    "broad_tags": [
+      "Design",
+      "Disability Studies",
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "inclusive autism research",
+      "pre-participatory design",
+      "digital ethnography",
+      "tangible artefact making",
+      "researcher enculturation",
+      "autistic experiential contexts"
+    ]
+  },
+  {
+    "paper_id": "32781f0654a8",
+    "broad_tags": [
+      "Health Sciences",
+      "Digital Health"
+    ],
+    "specific_tags": [
+      "mobile health applications",
+      "musculoskeletal pain assessment",
+      "menopausal women",
+      "scoping review protocol",
+      "literature search strategies",
+      "study exclusion criteria"
+    ]
+  },
+  {
+    "paper_id": "e05a310205a8",
+    "broad_tags": [
+      "Health Sciences",
+      "Design",
+      "Oncology"
+    ],
+    "specific_tags": [
+      "design thinking",
+      "cancer care",
+      "oncology patient quality of life",
+      "healthcare service design",
+      "systematic literature review",
+      "patient-centered care"
+    ]
+  },
+  {
+    "paper_id": "07864ee1d7b3",
+    "broad_tags": [
+      "Human-Computer Interaction",
+      "Health Sciences",
+      "Psychology"
+    ],
+    "specific_tags": [
+      "virtual reality wellbeing intervention",
+      "family caregivers and care recipients",
+      "informal caregiving strain",
+      "emotional state assessment",
+      "dyadic mixed-methods study",
+      "social isolation relief"
+    ]
+  },
+  {
+    "paper_id": "6451907dc257",
+    "broad_tags": [
+      "Health Sciences",
+      "Artificial Intelligence"
+    ],
+    "specific_tags": [
+      "generative artificial intelligence in healthcare",
+      "bibliometric analysis",
+      "medical education",
+      "clinical decision-making",
+      "healthcare AI adoption",
+      "Scopus literature review"
+    ]
+  },
+  {
+    "paper_id": "38d9996a1697",
+    "broad_tags": [
+      "Human-Computer Interaction",
+      "Mechanical Engineering",
+      "Robotics"
+    ],
+    "specific_tags": [
+      "handheld haptic controller",
+      "multimodal kinaesthetic feedback",
+      "flywheel-gimbal actuator",
+      "torque and inertial feedback",
+      "impact simulation",
+      "haptic vibration generation"
+    ]
+  },
+  {
+    "paper_id": "647af6c72102",
+    "broad_tags": [
+      "Human-Computer Interaction",
+      "Art and Design"
+    ],
+    "specific_tags": [
+      "augmented reality public art",
+      "place-based storytelling",
+      "spatial artwork interaction",
+      "user experience evaluation",
+      "artist-developer collaboration",
+      "walking as creative method"
+    ]
+  },
+  {
+    "paper_id": "4aed17534b65",
+    "broad_tags": [
+      "Design",
+      "Environmental Studies"
+    ],
+    "specific_tags": [
+      "participatory design",
+      "socio-environmental challenges",
+      "reworlding",
+      "human and more-than-human interdependencies",
+      "participatory design capabilities",
+      "climate and health crises"
+    ]
+  },
+  {
+    "paper_id": "2783b356079f",
+    "broad_tags": [
+      "Design",
+      "Heritage Studies",
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "interactive exhibition design",
+      "critical heritage discourse",
+      "house museum experience",
+      "polyvocal narratives",
+      "dialogical interaction",
+      "reflective craft and design practice"
+    ]
+  },
+  {
+    "paper_id": "254629a09f20",
+    "broad_tags": [
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "skeuomorphic user interface design",
+      "flat design comparison",
+      "online banking usability",
+      "older adult user experience",
+      "user-centered prototyping",
+      "System Usability Scale evaluation"
+    ]
+  },
+  {
+    "paper_id": "d8d28368576d",
+    "broad_tags": [
+      "Machine Learning",
+      "Cybersecurity",
+      "Natural Language Processing"
+    ],
+    "specific_tags": [
+      "email spam detection",
+      "meta-learner ensemble classification",
+      "interpretable machine learning",
+      "deep learning spam classifiers",
+      "word embeddings and vectorization",
+      "Enron-Spam and TREC 2007 datasets"
+    ]
+  },
+  {
+    "paper_id": "0f716ce3cc27",
+    "broad_tags": [
+      "Natural Language Processing",
+      "Linguistics"
+    ],
+    "specific_tags": [
+      "Yorùbá natural language processing",
+      "low-resource African languages",
+      "tonal and morphologically rich languages",
+      "NLP datasets and resources",
+      "systematic literature review"
+    ]
+  },
+  {
+    "paper_id": "da0a66f4b1f7",
+    "broad_tags": [
+      "Transportation Engineering",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "traffic accident severity prediction",
+      "stacking ensemble machine learning",
+      "road traffic crash analysis",
+      "accident risk factors",
+      "class imbalance in crash data",
+      "road safety prevention"
+    ]
+  },
+  {
+    "paper_id": "5999cd52d74f",
+    "broad_tags": [
+      "Natural Language Processing"
+    ],
+    "specific_tags": [
+      "topic labeling",
+      "topic modeling interpretability",
+      "semantic label assignment",
+      "NLP evaluation methods",
+      "systematic literature review",
+      "web textual data analysis"
+    ]
+  },
+  {
+    "paper_id": "3ccf691c05fb",
+    "broad_tags": [
+      "Industrial Engineering",
+      "Artificial Intelligence",
+      "Information Systems"
+    ],
+    "specific_tags": [
+      "electronic document management system",
+      "standard operating procedures retrieval",
+      "manufacturing workflow efficiency",
+      "manufacturing downtime reduction",
+      "AI-assisted information retrieval",
+      "operator guidance systems"
+    ]
+  },
+  {
+    "paper_id": "8f5d95ff5494",
+    "broad_tags": [
+      "Industrial Engineering",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "Unified Namespace architecture",
+      "predictive and prescriptive maintenance",
+      "industrial equipment fault prediction",
+      "IT/OT interoperability",
+      "Industry 4.0 and Pharma 4.0",
+      "digital twin simulation"
+    ]
+  },
+  {
+    "paper_id": "5aea418e6cff",
+    "broad_tags": [
+      "Biomedical Engineering",
+      "Control Engineering"
+    ],
+    "specific_tags": [
+      "biomedical digital twin",
+      "Unified Namespace data hub",
+      "multiscale physiological modeling",
+      "real-time closed-loop control",
+      "physiological sensor integration",
+      "interoperable biomedical data"
+    ]
+  },
+  {
+    "paper_id": "63f1fbb7feef",
+    "broad_tags": [
+      "Computer Vision",
+      "Automotive Engineering"
+    ],
+    "specific_tags": [
+      "image signal processor tuning",
+      "automotive object detection",
+      "nighttime perception",
+      "raw Bayer image processing",
+      "CNN and transformer object detectors",
+      "distance-binned mAP evaluation"
+    ]
+  },
+  {
+    "paper_id": "ef402c761016",
+    "broad_tags": [
+      "Industrial Engineering",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "Unified Namespace",
+      "predictive and preventive maintenance",
+      "industrial digital twins",
+      "real-time sensor monitoring",
+      "electromechanical production plant",
+      "machine learning fault prediction"
+    ]
+  },
+  {
+    "paper_id": "450f46a07bb7",
+    "broad_tags": [
+      "Transportation Engineering",
+      "Computer Vision",
+      "Autonomous Systems"
+    ],
+    "specific_tags": [
+      "multimodal infrastructure node dataset",
+      "infrastructure-to-vehicle cooperative perception",
+      "intelligent transportation systems",
+      "C-V2X environmental mapping",
+      "aerial and roadside sensor fusion",
+      "autonomous vehicle occlusion mitigation"
+    ]
+  },
+  {
+    "paper_id": "8459220c92b5",
+    "broad_tags": [
+      "Applied Mathematics",
+      "Machine Learning",
+      "Physics"
+    ],
+    "specific_tags": [
+      "electrical impedance tomography",
+      "anisotropic media",
+      "inclusion detection and classification",
+      "Dirichlet-to-Neumann matrix",
+      "artificial neural networks and SVM",
+      "boundary electrostatic measurements"
+    ]
+  },
+  {
+    "paper_id": "80bb091e4182",
+    "broad_tags": [
+      "Remote Sensing",
+      "Machine Learning",
+      "Signal Processing"
+    ],
+    "specific_tags": [
+      "synthetic aperture radar image classification",
+      "convolutional neural networks",
+      "single scattering approximation",
+      "Sentinel-1 sea ice classification",
+      "object shape classification",
+      "SAR antenna height effects"
+    ]
+  },
+  {
+    "paper_id": "6091130b0e08",
+    "broad_tags": [
+      "Operations Research",
+      "Transportation Engineering"
+    ],
+    "specific_tags": [
+      "many-to-many dynamic ridesharing",
+      "participant role flexibility",
+      "high occupancy vehicle lanes",
+      "mixed integer linear programming",
+      "non-car-owning mobility participants",
+      "multi-transfer ride matching"
+    ]
+  },
+  {
+    "paper_id": "f226985a2eab",
+    "broad_tags": [],
+    "specific_tags": []
+  },
+  {
+    "paper_id": "8bd0644b4d04",
+    "broad_tags": [
+      "Machine Learning",
+      "Medical Imaging"
+    ],
+    "specific_tags": [
+      "breast cancer diagnosis",
+      "grammatical evolution",
+      "inherently interpretable models",
+      "imbalanced medical datasets",
+      "synthetic data augmentation",
+      "SMOTE ENN Mixup"
+    ]
+  },
+  {
+    "paper_id": "d20cef945829",
+    "broad_tags": [
+      "Machine Learning",
+      "Natural Language Processing"
+    ],
+    "specific_tags": [
+      "parameter-efficient fine-tuning",
+      "large language model adaptation",
+      "low-rank adaptation (LoRA)",
+      "parameter optimization algorithms",
+      "resource-constrained deep learning",
+      "energy-efficient LLM deployment"
+    ]
+  },
+  {
+    "paper_id": "1076a57ec955",
+    "broad_tags": [
+      "Biomedical Engineering",
+      "Machine Learning",
+      "Spectroscopy"
+    ],
+    "specific_tags": [
+      "Raman spectroscopy denoising",
+      "convolutional neural network",
+      "custom loss function",
+      "low signal-to-noise ratio spectra",
+      "biomedical spectral classification",
+      "spectral peak preservation"
+    ]
+  },
+  {
+    "paper_id": "e1f813e79b50",
+    "broad_tags": [
+      "Machine Learning",
+      "Data Science"
+    ],
+    "specific_tags": [
+      "partitioning-based principal component analysis",
+      "large-scale dataset compression",
+      "cell-based image PCA",
+      "band-based attribute partitioning",
+      "dimensionality reduction",
+      "reconstruction quality optimization"
+    ]
+  },
+  {
+    "paper_id": "6cf93f9f5a9a",
+    "broad_tags": [
+      "Machine Learning",
+      "Applied Mathematics"
+    ],
+    "specific_tags": [
+      "streaming principal component analysis",
+      "memory-limited online PCA",
+      "single-pass eigenvector convergence",
+      "spiked covariance model",
+      "time-varying systems",
+      "molecular dynamics simulations"
+    ]
+  },
+  {
+    "paper_id": "9d4b5181b97f",
+    "broad_tags": [
+      "Computer Science",
+      "Software Engineering"
+    ],
+    "specific_tags": [
+      "formal methods",
+      "software verification and validation",
+      "software system specification",
+      "ISoLA conference",
+      "doctoral symposium",
+      "software testing and certification"
+    ]
+  },
+  {
+    "paper_id": "044451f1b9f6",
+    "broad_tags": [
+      "Education",
+      "Information Systems"
+    ],
+    "specific_tags": [
+      "visual knowledge communication",
+      "visual modelling diagrams",
+      "interdisciplinary postgraduate education",
+      "blockchain and distributed ledger technology",
+      "environmental sustainability education",
+      "cross-disciplinary collaboration"
+    ]
+  },
+  {
+    "paper_id": "cb11d60364c3",
+    "broad_tags": [
+      "Artificial Intelligence",
+      "Retail Technology",
+      "Internet of Things"
+    ],
+    "specific_tags": [
+      "smart shopping cart",
+      "person-specific real-time tracking",
+      "reinforcement learning navigation",
+      "LSTM demand forecasting",
+      "edge-cloud retail architecture",
+      "automated point-of-sale billing"
+    ]
+  },
+  {
+    "paper_id": "79220f900db8",
+    "broad_tags": [
+      "Software Engineering",
+      "Educational Technology"
+    ],
+    "specific_tags": [
+      "international school collaboration",
+      "broker blockchain architecture",
+      "GDPR-compliant data exchange",
+      "smart contracts",
+      "requirements engineering",
+      "educational collaboration prototype"
+    ]
+  },
+  {
+    "paper_id": "e7b0e2e0886b",
+    "broad_tags": [
+      "Machine Learning",
+      "Natural Language Processing"
+    ],
+    "specific_tags": [
+      "parameter-efficient fine-tuning",
+      "low-rank adaptation (LoRA)",
+      "large language model adaptation",
+      "parameter optimization algorithms",
+      "resource-constrained deep learning",
+      "energy-efficient LLM deployment"
+    ]
+  },
+  {
+    "paper_id": "827934651620",
+    "broad_tags": [
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "neural network learning dynamics",
+      "representational geometry",
+      "pairwise cosine similarity",
+      "within-class and between-class similarity",
+      "training-time phase portrait",
+      "discrimination-dominant representation learning"
+    ]
+  },
+  {
+    "paper_id": "07d190d9bd95",
+    "broad_tags": [
+      "Education",
+      "Educational Technology"
+    ],
+    "specific_tags": [
+      "generative AI in secondary education",
+      "disadvantaged student attainment gap",
+      "special educational needs support",
+      "personalised student feedback",
+      "AI-assisted lesson planning",
+      "teacher workload reduction"
+    ]
+  },
+  {
+    "paper_id": "79e30c967b2a",
+    "broad_tags": [
+      "Education",
+      "Educational Technology",
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "extended reality in higher education",
+      "inclusive education",
+      "Universal Design for Learning",
+      "dynamic immersive learning spaces",
+      "hardware accessibility barriers",
+      "interactive system customization"
+    ]
+  },
+  {
+    "paper_id": "f3e005a4cfb5",
+    "broad_tags": [
+      "Health Informatics",
+      "Natural Language Processing",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "electronic health record summarization",
+      "ICU length of stay prediction",
+      "clinical progress notes",
+      "hybrid text summarization",
+      "structured and unstructured clinical data",
+      "hospital resource allocation"
+    ]
+  },
+  {
+    "paper_id": "5bb1f068eaa0",
+    "broad_tags": [
+      "Health Sciences",
+      "Palliative Care",
+      "Digital Health"
+    ],
+    "specific_tags": [
+      "virtual reality in palliative care",
+      "biopsychosocial patient outcomes",
+      "scoping literature review",
+      "healthcare virtual reality interventions",
+      "palliative care practice"
+    ]
+  },
+  {
+    "paper_id": "a9f45a52a64e",
+    "broad_tags": [
+      "Translation Studies",
+      "Psycholinguistics"
+    ],
+    "specific_tags": [
+      "translation evaluation",
+      "eye-tracking methodology",
+      "cognitive effort measurement",
+      "lexical feature processing",
+      "translator training and expertise",
+      "English-to-Spanish translation"
+    ]
+  },
+  {
+    "paper_id": "b4955cd209f5",
+    "broad_tags": [
+      "Food Science",
+      "Biochemistry"
+    ],
+    "specific_tags": [
+      "foodomics",
+      "food characterization",
+      "genomics and proteomics in food",
+      "metabolomics and lipidomics",
+      "food quality and authenticity",
+      "high-throughput food analysis",
+      "food microbiomics"
+    ]
+  },
+  {
+    "paper_id": "a2b134c61449",
+    "broad_tags": [
+      "Nutrition",
+      "Medicine",
+      "Neuroscience"
+    ],
+    "specific_tags": [
+      "cardio-neuro axis",
+      "cardiovascular and neurodegenerative diseases",
+      "chronic systemic inflammation",
+      "endothelial and neurovascular dysfunction",
+      "dysregulated lipid metabolism",
+      "dietary bioactive components",
+      "inflammation resolution"
+    ]
+  },
+  {
+    "paper_id": "ec6b9d5dbfcf",
+    "broad_tags": [
+      "Neuroscience",
+      "Genetics"
+    ],
+    "specific_tags": [
+      "autism spectrum disorder etiology",
+      "synaptic protein mutations",
+      "synaptopathy",
+      "synapse formation and function",
+      "synaptic signaling pathways",
+      "human genetic and animal models"
+    ]
+  },
+  {
+    "paper_id": "304a8bb2a3e9",
+    "broad_tags": [
+      "Computer Engineering",
+      "Evolutionary Computation"
+    ],
+    "specific_tags": [
+      "combinational logic circuit optimization",
+      "grammatical evolution",
+      "gate-level digital circuits",
+      "AES S-box building blocks",
+      "genetic algorithm comparison",
+      "Cartesian genetic programming"
+    ]
+  },
+  {
+    "paper_id": "64c693d20a27",
+    "broad_tags": [
+      "Biomedical Engineering",
+      "Machine Learning",
+      "Medical Imaging"
+    ],
+    "specific_tags": [
+      "breast cancer thermography",
+      "handheld infrared screening device",
+      "digital back-end processor",
+      "texture feature extraction",
+      "linear support vector machine classifier",
+      "low-resource cancer screening"
+    ]
+  },
+  {
+    "paper_id": "f0c746787bdb",
+    "broad_tags": [
+      "Evolutionary Computation",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "dynamic grammar pruning",
+      "grammatical evolution",
+      "symbolic regression",
+      "program size reduction",
+      "production ranking mechanism",
+      "genome bloat mitigation"
+    ]
+  },
+  {
+    "paper_id": "ea6496825695",
+    "broad_tags": [
+      "Evolutionary Computation",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "fuzzy pattern trees",
+      "fuzzy grammatical evolution",
+      "benchmark classification",
+      "Cartesian genetic programming comparison",
+      "grammar-based genetic programming",
+      "tree bloat reduction"
+    ]
+  },
+  {
+    "paper_id": "a431ed255026",
+    "broad_tags": [
+      "Software Engineering"
+    ],
+    "specific_tags": [
+      "aspect-oriented programming",
+      "empirical software engineering",
+      "software modularity and code size",
+      "software performance and evolution",
+      "programming language cognition",
+      "systematic literature review"
+    ]
+  },
+  {
+    "paper_id": "e773aac5c649",
+    "broad_tags": [
+      "Medicine",
+      "Neurology",
+      "Artificial Intelligence"
+    ],
+    "specific_tags": [
+      "large language model chatbots",
+      "neurological disorder diagnosis",
+      "clinical decision support in neurology",
+      "neuroscience hypothesis generation",
+      "cognitive modeling",
+      "PRISMA systematic review"
+    ]
+  },
+  {
+    "paper_id": "25ca697ab7c8",
+    "broad_tags": [
+      "Health Informatics",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "vitamin D deficiency severity prediction",
+      "non-invasive clinical screening",
+      "improved whale optimization algorithm",
+      "feature selection",
+      "multi-class medical classification",
+      "25-hydroxy vitamin D alternative"
+    ]
+  },
+  {
+    "paper_id": "4d5383ff7be2",
+    "broad_tags": [
+      "Epidemiology",
+      "Public Health",
+      "Data Science"
+    ],
+    "specific_tags": [
+      "COVID-19 epidemic forecasting",
+      "Fb-Prophet time series model",
+      "logistic growth projection",
+      "national infection trajectories",
+      "pandemic case prediction"
+    ]
+  },
+  {
+    "paper_id": "79511f061c6c",
+    "broad_tags": [
+      "Biomedical Engineering",
+      "Molecular Biology",
+      "Pharmacology"
+    ],
+    "specific_tags": [
+      "histidine-enhanced gene delivery",
+      "non-viral gene carriers",
+      "nucleic acid intracellular delivery",
+      "gene therapy for cancer and viral diseases",
+      "histidine-conjugated polymers",
+      "biocompatible gene vectors"
+    ]
+  },
+  {
+    "paper_id": "7cecff51c176",
+    "broad_tags": [
+      "Bioinformatics",
+      "Machine Learning",
+      "Pharmacology"
+    ],
+    "specific_tags": [
+      "COVID-19 drug repurposing",
+      "multimodal restricted Boltzmann machine",
+      "small molecule chemical structures",
+      "differentially expressed genes",
+      "multimodal feature integration",
+      "computational therapeutics"
+    ]
+  },
+  {
+    "paper_id": "9f9f337d1205",
+    "broad_tags": [
+      "Cheminformatics",
+      "Machine Learning",
+      "Pharmacology"
+    ],
+    "specific_tags": [
+      "druglikeness prediction",
+      "deep belief network",
+      "small molecule classification",
+      "molecular binary fingerprints",
+      "ZINC database",
+      "unsupervised pre-training in drug discovery"
+    ]
+  },
+  {
+    "paper_id": "c21a886967d7",
+    "broad_tags": [
+      "Computer Architecture",
+      "Embedded Systems"
+    ],
+    "specific_tags": [
+      "bit-serial dot-product unit",
+      "mixed-precision quantized neural networks",
+      "resource-constrained microcontrollers",
+      "low-bit neural network acceleration",
+      "IoT edge hardware",
+      "hardware area and memory efficiency"
+    ]
+  },
+  {
+    "paper_id": "f205ba017ae9",
+    "broad_tags": [
+      "Computer Engineering",
+      "Biometrics",
+      "Embedded Systems"
+    ],
+    "specific_tags": [
+      "iris localization hardware",
+      "visible wavelength iris biometrics",
+      "circular Hough transform",
+      "Sobel edge detection and median filtering",
+      "Zynq-7000 SoC FPGA",
+      "limbic and pupil boundary detection"
+    ]
+  },
+  {
+    "paper_id": "2cf7f3ca7a28",
+    "broad_tags": [
+      "Computer Engineering",
+      "Biometrics"
+    ],
+    "specific_tags": [
+      "memory-efficient circle Hough transform",
+      "FPGA hardware implementation",
+      "iris localization",
+      "coarse-to-fine accumulator arrays",
+      "inner and outer iris-circle detection",
+      "embedded biometric hardware"
+    ]
+  },
+  {
+    "paper_id": "68fa1e9da07f",
+    "broad_tags": [
+      "Computer Engineering",
+      "Biometrics"
+    ],
+    "specific_tags": [
+      "FPGA hardware accelerators",
+      "near-infrared iris localization",
+      "circular Hough transform hardware",
+      "pupillary and limbic boundary detection",
+      "edge-map generation",
+      "embedded iris recognition systems"
+    ]
+  },
+  {
+    "paper_id": "0a9e47fec76b",
+    "broad_tags": [
+      "Law",
+      "Criminal Justice"
+    ],
+    "specific_tags": [
+      "court intermediaries",
+      "vulnerable witness communication",
+      "Irish justice system",
+      "intermediary training readiness",
+      "simulated legal learning",
+      "mixed-methods practitioner survey"
+    ]
+  },
+  {
+    "paper_id": "f979fc6068e7",
+    "broad_tags": [
+      "Law",
+      "Criminology",
+      "Disability Studies"
+    ],
+    "specific_tags": [
+      "suspects with intellectual disabilities",
+      "Irish criminal procedure",
+      "pre-trial custodial framework",
+      "ideal offender theory",
+      "legal standing of vulnerable suspects",
+      "criminal justice policy reform"
+    ]
+  },
+  {
+    "paper_id": "6d681114120b",
+    "broad_tags": [
+      "Law",
+      "Criminal Justice"
+    ],
+    "specific_tags": [
+      "justice system intermediaries",
+      "vulnerable persons communication",
+      "stakeholder consensus study",
+      "modified nominal group technique",
+      "intermediary policy and practice priorities",
+      "cross-sectoral legal collaboration"
+    ]
+  },
+  {
+    "paper_id": "8856309e3809",
+    "broad_tags": [
+      "Law",
+      "Human Rights",
+      "Forensic Psychology"
+    ],
+    "specific_tags": [
+      "right to a fair trial",
+      "vulnerable pretrial suspects",
+      "European Court of Human Rights jurisprudence",
+      "Article 6 ECHR",
+      "intellectual and psychosocial disabilities",
+      "pretrial procedural safeguards"
+    ]
+  },
+  {
+    "paper_id": "68be24c6da90",
+    "broad_tags": [
+      "Law",
+      "Criminal Justice",
+      "Disability Studies"
+    ],
+    "specific_tags": [
+      "accused persons with intellectual disabilities",
+      "Irish policing interface",
+      "custodial legal safeguards",
+      "responsible adult safeguard",
+      "specialist police interviewers",
+      "international human rights obligations"
+    ]
+  },
+  {
+    "paper_id": "e4f516e7d73a",
+    "broad_tags": [
+      "Criminology",
+      "Human Geography",
+      "Sociology"
+    ],
+    "specific_tags": [
+      "hate crime victimisation",
+      "negotiation of public space",
+      "embodiment and spatial restriction",
+      "identity concealment",
+      "community dislocation",
+      "qualitative fieldwork in Ireland"
+    ]
+  },
+  {
+    "paper_id": "790e14603bd9",
+    "broad_tags": [
+      "Law",
+      "Criminal Law"
+    ],
+    "specific_tags": [
+      "Irish hate crime legislation",
+      "Criminal Justice (Hate Offences) Act 2024",
+      "demonstration of hatred test",
+      "mens rea and actus reus",
+      "Scottish hate crime law comparison",
+      "judicial scrutiny of statutory liability"
+    ]
+  },
+  {
+    "paper_id": "8985dc66c30e",
+    "broad_tags": [
+      "Criminology",
+      "Sociology",
+      "Gender and Sexuality Studies"
+    ],
+    "specific_tags": [
+      "anti-LGBT violence",
+      "hate crime victim status",
+      "discourses of normalisation",
+      "Foucauldian discourse analysis",
+      "victim self-identification barriers",
+      "homophobic and transphobic violence"
+    ]
+  },
+  {
+    "paper_id": "6875b1218d28",
+    "broad_tags": [
+      "Criminology",
+      "Law",
+      "Sociology"
+    ],
+    "specific_tags": [
+      "Irish Travellers",
+      "Mincéirs in police custody",
+      "Garda custody experiences",
+      "access to justice",
+      "ethnic minority policing",
+      "Irish criminal justice system"
+    ]
+  },
+  {
+    "paper_id": "36dc3c501dd3",
+    "broad_tags": [
+      "Criminology",
+      "Sociology"
+    ],
+    "specific_tags": [
+      "hate studies",
+      "disciplinary boundaries",
+      "hate crime conceptualisation",
+      "social hierarchy maintenance",
+      "continuum of hate"
+    ]
+  },
+  {
+    "paper_id": "156e59cbdba0",
+    "broad_tags": [],
+    "specific_tags": []
+  },
+  {
+    "paper_id": "064a5cfc04dc",
+    "broad_tags": [
+      "Public Health"
+    ],
+    "specific_tags": [
+      "cigarette vending machines",
+      "youth tobacco access",
+      "underage smoking prevention",
+      "adult proxy purchasing",
+      "Irish tobacco control legislation",
+      "cross-sectional online survey"
+    ]
+  },
+  {
+    "paper_id": "e4f97585cb87",
+    "broad_tags": [
+      "Public Health",
+      "Law"
+    ],
+    "specific_tags": [
+      "Irish alcohol enforcement legislation",
+      "Public Health (Alcohol) Act 2018",
+      "bottomless brunches",
+      "minimum unit pricing",
+      "commercial determinants of health",
+      "reduced-price alcohol promotions"
+    ]
+  },
+  {
+    "paper_id": "049013dbf40c",
+    "broad_tags": [
+      "Law"
+    ],
+    "specific_tags": [
+      "judicial bias and disqualification",
+      "objective bias legal test",
+      "Irish Supreme Court jurisprudence",
+      "judicial conduct and ethics guidelines",
+      "familial conflicts of interest",
+      "impartial adjudication"
+    ]
+  },
+  {
+    "paper_id": "6ad17d95a2be",
+    "broad_tags": [
+      "Law",
+      "Constitutional Law"
+    ],
+    "specific_tags": [
+      "Irish constitutional law",
+      "Article 26 abstract review",
+      "Judicial Appointments Commission Bill",
+      "seal of constitutionality",
+      "presidential bill referral",
+      "constitutional immunity"
+    ]
+  },
+  {
+    "paper_id": "e8e6ed9f3ffa",
+    "broad_tags": [
+      "Law",
+      "Political Science"
+    ],
+    "specific_tags": [
+      "Irish judicial appointments process",
+      "Seamus Woulfe controversy",
+      "Golfgate political controversy",
+      "judicial selection transparency",
+      "Oireachtas legislative reform",
+      "Supreme Court appointments"
+    ]
+  },
+  {
+    "paper_id": "9b823ce5bf47",
+    "broad_tags": [
+      "Law",
+      "Animal Welfare"
+    ],
+    "specific_tags": [
+      "EU Cat and Dog Fur Regulation",
+      "EU animal welfare legislation",
+      "fur import and export ban",
+      "regulatory enforcement deficits",
+      "European Commission compliance review"
+    ]
+  },
+  {
+    "paper_id": "bcde95525c7f",
+    "broad_tags": [
+      "Law",
+      "Sports Studies"
+    ],
+    "specific_tags": [
+      "Irish sports law",
+      "alternative dispute resolution in sport",
+      "judicial review of sports governing bodies",
+      "Just Sport Ireland",
+      "GAA Disputes Resolution Authority",
+      "sports arbitration and mediation"
+    ]
+  },
+  {
+    "paper_id": "6779edbd14cb",
+    "broad_tags": [
+      "Health and Social Care",
+      "Disability Studies"
+    ],
+    "specific_tags": [
+      "resident-to-resident aggression",
+      "residential disability care facilities",
+      "adult safeguarding",
+      "abuse allegation notifications",
+      "Irish social care regulation",
+      "long-term care safety"
+    ]
+  },
+  {
+    "paper_id": "405b399b40e4",
+    "broad_tags": [
+      "Health and Social Care",
+      "Public Policy",
+      "Disability Studies"
+    ],
+    "specific_tags": [
+      "residential disability care regulation",
+      "care quality inspectors",
+      "regulatory implementation experiences",
+      "health and social care safeguarding",
+      "focus group thematic analysis",
+      "Irish regulatory oversight"
+    ]
+  },
+  {
+    "paper_id": "834d38f935ef",
+    "broad_tags": [
+      "Health and Social Care",
+      "Public Policy",
+      "Disability Studies"
+    ],
+    "specific_tags": [
+      "residential disability services",
+      "statutory care regulation compliance",
+      "care facility manager perspectives",
+      "health and social care quality and safety",
+      "qualitative interview study",
+      "regulatory implementation"
+    ]
+  },
+  {
+    "paper_id": "c325709fc5e2",
+    "broad_tags": [
+      "Health and Social Care",
+      "Public Policy",
+      "Disability Studies"
+    ],
+    "specific_tags": [
+      "regulatory non-compliance",
+      "residential disability services in Ireland",
+      "care inspection data analysis",
+      "governance and management failings",
+      "documentation quality in social care",
+      "retrospective thematic analysis"
+    ]
+  },
+  {
+    "paper_id": "b6eb1fc0345b",
+    "broad_tags": [
+      "Health Services Research",
+      "Implementation Science"
+    ],
+    "specific_tags": [
+      "health and social care standards",
+      "implementation strategy selection",
+      "digital support tool co-design",
+      "SITAS intervention",
+      "Medical Research Council complex interventions framework",
+      "programme theory development"
+    ]
+  },
+  {
+    "paper_id": "a48aabb63255",
+    "broad_tags": [
+      "Health Services Research",
+      "Implementation Science"
+    ],
+    "specific_tags": [
+      "health and social care standards",
+      "implementation strategy selection",
+      "digital support tool co-design",
+      "SITAS intervention",
+      "research-to-practice gap",
+      "enablers and barriers to standards implementation"
+    ]
+  },
+  {
+    "paper_id": "b7d403facc72",
+    "broad_tags": [
+      "Law",
+      "Criminal Law"
+    ],
+    "specific_tags": [
+      "specific victim statutory term",
+      "Criminal Justice (Hate Offences) Act 2024",
+      "Scottish hate crime law influence",
+      "penal statutory interpretation",
+      "legal transplantation",
+      "Irish criminal law"
+    ]
+  },
+  {
+    "paper_id": "534cbe2afdf9",
+    "broad_tags": [
+      "Law",
+      "Neuroscience",
+      "Forensic Psychology"
+    ],
+    "specific_tags": [
+      "psychopathy in criminal law",
+      "neurobiological basis of psychopathy",
+      "PCL-R assessment limitations",
+      "dimensional vs binary psychopathy",
+      "neuroscience replication crisis",
+      "workplace psychopathy"
+    ]
+  },
+  {
+    "paper_id": "e05844d934d8",
+    "broad_tags": [
+      "Law",
+      "Bioethics"
+    ],
+    "specific_tags": [
+      "commercial surrogacy prohibition",
+      "altruistic surrogacy regulation",
+      "Health (Assisted Human Reproduction) Act 2024",
+      "domestic and international surrogacy",
+      "surrogacy intermediary payments",
+      "Irish family law"
+    ]
+  },
+  {
+    "paper_id": "ae23b2f37b01",
+    "broad_tags": [
+      "Law",
+      "Human Rights"
+    ],
+    "specific_tags": [
+      "cross-border surrogacy",
+      "European Court of Human Rights",
+      "right to respect for private life",
+      "margin of appreciation",
+      "legal parentage recognition",
+      "non-traditional family formations"
+    ]
+  },
+  {
+    "paper_id": "9f031a114765",
+    "broad_tags": [
+      "Law",
+      "European Union Law"
+    ],
+    "specific_tags": [
+      "LGBTQI+ parent families",
+      "cross-border legal parentage recognition",
+      "EU free movement rights",
+      "limping legal parentage",
+      "CJEU V.M.A. v. Stolichna obshtina",
+      "same-sex parent-child relationships"
+    ]
+  },
+  {
+    "paper_id": "53c20cfded2c",
+    "broad_tags": [
+      "Law",
+      "Gender Studies"
+    ],
+    "specific_tags": [
+      "assisted human reproduction regulation",
+      "Health (Assisted Human Reproduction) Bill 2022",
+      "normative family constructions",
+      "gendered statutory language",
+      "binary view of reproduction",
+      "exclusionary AHR access"
+    ]
+  },
+  {
+    "paper_id": "60c964af806c",
+    "broad_tags": [
+      "Law",
+      "Insurance and Risk Management"
+    ],
+    "specific_tags": [
+      "automated vehicle liability",
+      "German Road Traffic Act",
+      "motor insurance subrogation claims",
+      "manufacturer vs vehicle owner liability",
+      "third-party claimant protection",
+      "liability cost allocation"
+    ]
+  },
+  {
+    "paper_id": "007df830e4ff",
+    "broad_tags": [
+      "Sociology",
+      "Migration Studies",
+      "Gender Studies"
+    ],
+    "specific_tags": [
+      "return migration in China",
+      "rural-urban migration",
+      "young migrant mothers in Beijing",
+      "constructivist grounded theory",
+      "migrant women adaptive agency",
+      "multi-local settlement decisions"
+    ]
+  }
+]

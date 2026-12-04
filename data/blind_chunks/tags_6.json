@@ -1,0 +1,1593 @@
+[
+  {
+    "paper_id": "81291435551f",
+    "broad_tags": [
+      "Computer Vision",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "autonomous driving scene categorization",
+      "variational autoencoders",
+      "unsupervised representation learning",
+      "global image descriptors",
+      "latent space embeddings",
+      "urban and rural scene classification"
+    ]
+  },
+  {
+    "paper_id": "f03ad4552b68",
+    "broad_tags": [
+      "Robotics",
+      "Computer Vision",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "6-DOF robotic grasp quality prediction",
+      "convolutional neural networks",
+      "camera pose generalization",
+      "grasp orientation estimation",
+      "mobile robot manipulation",
+      "synthetic grasp datasets"
+    ]
+  },
+  {
+    "paper_id": "3acedc62e47c",
+    "broad_tags": [
+      "Computer Vision",
+      "Robotics"
+    ],
+    "specific_tags": [
+      "monocular bird's-eye-view segmentation",
+      "vision transformers",
+      "autonomous vehicle perception",
+      "multi-scale feature representation",
+      "panoptic semantic mapping",
+      "near-field environment modeling"
+    ]
+  },
+  {
+    "paper_id": "bef97f02f320",
+    "broad_tags": [
+      "Geomatics",
+      "Remote Sensing"
+    ],
+    "specific_tags": [
+      "drone mapping over featureless terrain",
+      "direct georeferencing",
+      "low-cost GNSS and IMU sensors",
+      "IMU tilt error correction",
+      "aerial image registration",
+      "structure from motion alternatives"
+    ]
+  },
+  {
+    "paper_id": "10fbf2b0d397",
+    "broad_tags": [
+      "Sociology",
+      "Urban Studies",
+      "Social Policy"
+    ],
+    "specific_tags": [
+      "homelessness in Lisbon",
+      "homeless population socio-demographic profiling",
+      "municipal homelessness counting methodology",
+      "homeless service users",
+      "housing insecurity and employability",
+      "urban social intervention planning"
+    ]
+  },
+  {
+    "paper_id": "6cffe5601cb9",
+    "broad_tags": [
+      "Sociology",
+      "Urban Studies"
+    ],
+    "specific_tags": [
+      "housing social movements",
+      "activist knowledge production",
+      "Dublin housing struggles",
+      "cross-movement advocacy spillover",
+      "epistemic practices in activism",
+      "grassroots strategic housing action"
+    ]
+  },
+  {
+    "paper_id": "f7fe23cea88d",
+    "broad_tags": [
+      "History",
+      "Political Science"
+    ],
+    "specific_tags": [
+      "Popular Front of Moldova",
+      "late Soviet Moldovan politics",
+      "local coordination committees",
+      "pan-Romanian nationalism",
+      "dissolution of Soviet power",
+      "archival political history"
+    ]
+  },
+  {
+    "paper_id": "22e6d860b37f",
+    "broad_tags": [
+      "History",
+      "Political Science"
+    ],
+    "specific_tags": [
+      "Transnistrian worker activism",
+      "1989 Moldovan language law strikes",
+      "United Soviet of Work Collectives",
+      "Russian-speaking labor mobilization",
+      "late Soviet political destabilization",
+      "local political elite power vacuum"
+    ]
+  },
+  {
+    "paper_id": "fafc95d1d00e",
+    "broad_tags": [
+      "History",
+      "Political Science"
+    ],
+    "specific_tags": [
+      "Bulgarian minority in Moldova",
+      "Soviet Union collapse",
+      "Taraclia regional politics",
+      "Gagauz autonomy movement",
+      "ethnic minority political alignment",
+      "center-periphery pragmatism in Moldova"
+    ]
+  },
+  {
+    "paper_id": "87121089336b",
+    "broad_tags": [
+      "Software Engineering",
+      "Formal Methods"
+    ],
+    "specific_tags": [
+      "formalized requirements refactoring",
+      "fretish requirement language",
+      "Metric Temporal Logic verification",
+      "semantic preservation guarantees",
+      "Mu-FRET refactoring tool",
+      "requirements engineering catalogues"
+    ]
+  },
+  {
+    "paper_id": "84900d64f1ff",
+    "broad_tags": [
+      "Formal Methods",
+      "Software Engineering"
+    ],
+    "specific_tags": [
+      "autonomous hybrid systems",
+      "structured natural language specifications",
+      "Formal Requirements Elicitation Tool",
+      "differential dynamic logic",
+      "deductive verification contracts",
+      "safety-critical intelligent control"
+    ]
+  },
+  {
+    "paper_id": "b1afef1fd536",
+    "broad_tags": [
+      "Machine Learning",
+      "Formal Methods"
+    ],
+    "specific_tags": [
+      "differentiable logics",
+      "constraint-guided neural network training",
+      "formal verification of machine learning",
+      "logical background knowledge encoding",
+      "neural network safety properties",
+      "neuro-symbolic learning evaluation"
+    ]
+  },
+  {
+    "paper_id": "d11d2d1c0ab7",
+    "broad_tags": [
+      "Public Health",
+      "Urban Planning",
+      "Environmental Economics"
+    ],
+    "specific_tags": [
+      "urban green infrastructure",
+      "public health economic valuation",
+      "ecosystem-based climate change adaptation",
+      "urban land cover change",
+      "human health and wellbeing outcomes",
+      "economic framing for urban policy"
+    ]
+  },
+  {
+    "paper_id": "3afa87e14047",
+    "broad_tags": [
+      "International Law"
+    ],
+    "specific_tags": [
+      "Genocide Convention Article 6",
+      "universal criminal jurisdiction",
+      "extraterritorial jurisdiction over genocide",
+      "customary international law",
+      "state practice and opinio juris",
+      "international criminal adjudication"
+    ]
+  },
+  {
+    "paper_id": "f51daad1b348",
+    "broad_tags": [
+      "International Law",
+      "History"
+    ],
+    "specific_tags": [
+      "United Kingdom foreign legal policy",
+      "universal jurisdiction over atrocity crimes",
+      "post-World War II international treaties",
+      "travaux preparatoires analysis",
+      "historical piracy and slave trade jurisdiction",
+      "UK National Archives legal history"
+    ]
+  },
+  {
+    "paper_id": "0897608e29f8",
+    "broad_tags": [
+      "Criminology",
+      "Law"
+    ],
+    "specific_tags": [
+      "sentencing disparities in Ireland",
+      "non-Irish national prisoners",
+      "racial bias in criminal justice",
+      "Irish Prison Service data analysis",
+      "inward migration and imprisonment",
+      "criminal sentencing outcomes"
+    ]
+  },
+  {
+    "paper_id": "935e2834b412",
+    "broad_tags": [
+      "Human Rights Law",
+      "Social Policy"
+    ],
+    "specific_tags": [
+      "UN Convention on the Rights of Persons with Disabilities",
+      "post-2008 austerity measures",
+      "right to a minimum standard of living",
+      "Ireland and United Kingdom welfare cuts",
+      "Article 28 CRPD compliance",
+      "disability rights under economic crisis"
+    ]
+  },
+  {
+    "paper_id": "b7028feb399a",
+    "broad_tags": [
+      "European Union Law",
+      "Human Rights Law"
+    ],
+    "specific_tags": [
+      "Recast Reception Conditions Directive",
+      "asylum seekers with disabilities",
+      "EU asylum law reform",
+      "UN CRPD obligations in the EU",
+      "European refugee reception systems",
+      "disability rights in migration law"
+    ]
+  },
+  {
+    "paper_id": "6becb6f284c7",
+    "broad_tags": [
+      "Criminology",
+      "Public Policy"
+    ],
+    "specific_tags": [
+      "Irish forensic DNA database",
+      "managerialism in criminal justice",
+      "DNA database policy implementation",
+      "criminal justice efficiency and governance",
+      "forensic policy stakeholder interviews"
+    ]
+  },
+  {
+    "paper_id": "74d153506f0f",
+    "broad_tags": [
+      "Criminology"
+    ],
+    "specific_tags": [
+      "criminal justice policy narratives",
+      "narrative emplotment in penology",
+      "penal policy and practice developments",
+      "multi-level criminological analysis",
+      "agonistic discourse in criminal justice"
+    ]
+  },
+  {
+    "paper_id": "175f4f75b7e9",
+    "broad_tags": [
+      "Theology",
+      "Religious Studies"
+    ],
+    "specific_tags": [
+      "Paschal Triduum liturgy",
+      "Easter Sunday liturgical hours",
+      "post-Vatican II liturgical reform",
+      "Roman Catholic Lauds and Vespers",
+      "liturgical theology of the Resurrection"
+    ]
+  },
+  {
+    "paper_id": "2bcbdc058aa7",
+    "broad_tags": [
+      "Legal History",
+      "Comparative Law"
+    ],
+    "specific_tags": [
+      "legal history of the British Empire",
+      "legal transfer in the common law world",
+      "imperial legal geography",
+      "comparative colonial legal systems",
+      "imperial legislative and interpretative models"
+    ]
+  },
+  {
+    "paper_id": "e46187016391",
+    "broad_tags": [
+      "Design Studies",
+      "Criminology",
+      "Public Administration"
+    ],
+    "specific_tags": [
+      "human-centred design",
+      "restorative practices",
+      "structured dialogue methodologies",
+      "public service design and reform",
+      "participation and empathy in practice",
+      "cross-disciplinary framework comparison"
+    ]
+  },
+  {
+    "paper_id": "b1393cba53e8",
+    "broad_tags": [
+      "Criminology",
+      "Public Policy"
+    ],
+    "specific_tags": [
+      "restorative justice implementation in Europe",
+      "national restorative justice strategies",
+      "policymaker and practitioner engagement",
+      "cross-national criminal justice reform",
+      "victim and offender participation",
+      "multi-country policy evaluation"
+    ]
+  },
+  {
+    "paper_id": "b81573d97f3c",
+    "broad_tags": [
+      "Law",
+      "Public Policy",
+      "Criminology"
+    ],
+    "specific_tags": [
+      "Irish drug law reform",
+      "decriminalization of personal drug possession",
+      "Citizens' Assembly on Drugs Use",
+      "evidence-based drug policy",
+      "comparative drug legal frameworks"
+    ]
+  },
+  {
+    "paper_id": "8dd6f8813ebb",
+    "broad_tags": [
+      "Public Health",
+      "Criminology"
+    ],
+    "specific_tags": [
+      "drug-related interpersonal violence",
+      "public health violence prevention",
+      "illicit drug policy in Ireland",
+      "alternatives to criminalization",
+      "interdisciplinary violence analysis"
+    ]
+  },
+  {
+    "paper_id": "6697404390b6",
+    "broad_tags": [
+      "Criminology",
+      "Public Policy"
+    ],
+    "specific_tags": [
+      "restorative justice in England and Wales",
+      "All-Party Parliamentary Group recommendations",
+      "criminal justice cultural barriers",
+      "restorative justice service oversight",
+      "Victims' Code of Practice",
+      "procedural barriers to restorative justice"
+    ]
+  },
+  {
+    "paper_id": "ab9c45374268",
+    "broad_tags": [
+      "Human Rights Law",
+      "Criminal Law",
+      "European Union Law"
+    ],
+    "specific_tags": [
+      "human right to restorative justice",
+      "European criminal law",
+      "Council of Europe legal frameworks",
+      "criteria for recognizing new human rights",
+      "victim-offender dialogue rights"
+    ]
+  },
+  {
+    "paper_id": "d92dc8869dab",
+    "broad_tags": [
+      "Criminology",
+      "Sociology"
+    ],
+    "specific_tags": [
+      "foreign national prisoners in Ireland",
+      "prisoner family ties maintenance",
+      "barriers to international prison visits",
+      "financial and emotional strain of imprisonment",
+      "qualitative prison interviews",
+      "prisoner family support services"
+    ]
+  },
+  {
+    "paper_id": "729a3b39584f",
+    "broad_tags": [
+      "Criminology",
+      "Gender Studies"
+    ],
+    "specific_tags": [
+      "female foreign national prisoners",
+      "Dóchas Centre women's prison",
+      "gendered pains of imprisonment",
+      "intersectional prison disadvantage",
+      "prisoner agency and resistance",
+      "Irish female incarceration experiences"
+    ]
+  },
+  {
+    "paper_id": "458d73ee5af6",
+    "broad_tags": [
+      "Criminology",
+      "Sociology"
+    ],
+    "specific_tags": [
+      "foreign national prisoners in Ireland",
+      "racism and discrimination in prisons",
+      "prison staff-inmate relations",
+      "inter-prisoner race relations",
+      "qualitative multi-prison study",
+      "differential treatment in custody"
+    ]
+  },
+  {
+    "paper_id": "4e95fef6e27b",
+    "broad_tags": [
+      "Criminology",
+      "Religious Studies"
+    ],
+    "specific_tags": [
+      "foreign national prisoners in Ireland",
+      "religious expression in prisons",
+      "religious dietary accommodation",
+      "Irish Prison Service policy",
+      "European prison religious practice"
+    ]
+  },
+  {
+    "paper_id": "cbe6978b3da2",
+    "broad_tags": [
+      "Criminology",
+      "Public Health"
+    ],
+    "specific_tags": [
+      "COVID-19 cocooning in Irish prisons",
+      "elderly and medically vulnerable prisoners",
+      "prison oversight during pandemics",
+      "Office of the Inspector of Prisons",
+      "prisoner isolation and wellbeing",
+      "participatory prisoner journal research"
+    ]
+  },
+  {
+    "paper_id": "7c7e727fdb86",
+    "broad_tags": [
+      "Criminology",
+      "Political Science"
+    ],
+    "specific_tags": [
+      "Northern Ireland republican paramilitaries",
+      "recruitment into violent extremism",
+      "general strain theory of terrorism",
+      "social learning theory in radicalization",
+      "Belfast community history of violence",
+      "paramilitary engagement factors"
+    ]
+  },
+  {
+    "paper_id": "7d8d998ea5a7",
+    "broad_tags": [
+      "Psychology",
+      "Criminology"
+    ],
+    "specific_tags": [
+      "white supremacist group membership",
+      "nonideological drivers of extremism",
+      "psychological rewards of extremist groups",
+      "disengagement from white supremacy",
+      "good lives model of rehabilitation",
+      "former extremist qualitative interviews"
+    ]
+  },
+  {
+    "paper_id": "1db82539617d",
+    "broad_tags": [
+      "Health Policy",
+      "Political Economy",
+      "Social Policy"
+    ],
+    "specific_tags": [
+      "private equity in long-term care",
+      "comparative long-term care systems",
+      "United States Ireland and Poland LTC",
+      "private equity regulation in eldercare",
+      "population aging policy responses",
+      "for-profit care business strategies"
+    ]
+  },
+  {
+    "paper_id": "22a3c4b358de",
+    "broad_tags": [
+      "Health Policy",
+      "Political Economy"
+    ],
+    "specific_tags": [
+      "private equity investment in Ireland",
+      "financialization of health care",
+      "Irish nursing homes and home care",
+      "long-term care market composition",
+      "private for-profit care providers",
+      "investor market entry strategies"
+    ]
+  },
+  {
+    "paper_id": "af989ebc10e8",
+    "broad_tags": [
+      "Political Science",
+      "Social Policy"
+    ],
+    "specific_tags": [
+      "institutional business power",
+      "private home care providers in Ireland",
+      "marketization of European home care",
+      "corporate influence on long-term care policy",
+      "for-profit social service provision"
+    ]
+  },
+  {
+    "paper_id": "89d4ce6190f8",
+    "broad_tags": [
+      "Health Policy",
+      "Sociology"
+    ],
+    "specific_tags": [
+      "home care worker working conditions",
+      "COVID-19 pandemic care labor",
+      "public versus private care providers",
+      "marketization of Irish home care",
+      "care workforce survey analysis"
+    ]
+  },
+  {
+    "paper_id": "45c7ecb372c8",
+    "broad_tags": [
+      "Law",
+      "Environmental Law"
+    ],
+    "specific_tags": [
+      "North-South Irish legal mapping",
+      "comparative land law in Ireland",
+      "cross-border environmental governance",
+      "Brexit regulatory alignment",
+      "land use and water protection law",
+      "Irish and Northern Irish law reform"
+    ]
+  },
+  {
+    "paper_id": "44c765e58913",
+    "broad_tags": [
+      "Political Science",
+      "Environmental Policy",
+      "Public Administration"
+    ],
+    "specific_tags": [
+      "European Green Deal implementation",
+      "turbulent governance theory",
+      "European Commission policymaking",
+      "EU environmental policy under crisis",
+      "democratic backsliding and pandemic disruption"
+    ]
+  },
+  {
+    "paper_id": "0e74a02a9e2a",
+    "broad_tags": [
+      "Political Science",
+      "Agricultural Policy"
+    ],
+    "specific_tags": [
+      "post-Brexit British agricultural policy",
+      "Common Agricultural Policy exit",
+      "devolved UK agricultural administrations",
+      "input throughput and output legitimacy",
+      "turbulent governance in Brexit",
+      "agricultural subsidies and regulatory standards"
+    ]
+  },
+  {
+    "paper_id": "5457241ccf4f",
+    "broad_tags": [
+      "Public Health",
+      "Public Policy"
+    ],
+    "specific_tags": [
+      "national pandemic governance",
+      "COVID-19 public health responses",
+      "pandemic preparedness deficits",
+      "global economic impact of COVID-19"
+    ]
+  },
+  {
+    "paper_id": "d8a3d4dabbdd",
+    "broad_tags": [
+      "Environmental Policy",
+      "Law",
+      "Political Science"
+    ],
+    "specific_tags": [
+      "Northern Ireland environmental governance",
+      "post-Brexit environmental regulation",
+      "devolved government collapse",
+      "environmental policy stagnation",
+      "UK post-Brexit governance reform"
+    ]
+  },
+  {
+    "paper_id": "4f974ff7132a",
+    "broad_tags": [
+      "Political Science",
+      "Peace and Conflict Studies"
+    ],
+    "specific_tags": [
+      "preventing and countering violent extremism",
+      "civil society discursive resistance",
+      "counter-hegemonic peacebuilding practices",
+      "critical discourse analysis of P/CVE",
+      "global-local security power relations"
+    ]
+  },
+  {
+    "paper_id": "049a294549af",
+    "broad_tags": [
+      "Higher Education",
+      "Sociology"
+    ],
+    "specific_tags": [
+      "decolonization in Irish universities",
+      "internationalization of higher education",
+      "race and gender in academia",
+      "immigrant student experiences",
+      "institutional racism and colonial legacies",
+      "neoliberal university critiques"
+    ]
+  },
+  {
+    "paper_id": "51ee67b2ca5e",
+    "broad_tags": [
+      "Development Studies",
+      "Political Economy",
+      "Gender Studies"
+    ],
+    "specific_tags": [
+      "African lion economies",
+      "gendered impacts of industrialization",
+      "low-wage labor-intensive manufacturing",
+      "Asian development policy lessons",
+      "women's economic participation constraints",
+      "African political economy"
+    ]
+  },
+  {
+    "paper_id": "4929d0788905",
+    "broad_tags": [
+      "Sociology",
+      "Social Policy",
+      "Political Science"
+    ],
+    "specific_tags": [
+      "neoliberalism in community development",
+      "Irish community activation policy",
+      "individualization of poverty",
+      "democratic deliberation and dissent",
+      "community fragmentation and structural inequality"
+    ]
+  },
+  {
+    "paper_id": "3985378fff77",
+    "broad_tags": [
+      "Law",
+      "Social Sciences"
+    ],
+    "specific_tags": [
+      "doctrinal legal research methodology",
+      "socio-legal research tensions",
+      "interdisciplinary law and social science",
+      "doctoral legal scholarship",
+      "methodological pluralism in law schools"
+    ]
+  },
+  {
+    "paper_id": "93e50f38428f",
+    "broad_tags": [
+      "Law"
+    ],
+    "specific_tags": [
+      "Malaysian defamation law",
+      "defamatory half-truths",
+      "WhatsApp group defamation liability",
+      "Malaysian Federal Court jurisprudence",
+      "common law defamation precedent",
+      "reporting arrests and acquittals"
+    ]
+  },
+  {
+    "paper_id": "3f74ff36b94c",
+    "broad_tags": [
+      "Information Science",
+      "Metascience"
+    ],
+    "specific_tags": [
+      "academic journal simultaneous submissions",
+      "peer review workflow optimization",
+      "exclusive option mechanism",
+      "duplicate peer review prevention",
+      "scholarly publishing delays"
+    ]
+  },
+  {
+    "paper_id": "ca0b5f9688f5",
+    "broad_tags": [
+      "International Law",
+      "Bibliometrics"
+    ],
+    "specific_tags": [
+      "Global South international law scholarship",
+      "academic publishing geographic disparities",
+      "elite international law journals",
+      "authorship and editorship representation",
+      "Web of Science bibliometric analysis",
+      "Global North dominance in legal publishing"
+    ]
+  },
+  {
+    "paper_id": "98af110141e3",
+    "broad_tags": [
+      "International Law"
+    ],
+    "specific_tags": [
+      "International Criminal Court jurisprudence",
+      "marginalization of African domestic law",
+      "ICC judicial citation analysis",
+      "Rome Statute statutory interpretation",
+      "Western legal dominance in international law"
+    ]
+  },
+  {
+    "paper_id": "d8ad3ead3c0f",
+    "broad_tags": [
+      "Law",
+      "Sociology of Science"
+    ],
+    "specific_tags": [
+      "legal scholarship topic selection",
+      "chilling and warming effects in academia",
+      "publish-or-perish pressures",
+      "academic self-censorship and power",
+      "reflexive sociology of legal research"
+    ]
+  },
+  {
+    "paper_id": "05c26f92cfe1",
+    "broad_tags": [
+      "Economics",
+      "European Union Law",
+      "Political Economy"
+    ],
+    "specific_tags": [
+      "ten-year economic impact of Brexit",
+      "EU single market exit consequences",
+      "Brexit lessons for Switzerland",
+      "post-Brexit legal uncertainty",
+      "UK economic growth and net migration",
+      "regulatory and fiscal outcomes of Brexit"
+    ]
+  },
+  {
+    "paper_id": "8aeecd630774",
+    "broad_tags": [
+      "European Union Law",
+      "Human Rights Law"
+    ],
+    "specific_tags": [
+      "EU accession to the ECHR",
+      "revised Draft Accession Agreement 2023",
+      "co-respondent procedural mechanism",
+      "Court of Justice of the European Union",
+      "EU mutual trust principle",
+      "ECHR advisory opinion requests"
+    ]
+  },
+  {
+    "paper_id": "864b809d2c64",
+    "broad_tags": [
+      "European Union Law",
+      "Human Rights Law"
+    ],
+    "specific_tags": [
+      "EU Charter of Fundamental Rights Article 22",
+      "cultural religious and linguistic diversity",
+      "EU fundamental rights commentary",
+      "EU constitutional pluralism"
+    ]
+  },
+  {
+    "paper_id": "c0845eccc931",
+    "broad_tags": [
+      "European Union Law",
+      "Human Rights Law"
+    ],
+    "specific_tags": [
+      "EU Charter of Fundamental Rights Article 5",
+      "prohibition of slavery and forced labour",
+      "EU fundamental rights commentary",
+      "anti-trafficking and labor rights in EU law"
+    ]
+  },
+  {
+    "paper_id": "c6544864f8aa",
+    "broad_tags": [
+      "European Union Law",
+      "Human Rights Law"
+    ],
+    "specific_tags": [
+      "EU Charter of Fundamental Rights Article 1",
+      "human dignity in EU law",
+      "EU fundamental rights commentary",
+      "foundational European human rights"
+    ]
+  },
+  {
+    "paper_id": "2c47f4581285",
+    "broad_tags": [
+      "European Union Law",
+      "Human Rights Law"
+    ],
+    "specific_tags": [
+      "EU Charter of Fundamental Rights Article 10",
+      "freedom of thought conscience and religion",
+      "EU fundamental rights commentary",
+      "religious freedom in European law"
+    ]
+  },
+  {
+    "paper_id": "9d0ee42abb97",
+    "broad_tags": [
+      "Digital Health",
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "mental health chatbot event log analysis",
+      "ChatPal positive psychology chatbot",
+      "digital intervention user engagement",
+      "user behavior clustering",
+      "conversational user interface analytics",
+      "mood logging feature usage"
+    ]
+  },
+  {
+    "paper_id": "d7bd42a59fbe",
+    "broad_tags": [
+      "Digital Health",
+      "Psychology"
+    ],
+    "specific_tags": [
+      "multilingual mental well-being chatbot",
+      "ChatPal multicenter intervention study",
+      "rural mental health support",
+      "positive psychology digital exercises",
+      "mindfulness and mood logging interventions",
+      "pre-post mental well-being evaluation"
+    ]
+  },
+  {
+    "paper_id": "8fced80bb33b",
+    "broad_tags": [
+      "Digital Health",
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "mental health chatbot event log analysis",
+      "ChatPal positive psychology chatbot",
+      "digital intervention user engagement",
+      "user behavior clustering",
+      "conversational user interface analytics",
+      "mood logging feature usage"
+    ]
+  },
+  {
+    "paper_id": "88e61180fb78",
+    "broad_tags": [
+      "Software Engineering",
+      "Quantum Computing"
+    ],
+    "specific_tags": [
+      "quantum software testing",
+      "large-scale quantum quality assurance",
+      "classical simulation limits",
+      "testing on real quantum hardware",
+      "quantum software engineering challenges"
+    ]
+  },
+  {
+    "paper_id": "efff2cf57a30",
+    "broad_tags": [
+      "Software Engineering",
+      "Cybersecurity"
+    ],
+    "specific_tags": [
+      "Secure DevOps for cyber-physical systems",
+      "regulated critical infrastructure software",
+      "continuous development and maintenance",
+      "industrial DevOps practice survey",
+      "safety and security integration in CPS"
+    ]
+  },
+  {
+    "paper_id": "54895bdf2a64",
+    "broad_tags": [
+      "Cybersecurity",
+      "Health Informatics"
+    ],
+    "specific_tags": [
+      "blockchain policy-based access control",
+      "electronic health record security",
+      "smart contract access governance",
+      "GDPR-compliant healthcare data exchange",
+      "unauthorized medical data access prevention"
+    ]
+  },
+  {
+    "paper_id": "fbd20f4b6ce5",
+    "broad_tags": [
+      "Cybersecurity",
+      "Distributed Systems"
+    ],
+    "specific_tags": [
+      "blockchain-based data breach detection",
+      "personal data breach monitoring",
+      "smart contract security mechanisms",
+      "consensus algorithms for breach detection",
+      "cybersecurity survey and taxonomy"
+    ]
+  },
+  {
+    "paper_id": "b7e5300354b4",
+    "broad_tags": [
+      "Cybersecurity",
+      "Privacy Engineering"
+    ],
+    "specific_tags": [
+      "blockchain dynamic consent management",
+      "decentralized data controllers",
+      "encrypted on-chain consent storage",
+      "privacy-preserving data sharing",
+      "data subject empowerment"
+    ]
+  },
+  {
+    "paper_id": "35ec3aae61a8",
+    "broad_tags": [
+      "Cybersecurity",
+      "Privacy Engineering",
+      "Health Informatics"
+    ],
+    "specific_tags": [
+      "dynamic consent management systems",
+      "differential privacy and zero-knowledge proofs",
+      "formal privacy and security definitions",
+      "GDPR data protection compliance",
+      "e-healthcare consent governance",
+      "decentralized data protection"
+    ]
+  },
+  {
+    "paper_id": "acbf53a57c79",
+    "broad_tags": [
+      "Health Informatics",
+      "Data Management"
+    ],
+    "specific_tags": [
+      "healthcare data provenance",
+      "GDPR-compliant provenance tracking",
+      "patient data lineage and auditing",
+      "systematic literature review in e-health",
+      "clinical data origin verification"
+    ]
+  },
+  {
+    "paper_id": "726aae6a851e",
+    "broad_tags": [
+      "Bioinformatics",
+      "Animal Science",
+      "Genetics"
+    ],
+    "specific_tags": [
+      "Bos indicus multi-omics network analysis",
+      "epistatic SNP-SNP interactions",
+      "cattle residual feed intake",
+      "ruminal methane emission genetics",
+      "Nelore cattle rumen microbiome",
+      "mRNA and miRNA expression profiling"
+    ]
+  },
+  {
+    "paper_id": "f81902fcb314",
+    "broad_tags": [
+      "Microbiology",
+      "Animal Science",
+      "Bioinformatics"
+    ],
+    "specific_tags": [
+      "rumen microbiome metatranscriptomics",
+      "Bos indicus methane emissions",
+      "agro-industrial by-product cattle diets",
+      "methanogenic metabolic pathways",
+      "rumen bacterial and archaeal gene expression"
+    ]
+  },
+  {
+    "paper_id": "d95e90e410c3",
+    "broad_tags": [
+      "Bioinformatics",
+      "Microbiology"
+    ],
+    "specific_tags": [
+      "microbial miRNA binding site prediction",
+      "HolomiRA Snakemake bioinformatics pipeline",
+      "host-microbiota small RNA communication",
+      "Prokka microbial genome annotation",
+      "RNAHybrid and RNAup target accessibility"
+    ]
+  },
+  {
+    "paper_id": "1ca8f0cab0a5",
+    "broad_tags": [
+      "Bioinformatics",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "alignment-free bacterial taxonomy classification",
+      "genomic language models",
+      "16S rRNA sequence embeddings",
+      "cosine similarity species classification",
+      "mislabeled genomic sequence detection"
+    ]
+  },
+  {
+    "paper_id": "b8d40f48fbfb",
+    "broad_tags": [
+      "Higher Education",
+      "Educational Technology"
+    ],
+    "specific_tags": [
+      "academic integrity after generative AI",
+      "university student perspectives on integrity",
+      "Artificial Intelligence Assessment Scale",
+      "GenAI assessment frameworks",
+      "learner guidance and integrity education"
+    ]
+  },
+  {
+    "paper_id": "56b01142ac0f",
+    "broad_tags": [
+      "Higher Education"
+    ],
+    "specific_tags": [
+      "cross-faculty academic integrity survey",
+      "disciplinary differences in misconduct",
+      "generative AI academic misconduct",
+      "student awareness of integrity policies",
+      "in-lecture academic integrity discussions"
+    ]
+  },
+  {
+    "paper_id": "2d34c78fb943",
+    "broad_tags": [
+      "Wireless Communications",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "cellular-connected UAV altitude optimization",
+      "deep reinforcement learning",
+      "base station interference mitigation",
+      "urban building blockage modeling",
+      "UAV throughput and spectral efficiency"
+    ]
+  },
+  {
+    "paper_id": "9c46a464c606",
+    "broad_tags": [
+      "Wireless Communications",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "automatic modulation classification",
+      "gated recurrent unit neural networks",
+      "cognitive radio dynamic spectrum access",
+      "resource-constrained IoT end-devices",
+      "wireless spectral coexistence"
+    ]
+  },
+  {
+    "paper_id": "01f86a5379a9",
+    "broad_tags": [
+      "Wireless Communications",
+      "Cybersecurity"
+    ],
+    "specific_tags": [
+      "wireless sensor network interference detection",
+      "GPS edge device security",
+      "in-phase and quadrature-phase signal analysis",
+      "low-complexity interference classification",
+      "malicious wireless jamming diagnostics"
+    ]
+  },
+  {
+    "paper_id": "eb300722d538",
+    "broad_tags": [
+      "Telecommunications",
+      "Signal Processing"
+    ],
+    "specific_tags": [
+      "molecular communication receiver design",
+      "time-varying Poisson channels with memory",
+      "advection-diffusion molecular channels",
+      "inter-symbol interference linear filtering",
+      "enzymatic reaction channel modeling",
+      "low-complexity symbol detection"
+    ]
+  },
+  {
+    "paper_id": "c850134b28ac",
+    "broad_tags": [
+      "Telecommunications",
+      "Synthetic Biology"
+    ],
+    "specific_tags": [
+      "molecular communication retroactivity mitigation",
+      "downstream-to-upstream signal back-propagation",
+      "retroactivity suppressor binding",
+      "biochemical signaling information fidelity"
+    ]
+  },
+  {
+    "paper_id": "1b712908b8e9",
+    "broad_tags": [
+      "Computational Biology",
+      "Telecommunications",
+      "Oncology"
+    ],
+    "specific_tags": [
+      "glioblastoma multiforme tumor growth modeling",
+      "inter-cellular molecular communication",
+      "voxel-based bio-nanomachine networks",
+      "glioma stem cell and glioma cell signaling",
+      "grow-or-go tumor phenotype dynamics",
+      "cellular mutual information propagation"
+    ]
+  },
+  {
+    "paper_id": "d5d2f36d64af",
+    "broad_tags": [
+      "Edge Computing",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "all in-edge deep learning",
+      "edge intelligence architectures",
+      "on-edge model training and inference",
+      "latency and communication cost reduction",
+      "edge AI privacy preservation"
+    ]
+  },
+  {
+    "paper_id": "17d9a0cc93c9",
+    "broad_tags": [
+      "Computer Networks"
+    ],
+    "specific_tags": [
+      "software-defined networking",
+      "cloud data center network management",
+      "programmatic network configuration",
+      "multi-tenant dynamic traffic profiles",
+      "data center networking survey"
+    ]
+  },
+  {
+    "paper_id": "bdcc39c76375",
+    "broad_tags": [
+      "Computer Networks"
+    ],
+    "specific_tags": [
+      "OpenFlow rule update latency",
+      "data center network switches",
+      "software-defined networking flow tables",
+      "temporary packet tunneling",
+      "dynamic flow path establishment"
+    ]
+  },
+  {
+    "paper_id": "5f103e4d395c",
+    "broad_tags": [
+      "Software Engineering",
+      "Artificial Intelligence"
+    ],
+    "specific_tags": [
+      "self-adaptive systems runtime reasoning",
+      "AI automated planning",
+      "Continuous Adaptive Requirement Engineering",
+      "knowledge-based adaptation architectures",
+      "runtime requirements satisfaction"
+    ]
+  },
+  {
+    "paper_id": "1fcd4048af34",
+    "broad_tags": [
+      "Software Engineering"
+    ],
+    "specific_tags": [
+      "models at runtime",
+      "self-adaptive software system assurance",
+      "continuous lifecycle verification",
+      "runtime requirements fulfillment",
+      "dynamic adaptation correctness"
+    ]
+  },
+  {
+    "paper_id": "3e5ecd7be503",
+    "broad_tags": [
+      "Software Engineering",
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "usability-focused requirements engineering",
+      "accessibility requirements elicitation",
+      "non-functional user requirements",
+      "early-stage software usability design"
+    ]
+  },
+  {
+    "paper_id": "0a28f40d9fd5",
+    "broad_tags": [
+      "Biomedical Engineering",
+      "Signal Processing",
+      "Psychophysiology"
+    ],
+    "specific_tags": [
+      "dataset-agnostic ECG signal quality assessment",
+      "psychophysiological signal analysis",
+      "autonomic nervous system waveform integrity",
+      "affective state physiological measurement",
+      "cross-dataset ECG artifact robustness"
+    ]
+  },
+  {
+    "paper_id": "6152cad9b451",
+    "broad_tags": [
+      "Medical Imaging",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "GAN mode collapse mitigation",
+      "adaptive input-image normalization",
+      "synthetic X-ray image generation",
+      "intra-class and inter-class diversity",
+      "imbalanced biomedical dataset augmentation"
+    ]
+  },
+  {
+    "paper_id": "76a6be7018a4",
+    "broad_tags": [
+      "Machine Learning",
+      "Health Informatics",
+      "AI Ethics"
+    ],
+    "specific_tags": [
+      "healthcare AI bias detection",
+      "intersectional fairness evaluation",
+      "FAIR-MED explainable AI framework",
+      "Compound Fairness Score",
+      "model-agnostic clinical fairness auditing",
+      "demographic bias in medical classification"
+    ]
+  },
+  {
+    "paper_id": "063a03245cdb",
+    "broad_tags": [
+      "Neuroimaging",
+      "Biomedical Engineering",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "resting-state fMRI functional connectivity",
+      "Alzheimer's disease and MCI classification",
+      "discrete wavelet transform brain networks",
+      "multi-scale graph theoretical analysis",
+      "dynamic time-frequency brain activity"
+    ]
+  },
+  {
+    "paper_id": "80ef3892e0f2",
+    "broad_tags": [
+      "Cybersecurity",
+      "Cryptocurrencies"
+    ],
+    "specific_tags": [
+      "Bisq decentralized cryptocurrency exchange",
+      "Bitcoin address clustering heuristics",
+      "decentralized autonomous organization privacy",
+      "peer-to-peer network data linkage",
+      "blockchain de-anonymization analysis"
+    ]
+  },
+  {
+    "paper_id": "567b3c5220c1",
+    "broad_tags": [
+      "Cybersecurity",
+      "Cryptocurrencies"
+    ],
+    "specific_tags": [
+      "Bisq DAO participant privacy",
+      "Bitcoin blockchain address clustering",
+      "peer-to-peer trading and voting linkage",
+      "multi-alias deanonymization",
+      "decentralized exchange metadata leakage"
+    ]
+  },
+  {
+    "paper_id": "fc88c934b9be",
+    "broad_tags": [
+      "Cybersecurity",
+      "Cryptocurrencies"
+    ],
+    "specific_tags": [
+      "cryptocurrency airdrop privacy risks",
+      "cross-blockchain address clustering",
+      "Clam Bitcoin Litecoin Dogecoin linkage",
+      "multi-chain entity de-anonymization",
+      "address reuse across blockchains"
+    ]
+  },
+  {
+    "paper_id": "d967650a85d1",
+    "broad_tags": [
+      "Cybersecurity",
+      "Cryptocurrencies"
+    ],
+    "specific_tags": [
+      "Bitcoin address clustering effectiveness",
+      "transaction microstructure heuristics",
+      "Bitcoin address reuse analysis",
+      "high-centrality super-clusters",
+      "longitudinal blockchain entity mapping"
+    ]
+  },
+  {
+    "paper_id": "e6904a66be4b",
+    "broad_tags": [
+      "Digital Humanities",
+      "Cultural Heritage Studies"
+    ],
+    "specific_tags": [
+      "street art digital archiving",
+      "ephemeral cultural heritage preservation",
+      "Arches Heritage Management Framework",
+      "CIDOC-CRM semantic interoperability",
+      "photogrammetry and georeferencing",
+      "community participatory heritagisation"
+    ]
+  },
+  {
+    "paper_id": "677b4c649237",
+    "broad_tags": [
+      "Cloud Computing",
+      "Green Computing"
+    ],
+    "specific_tags": [
+      "cloud data center energy optimization",
+      "network slicing-ring fencing ratio",
+      "iterative energy minimization heuristic",
+      "network churn power reduction",
+      "sustainable cloud computing orchestration"
+    ]
+  },
+  {
+    "paper_id": "a2c772e0af59",
+    "broad_tags": [
+      "Wireless Communications"
+    ],
+    "specific_tags": [
+      "polar code error performance",
+      "pilot symbol assisted modulation",
+      "Ricean fading industrial channels",
+      "reliability-latency trade-off",
+      "multipath and Doppler channel estimation"
+    ]
+  },
+  {
+    "paper_id": "48698dff2a39",
+    "broad_tags": [
+      "Wireless Communications",
+      "Industrial Engineering"
+    ],
+    "specific_tags": [
+      "polar code design optimization",
+      "industrial wireless communications",
+      "ultra-reliable low-latency communications",
+      "Industry 4.0 modular manufacturing cells",
+      "flexible factory connectivity"
+    ]
+  },
+  {
+    "paper_id": "12f9cce832f4",
+    "broad_tags": [
+      "Wireless Communications"
+    ],
+    "specific_tags": [
+      "polar code performance in Rayleigh fading",
+      "industrial URLLC radio channels",
+      "Doppler shift and delay spread modeling",
+      "pilot-assisted transmission channel estimation",
+      "Industry 4.0 wireless reliability"
+    ]
+  },
+  {
+    "paper_id": "20bdfa11bbc4",
+    "broad_tags": [
+      "Wireless Communications"
+    ],
+    "specific_tags": [
+      "LoRaWAN site survey methodology",
+      "anisotropic long-range radio propagation",
+      "log-distance path loss modeling",
+      "rural hilly terrain coverage mapping",
+      "disjoint survey path measurement"
+    ]
+  },
+  {
+    "paper_id": "f59a4fd2771a",
+    "broad_tags": [
+      "Human-Computer Interaction",
+      "Knowledge Engineering",
+      "Digital Humanities"
+    ],
+    "specific_tags": [
+      "human-centered systems and ontologies",
+      "tacit knowledge preservation",
+      "bottom-up cultural heritage digitization",
+      "participatory action research labs",
+      "complex adaptive research systems",
+      "ENRICHER human-centered methodology"
+    ]
+  },
+  {
+    "paper_id": "e72927ca4aed",
+    "broad_tags": [
+      "Quantum Communications",
+      "Optical Engineering"
+    ],
+    "specific_tags": [
+      "quantum communications ATP systems",
+      "acquisition tracking and pointing",
+      "free-space optical beam alignment",
+      "state-of-the-art quantum link pointing"
+    ]
+  },
+  {
+    "paper_id": "42637eb522e1",
+    "broad_tags": [
+      "Quantum Communications",
+      "Optical Engineering"
+    ],
+    "specific_tags": [
+      "satellite quantum entanglement distribution",
+      "stratospheric airborne parabolic reflectors",
+      "satellite-to-ground quantum key distribution",
+      "atmospheric attenuation mitigation",
+      "virtual transmitter optical relay",
+      "quantum bit error rate reduction"
+    ]
+  },
+  {
+    "paper_id": "f98125e22078",
+    "broad_tags": [
+      "Quantum Communications",
+      "Quantum Optics"
+    ],
+    "specific_tags": [
+      "zero-added-loss multiplexing source simulation",
+      "heralded EPR entangled photon pairs",
+      "NetSquid quantum network simulation",
+      "spontaneous parametric down-conversion",
+      "DWDM optical filtering and Hong-Ou-Mandel visibility",
+      "fidelity and entanglement rate trade-offs"
+    ]
+  },
+  {
+    "paper_id": "8b1a2c74e797",
+    "broad_tags": [
+      "Cybersecurity",
+      "Post-Quantum Cryptography"
+    ],
+    "specific_tags": [
+      "quantum-resistant zero-trust AI security",
+      "category theory security modeling",
+      "lattice-based post-quantum cryptography",
+      "crypto-agile AI access micro-segmentation",
+      "ESP32 embedded PQC implementation"
+    ]
+  },
+  {
+    "paper_id": "86cb304b5c10",
+    "broad_tags": [
+      "Quantum Communications",
+      "Optical Engineering"
+    ],
+    "specific_tags": [
+      "satellite quantum key distribution in Ireland",
+      "optical ground station geographic diversity",
+      "cloud cover and weather availability analysis",
+      "space-to-Earth single-photon transmission",
+      "European space quantum networking"
+    ]
+  },
+  {
+    "paper_id": "5121ea402a0c",
+    "broad_tags": [
+      "Quantum Communications",
+      "Computer Networks"
+    ],
+    "specific_tags": [
+      "quantum optical network control protocols",
+      "entangled photon pair verification",
+      "quantum memory entanglement swapping",
+      "classical-quantum fiber channel coexistence",
+      "spontaneous Raman scattering noise mitigation"
+    ]
+  },
+  {
+    "paper_id": "c3bcc1c1758c",
+    "broad_tags": [
+      "Distributed Systems",
+      "Edge Computing",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "computing continuum data replication",
+      "deep reinforcement learning placement",
+      "smart city heterogeneous SLO management",
+      "multi-objective latency and energy optimization",
+      "locality-aware adaptive replication"
+    ]
+  }
+]

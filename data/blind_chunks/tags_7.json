@@ -1,0 +1,1271 @@
+[
+  {
+    "paper_id": "a5f8699347e8",
+    "broad_tags": ["Distributed Systems", "Cloud Computing", "Machine Learning"],
+    "specific_tags": [
+      "Edge-to-Cloud computing continuum",
+      "SLO-aware data replication",
+      "Multi-agent reinforcement learning",
+      "Replica placement optimization",
+      "Data consistency trade-offs",
+      "Smart city IoT infrastructure"
+    ]
+  },
+  {
+    "paper_id": "e0d7ceb1b929",
+    "broad_tags": ["Computer Networking", "Machine Learning"],
+    "specific_tags": [
+      "Network Function Virtualization",
+      "SLA violation prediction",
+      "Multi-label deep neural network",
+      "Latency-critical applications",
+      "Quality of Service management",
+      "Virtualized network resource provisioning"
+    ]
+  },
+  {
+    "paper_id": "93c6b6075951",
+    "broad_tags": ["Telecommunications", "Electrical Engineering"],
+    "specific_tags": [
+      "Internet of Paint",
+      "Microstrip patch antenna",
+      "150 GHz transceiver design",
+      "In-paint wireless channel modeling",
+      "Lateral wave propagation",
+      "Antenna orientation optimization"
+    ]
+  },
+  {
+    "paper_id": "dab15660f813",
+    "broad_tags": ["Telecommunications", "Nanotechnology"],
+    "specific_tags": [
+      "Internet of Paint",
+      "Terahertz wireless communication",
+      "Embedded nano-scale devices",
+      "Stratified lossy media propagation",
+      "Nano-network sensing applications",
+      "Sub-THz transceiver challenges"
+    ]
+  },
+  {
+    "paper_id": "baaab7eee18c",
+    "broad_tags": ["Telecommunications", "Nanotechnology"],
+    "specific_tags": [
+      "Internet of Paint",
+      "Sub-terahertz channel modeling",
+      "Nano-scale radio communication",
+      "Multipath lateral wave propagation",
+      "Paint refractive index path loss",
+      "In-paint channel capacity analysis"
+    ]
+  },
+  {
+    "paper_id": "8bbcc5f772e5",
+    "broad_tags": ["Telecommunications", "Planetary Science"],
+    "specific_tags": [
+      "Terahertz wireless propagation",
+      "Dust storm signal attenuation",
+      "Monte Carlo photon simulation",
+      "Mie and Rayleigh scattering models",
+      "Martian atmospheric communication",
+      "Outdoor point-to-point channel capacity"
+    ]
+  },
+  {
+    "paper_id": "be8d23b9d171",
+    "broad_tags": ["Telecommunications", "Planetary Science"],
+    "specific_tags": [
+      "Terahertz path loss analysis",
+      "Martian atmospheric gas composition",
+      "Mars Climate Database simulation",
+      "HITRAN molecular absorption modeling",
+      "Martian dust storm attenuation",
+      "Surface-based planetary wireless links"
+    ]
+  },
+  {
+    "paper_id": "197e7ffeb80a",
+    "broad_tags": ["Cloud Computing", "Information Systems"],
+    "specific_tags": [
+      "Cloud trust label system",
+      "Cloud service transparency",
+      "Consumer trust in cloud adoption",
+      "Cloud provider trustworthiness communication",
+      "Quality of Service disclosure"
+    ]
+  },
+  {
+    "paper_id": "6bb2465e8bd0",
+    "broad_tags": ["Cloud Computing", "Information Systems", "Business"],
+    "specific_tags": [
+      "Cloud service brokerage",
+      "B2B cloud marketplaces",
+      "Business application marketplaces",
+      "API marketplaces",
+      "Cloud supply chain intermediation",
+      "Enterprise cloud value capture"
+    ]
+  },
+  {
+    "paper_id": "e17199b865d6",
+    "broad_tags": ["Cloud Computing", "Information Systems"],
+    "specific_tags": [
+      "Cloud trust labels",
+      "Consumer trust perceptions",
+      "Cloud service adoption barriers",
+      "Business decision-maker experiment",
+      "Cloud provider trustworthiness",
+      "Service and security transparency"
+    ]
+  },
+  {
+    "paper_id": "2b534578e41e",
+    "broad_tags": ["Cloud Computing", "Software Engineering"],
+    "specific_tags": [
+      "Serverless cloud computing",
+      "Function-as-a-Service platforms",
+      "Hyperscale cloud providers",
+      "Enterprise platform feature analysis",
+      "Application auto-scaling",
+      "Cloud reference architecture"
+    ]
+  },
+  {
+    "paper_id": "280f29785268",
+    "broad_tags": ["Cloud Computing", "Signal Processing"],
+    "specific_tags": [
+      "Cloud platform anomaly detection",
+      "Wavelet-based analysis framework",
+      "Multi-dimensional metric monitoring",
+      "Time-frequency domain analysis",
+      "Cloud service reliability",
+      "On-demand provisioning monitoring"
+    ]
+  },
+  {
+    "paper_id": "e1ae2695a4f6",
+    "broad_tags": ["Machine Learning", "Cybersecurity", "Speech Processing"],
+    "specific_tags": [
+      "Deepfake audio detection",
+      "Low-resource language forensics",
+      "Urdu synthetic speech benchmark",
+      "Convolutional and transformer audio classifiers",
+      "MFCC and LFCC acoustic features",
+      "Whisper-based spoofing detection"
+    ]
+  },
+  {
+    "paper_id": "28bb50754f2c",
+    "broad_tags": ["Machine Learning", "Mechanical Engineering"],
+    "specific_tags": [
+      "Remaining useful life estimation",
+      "Prognostic health management",
+      "Temporal convolutional networks",
+      "Recurrent skip connections",
+      "Industrial sensor time-series modeling",
+      "Predictive maintenance optimization"
+    ]
+  },
+  {
+    "paper_id": "c30b812c8d02",
+    "broad_tags": ["Artificial Intelligence", "Industrial Engineering"],
+    "specific_tags": [
+      "Industrial knowledge graphs",
+      "Knowledge graph link prediction",
+      "Knowledge graph embedding models",
+      "Industry 4.0 data integration",
+      "Football manufacturing production line",
+      "TransE and ComplEx evaluation"
+    ]
+  },
+  {
+    "paper_id": "399256bc980b",
+    "broad_tags": [],
+    "specific_tags": []
+  },
+  {
+    "paper_id": "d0292848abb2",
+    "broad_tags": ["Applied Mathematics", "Mathematical Physics"],
+    "specific_tags": [
+      "Camassa-Holm equation",
+      "Dressing method",
+      "Matrix Lax pair",
+      "Soliton and cuspon interactions",
+      "Inverse scattering method",
+      "Integrable nonlinear partial differential equations"
+    ]
+  },
+  {
+    "paper_id": "0ed074141226",
+    "broad_tags": ["Applied Mathematics", "Fluid Dynamics"],
+    "specific_tags": [
+      "Kaup-Boussinesq equation",
+      "Shallow-water soliton solutions",
+      "Inverse scattering transform",
+      "Riemann-Hilbert problem",
+      "Energy-dependent spectral problems",
+      "Integrable hydrodynamic systems"
+    ]
+  },
+  {
+    "paper_id": "1cb834000029",
+    "broad_tags": ["Applied Mathematics", "Fluid Dynamics"],
+    "specific_tags": [
+      "Extreme Stokes waves",
+      "Subsurface pressure distribution",
+      "Finite-depth water waves",
+      "Nonlinear water wave analysis",
+      "Crest-to-trough pressure monotonicity"
+    ]
+  },
+  {
+    "paper_id": "7a276f4a5c52",
+    "broad_tags": ["Criminology", "Education"],
+    "specific_tags": [
+      "Prison officer training",
+      "Correctional staff education",
+      "Recruitment training programs",
+      "Correctional workforce preparation",
+      "Scoping literature review"
+    ]
+  },
+  {
+    "paper_id": "9099ebc2e1b3",
+    "broad_tags": ["Psychology", "Health Sciences", "Social Work"],
+    "specific_tags": [
+      "Direct care worker burnout",
+      "Work-related stress in disability services",
+      "Intellectual disability care staff",
+      "Occupational well-being and retention",
+      "Challenging behavior stress factors",
+      "Workplace coping strategies"
+    ]
+  },
+  {
+    "paper_id": "7c431c4451ba",
+    "broad_tags": ["Education", "Public Policy"],
+    "specific_tags": [
+      "ECVET vocational credit system",
+      "ECTS higher education credits",
+      "European credit transfer permeability",
+      "Vocational and higher education bridging",
+      "EU education policy implementation"
+    ]
+  },
+  {
+    "paper_id": "8e3fccdf35a8",
+    "broad_tags": ["Human-Computer Interaction", "Music Technology"],
+    "specific_tags": [
+      "Mixed reality musical instrument",
+      "Holographic gesture-based interface",
+      "Meta Quest 3 hand tracking",
+      "Real-time step sequencer",
+      "3D audio waveform visualization",
+      "Live looping flute performance"
+    ]
+  },
+  {
+    "paper_id": "18be4df11a79",
+    "broad_tags": ["Cybersecurity", "Robotics"],
+    "specific_tags": [
+      "Autonomous UAV cybersecurity",
+      "Cyber-physical system threat taxonomy",
+      "Cross-layer UAV attack surface",
+      "Onboard intelligence security risks",
+      "Unmanned aerial vehicle mission integrity"
+    ]
+  },
+  {
+    "paper_id": "a69a34e28dce",
+    "broad_tags": ["Cybersecurity", "Robotics"],
+    "specific_tags": [
+      "False data injection attacks",
+      "GPS and LiDAR spoofing",
+      "UAV package delivery security",
+      "PX4 autopilot and ROS testbed",
+      "Obstacle avoidance manipulation",
+      "Real-time UAV attack detection"
+    ]
+  },
+  {
+    "paper_id": "c11489bd00c6",
+    "broad_tags": ["Education", "Computer Science Education"],
+    "specific_tags": [
+      "Primary school digital technology curriculum",
+      "Out-of-field teacher professional development",
+      "Play-based computing pedagogy",
+      "Computational thinking instruction",
+      "Teacher digital competency building",
+      "Irish NCCA curriculum reform"
+    ]
+  },
+  {
+    "paper_id": "dc634c671a77",
+    "broad_tags": ["Software Engineering", "Ethics"],
+    "specific_tags": [
+      "Technical debt in critical infrastructure",
+      "Digital ethics in software engineering",
+      "Societal cost of technical debt",
+      "Ethical debt modeling",
+      "Computing ethics case studies"
+    ]
+  },
+  {
+    "paper_id": "d244e1ccaeea",
+    "broad_tags": ["Computer Science Education", "Ethics"],
+    "specific_tags": [
+      "Digital ethics curriculum",
+      "Cyberharassment on social media",
+      "Consequence scanning in software design",
+      "Automated harassment mechanisms",
+      "Computer science ethics case studies"
+    ]
+  },
+  {
+    "paper_id": "57dab102f983",
+    "broad_tags": ["Computer Science Education", "Ethics"],
+    "specific_tags": [
+      "Digital ethics curriculum",
+      "Programming ethics case studies",
+      "First-year computer science instruction",
+      "Software quality and user harm",
+      "Developer ethical awareness"
+    ]
+  },
+  {
+    "paper_id": "b8e3002ea728",
+    "broad_tags": ["Education", "Ethics"],
+    "specific_tags": [
+      "Ethics of educational gamification",
+      "Digital nudging in classrooms",
+      "Student autonomy and persuasive design",
+      "Points, leaderboards, and badges",
+      "Ethical instructional design framework"
+    ]
+  },
+  {
+    "paper_id": "074f79f44a0e",
+    "broad_tags": ["Remote Sensing", "Computer Vision", "Machine Learning"],
+    "specific_tags": [
+      "Satellite imagery cloud removal",
+      "Generative adversarial networks",
+      "Denoising diffusion models",
+      "Geospatial image reconstruction",
+      "Spatial and structural fidelity comparison",
+      "Optical remote sensing restoration"
+    ]
+  },
+  {
+    "paper_id": "ab293b63c747",
+    "broad_tags": ["Remote Sensing", "Computer Vision", "Machine Learning"],
+    "specific_tags": [
+      "Geospatial scene reconstruction",
+      "Cloud-covered satellite imagery restoration",
+      "GANs versus diffusion models",
+      "Optical satellite image inpainting",
+      "Synthetic aperture radar limitations",
+      "Computational efficiency in remote sensing"
+    ]
+  },
+  {
+    "paper_id": "f0f4512883a6",
+    "broad_tags": ["Computer Science Education", "Gender Studies"],
+    "specific_tags": [
+      "Gender equality in informatics",
+      "Minerva Informatics Equality Award",
+      "Women in academic computing",
+      "Diversity and inclusion best practices",
+      "European higher education initiatives",
+      "Career-stage support actions"
+    ]
+  },
+  {
+    "paper_id": "f2e628ffe9f2",
+    "broad_tags": ["Computer Science Education", "Artificial Intelligence"],
+    "specific_tags": [
+      "Large language models in higher education",
+      "Open-book versus closed-book examinations",
+      "Applied machine learning assessment",
+      "LLM output detection techniques",
+      "Academic integrity and tampered outputs",
+      "Staff-student collaborative evaluation"
+    ]
+  },
+  {
+    "paper_id": "fc57b45eb232",
+    "broad_tags": ["Political Science", "Law", "Peace and Conflict Studies"],
+    "specific_tags": [
+      "Post-conflict territorial autonomy agreements",
+      "Legalization of peace agreements",
+      "Peace agreement durability",
+      "Survival analysis and Cox regression",
+      "Conflict resolution institutional design"
+    ]
+  },
+  {
+    "paper_id": "66995c5e735c",
+    "broad_tags": ["Law", "Education"],
+    "specific_tags": [
+      "Game-based legal education",
+      "Immigration and asylum law pedagogy",
+      "Experiential learning with video games",
+      "Authentic assessment design",
+      "Reflective blog assessment",
+      "Papers, Please classroom case study"
+    ]
+  },
+  {
+    "paper_id": "ba24635cd4d9",
+    "broad_tags": ["Political Science", "Peace and Conflict Studies"],
+    "specific_tags": [
+      "Sudan and South Sudan peace agreements",
+      "Post-conflict statebuilding",
+      "North-South Sudanese conflict",
+      "Governance crises in South Sudan",
+      "Sustainable peacebuilding",
+      "Transitional justice"
+    ]
+  },
+  {
+    "paper_id": "5bf496f5c688",
+    "broad_tags": ["Peace and Conflict Studies", "Political Science", "Law"],
+    "specific_tags": [
+      "Sudan Comprehensive Peace Agreement",
+      "Transitional and transformative justice",
+      "Meta-conflict framing",
+      "Post-conflict socio-political reform",
+      "South Sudan civil war origins",
+      "Conflict resolution mechanisms"
+    ]
+  },
+  {
+    "paper_id": "f84dabd04ac4",
+    "broad_tags": ["Law"],
+    "specific_tags": [
+      "EU non-discrimination law",
+      "Conscientious objection in healthcare",
+      "Termination of pregnancy legislation in Ireland",
+      "Framework Directive 2000/78/EC",
+      "Religious belief employment protection",
+      "CJEU discrimination jurisprudence"
+    ]
+  },
+  {
+    "paper_id": "3e1d6b893363",
+    "broad_tags": ["Law", "European Studies"],
+    "specific_tags": [
+      "EU posted workers framework",
+      "Directive 2018/957",
+      "European social market economy",
+      "Economic freedoms versus social protection",
+      "EU labor law regulation",
+      "Article 3 Treaty on European Union"
+    ]
+  },
+  {
+    "paper_id": "66a8e9babf79",
+    "broad_tags": ["Law", "Public Policy"],
+    "specific_tags": [
+      "UN Convention on the Rights of the Child",
+      "Prenatal alcohol exposure",
+      "Irish child protection law",
+      "Prenatal children's protection rights",
+      "Legal interpretation and child welfare policy"
+    ]
+  },
+  {
+    "paper_id": "535df3ab7c58",
+    "broad_tags": ["Law", "Human Rights"],
+    "specific_tags": [
+      "European Convention on Human Rights Article 8",
+      "Islamic veiling prohibitions in Europe",
+      "European Court of Human Rights jurisprudence",
+      "Right to private life and identity",
+      "Religious dress restrictions",
+      "Muslim women's citizenship and autonomy"
+    ]
+  },
+  {
+    "paper_id": "c3ffa420fb50",
+    "broad_tags": ["Music Psychology", "Biomedical Signal Processing"],
+    "specific_tags": [
+      "Physiological responses to music",
+      "Electrodermal activity and heart rate",
+      "Wearable biometric sensors",
+      "Inter-subject physiological synchronization",
+      "Audio feature correlations",
+      "Skin conductance response analysis"
+    ]
+  },
+  {
+    "paper_id": "3642a88d10ab",
+    "broad_tags": ["Human-Computer Interaction", "Augmented Reality"],
+    "specific_tags": [
+      "Augmented reality procedure training",
+      "Quality of Experience evaluation",
+      "Multimedia versus text instruction formats",
+      "Extraneous cognitive load reduction",
+      "Computer vision instruction verification",
+      "Mobile AR resource constraints"
+    ]
+  },
+  {
+    "paper_id": "8eafbb2f60ec",
+    "broad_tags": ["Human-Computer Interaction", "Affective Computing"],
+    "specific_tags": [
+      "Augmented reality procedure assistance",
+      "Implicit Quality of Experience metrics",
+      "Lower facial micro-expressions",
+      "Continuous affective state inference",
+      "AR user acceptability evaluation"
+    ]
+  },
+  {
+    "paper_id": "5dbcf0ff9f56",
+    "broad_tags": ["Telecommunications", "Machine Learning"],
+    "specific_tags": [
+      "6G autonomous network management",
+      "Split conformal prediction calibration",
+      "Confidence-aware human-in-the-loop routing",
+      "5G production network KPI monitoring",
+      "Learned cell similarity",
+      "False alarm escalation reduction"
+    ]
+  },
+  {
+    "paper_id": "3be049d9eb34",
+    "broad_tags": ["Telecommunications", "Machine Learning"],
+    "specific_tags": [
+      "O-RAN network automation",
+      "Calibrated uncertainty estimation",
+      "Conformal prediction for telecom KPIs",
+      "EU AI Act human oversight compliance",
+      "Cell similarity confidence signals",
+      "Production cellular network validation"
+    ]
+  },
+  {
+    "paper_id": "0112a6ac0951",
+    "broad_tags": ["Telecommunications", "Machine Learning"],
+    "specific_tags": [
+      "5G network configuration automation",
+      "Cross-KPI confidence variance",
+      "Confidence-based escalation routing",
+      "Production cellular network KPIs",
+      "Spurious escalation filtering",
+      "Human reviewer workload reduction"
+    ]
+  },
+  {
+    "paper_id": "47d3dae15fd2",
+    "broad_tags": ["Electrical Engineering", "Control Engineering"],
+    "specific_tags": [
+      "Digitally controlled power converters",
+      "Switched-mode power supplies",
+      "Robust digital compensator synthesis",
+      "MATLAB control design tool suite",
+      "Continuous and discontinuous conduction mode models",
+      "Control engineering GUI"
+    ]
+  },
+  {
+    "paper_id": "f5055dd442b0",
+    "broad_tags": ["Electrical Engineering", "Power Electronics"],
+    "specific_tags": [
+      "Digital pulse width modulation",
+      "Multi-bit sigma-delta modulator",
+      "Dithering for idle tone suppression",
+      "DC-DC buck converter control",
+      "Output voltage oscillation reduction",
+      "Duty cycle power spectral density"
+    ]
+  },
+  {
+    "paper_id": "07000c8c6245",
+    "broad_tags": ["Electrical Engineering", "Power Electronics"],
+    "specific_tags": [
+      "Scalable digital power controller",
+      "Modular switched-mode power supplies",
+      "Communication-less phase alignment",
+      "Frequency synchronization",
+      "Multi-phase converter control",
+      "Switching voltage perturbation sensing"
+    ]
+  },
+  {
+    "paper_id": "78d232ea5d83",
+    "broad_tags": ["Electrical Engineering", "Power Electronics"],
+    "specific_tags": [
+      "Digitally controlled AC-DC SMPS",
+      "Offline LED driver IC",
+      "Primary-side controlled flyback converter",
+      "Digital power controller design methodology",
+      "Simulation-to-silicon workflow"
+    ]
+  },
+  {
+    "paper_id": "dfe8ea7255dc",
+    "broad_tags": ["Astronomy", "Astrophysics"],
+    "specific_tags": [
+      "Very low mass tight binaries",
+      "Spin-orbit alignment",
+      "High-cadence I-band photometry",
+      "Stellar rotational period measurement",
+      "2MASS binary star systems",
+      "Star and planetary formation mechanisms"
+    ]
+  },
+  {
+    "paper_id": "cdef636ecee5",
+    "broad_tags": ["Astronomy", "Astrophysics"],
+    "specific_tags": [
+      "Nova V906 Carinae",
+      "Nebular-stage high-resolution spectroscopy",
+      "Nova ejecta shock tracers",
+      "Ejecta shell geometry and shaping",
+      "UVES spectral line modeling",
+      "Ionized nova shell abundance analysis"
+    ]
+  },
+  {
+    "paper_id": "d7f5b03c5b0c",
+    "broad_tags": ["Computer Vision", "Materials Engineering"],
+    "specific_tags": [
+      "Ionic polymer-metal composites",
+      "Displacement and bending angle measurement",
+      "OpenCV contour detection",
+      "Actuator deformation tracking",
+      "Vision-based metrology validation"
+    ]
+  },
+  {
+    "paper_id": "b2e73de235ff",
+    "broad_tags": ["Astronomy", "Astrophysics"],
+    "specific_tags": [
+      "Classical nova shells",
+      "V4362 Sagittarii and DO Aquilae",
+      "Expansion parallax distance measurement",
+      "Nova shell growth rate",
+      "Accreting white dwarf binaries",
+      "Nova shell ionization structure"
+    ]
+  },
+  {
+    "paper_id": "162c28e9b0af",
+    "broad_tags": ["Medical Physics", "Education", "Artificial Intelligence"],
+    "specific_tags": [
+      "Medical physics AI curriculum",
+      "EFOMP professional competency framework",
+      "AI in radiology and radiotherapy",
+      "Nuclear medicine AI competencies",
+      "Regulatory and curricular mapping"
+    ]
+  },
+  {
+    "paper_id": "f4c0331419b4",
+    "broad_tags": ["Medical Imaging", "Oncology", "Machine Learning"],
+    "specific_tags": [
+      "Prostate cancer Gleason score prediction",
+      "Multiparametric MRI radiomics",
+      "First- and second-order texture analysis",
+      "Hyperparameter-tuned clinical classifiers",
+      "Recursive feature elimination",
+      "Tumor heterogeneity quantification"
+    ]
+  },
+  {
+    "paper_id": "5a21c12af638",
+    "broad_tags": ["Medical Imaging", "Neuroscience"],
+    "specific_tags": [
+      "Traumatic brain injury imaging",
+      "Controlled cortical impact rat model",
+      "High-resolution T2-weighted MRI",
+      "MRI texture analysis radiomics",
+      "Focal and diffuse brain injury sequelae",
+      "Gray-level co-occurrence matrix features"
+    ]
+  },
+  {
+    "paper_id": "f06d44556fad",
+    "broad_tags": ["Physics", "Solid Mechanics"],
+    "specific_tags": [
+      "Elastic Poynting effect",
+      "Hyperelastic soft matter mechanics",
+      "Aspect-ratio-induced Poynting reversal",
+      "Shear-induced vertical deformation",
+      "Finite element modeling of elastomers",
+      "Seismic vibration absorber design"
+    ]
+  },
+  {
+    "paper_id": "c5d8fc6bbb4e",
+    "broad_tags": ["Medical Imaging", "Oncology"],
+    "specific_tags": [
+      "Prostate cancer tumor heterogeneity",
+      "Multiparametric MRI texture analysis",
+      "First-order histogram statistics",
+      "Histopathology-matched MRI regions of interest",
+      "Non-invasive prostate tumor characterization"
+    ]
+  },
+  {
+    "paper_id": "919cd54fb9ed",
+    "broad_tags": ["Multimedia", "Human-Computer Interaction", "Biomedical Signal Processing"],
+    "specific_tags": [
+      "Multimedia Quality of Experience",
+      "Electrocardiogram and respiration signals",
+      "Implicit physiological QoE assessment",
+      "Immersive multimedia perception",
+      "User sense of presence",
+      "Affective and cognitive state inference"
+    ]
+  },
+  {
+    "paper_id": "560e297204ec",
+    "broad_tags": ["Astrophysics", "Machine Learning"],
+    "specific_tags": [
+      "Type III solar radio bursts",
+      "LOFAR dynamic spectrum classification",
+      "Generative adversarial network data augmentation",
+      "Congruent deep learning detection",
+      "Near-real-time solar radio astronomy"
+    ]
+  },
+  {
+    "paper_id": "d581521bb071",
+    "broad_tags": ["Biomedical Engineering", "Human-Computer Interaction"],
+    "specific_tags": [
+      "EEG-based cognitive load estimation",
+      "Virtual reality wheelchair simulator",
+      "EEG blink indices",
+      "Powered wheelchair training assessment",
+      "Implicit mental state monitoring",
+      "Assistive technology usability"
+    ]
+  },
+  {
+    "paper_id": "e2ca51abf668",
+    "broad_tags": ["Biomedical Engineering", "Neurology"],
+    "specific_tags": [
+      "Surface electromyography signal processing",
+      "Low-frequency tremor quantification",
+      "Parkinson's disease motor assessment",
+      "MDS-UPDRS upper-limb tasks",
+      "FFT and STFT spectral analysis",
+      "Forearm muscle activation profiles"
+    ]
+  },
+  {
+    "paper_id": "4f191c839baf",
+    "broad_tags": ["Software Engineering", "Computer Science Education"],
+    "specific_tags": [
+      "Hybrid versus in-person pair programming",
+      "Novice programmer collaboration",
+      "Agile software development practices",
+      "Pair programming role switching",
+      "Remote pairing session dynamics"
+    ]
+  },
+  {
+    "paper_id": "f2287eaf092e",
+    "broad_tags": ["Human-Computer Interaction", "Biomedical Engineering"],
+    "specific_tags": [
+      "Wheelchair training simulator dataset",
+      "Multimodal physiological recordings",
+      "Virtual reality versus monitor navigation",
+      "Heart rate variability and electrodermal activity",
+      "Immersive multisensory user experience"
+    ]
+  },
+  {
+    "paper_id": "6997466cc732",
+    "broad_tags": ["Sports Science", "Machine Learning"],
+    "specific_tags": [
+      "Athlete performance attenuation prediction",
+      "Tabular variational autoencoders",
+      "Synthetic tabular data generation",
+      "Gaelic football performance monitoring",
+      "Hellinger distance fidelity evaluation",
+      "Hybrid real-synthetic model training"
+    ]
+  },
+  {
+    "paper_id": "3ba485890ce3",
+    "broad_tags": ["Biomechanics", "Computer Vision", "Machine Learning"],
+    "specific_tags": [
+      "Older adult gait stability prediction",
+      "Margin of Stability estimation",
+      "Synthetic time-series data generation",
+      "Vision-based gait analysis",
+      "Low-cost biomechanical assessment"
+    ]
+  },
+  {
+    "paper_id": "c09e72c80c50",
+    "broad_tags": ["Systems Biology", "Neuroscience"],
+    "specific_tags": [
+      "Temporal lobe epilepsy",
+      "TGF-beta/SMAD signaling pathways",
+      "microRNA regulatory network modeling",
+      "Antagomir seizure suppression strategies",
+      "Cellular state bistability modeling",
+      "Molecular therapeutic targeting"
+    ]
+  },
+  {
+    "paper_id": "69ff8bfda20c",
+    "broad_tags": ["Biomedical Engineering", "Molecular Communication"],
+    "specific_tags": [
+      "Molecular communication propagation modeling",
+      "Exosomal tsRNA epilepsy biomarkers",
+      "Brain extracellular space diffusion",
+      "Implantable nanoscale biosensors",
+      "Epileptic seizure prediction",
+      "Hydrogel-encapsulated bioengineered sensing cells"
+    ]
+  },
+  {
+    "paper_id": "0415645cf865",
+    "broad_tags": ["Molecular Communication", "Neuroscience"],
+    "specific_tags": [
+      "tRNA-derived fragments in epilepsy",
+      "Neuronal paracrine signaling",
+      "Molecular communications modeling",
+      "Neuronal microdomain biophysical dynamics",
+      "Seizure biomarker delivery analysis",
+      "Neurotherapeutic target modeling"
+    ]
+  },
+  {
+    "paper_id": "91818a87cf1d",
+    "broad_tags": ["Systems Biology", "Oncology", "Control Engineering"],
+    "specific_tags": [
+      "Glioblastoma multiforme anti-invasion therapy",
+      "miR-451-AMPK-mTOR signaling pathway",
+      "Optimal control of drug infusion",
+      "Glucose-regulated tumor cell cycle",
+      "Concomitant and alternating infusion protocols"
+    ]
+  },
+  {
+    "paper_id": "8aaddd01aa89",
+    "broad_tags": ["Robotics", "Machine Learning"],
+    "specific_tags": [
+      "ROS-based reinforcement learning",
+      "Sim-to-real robotics transfer",
+      "Continuous real-time robot control",
+      "Multi-robot RL integration",
+      "Standardized robotics RL framework"
+    ]
+  },
+  {
+    "paper_id": "6f13ff5b4dca",
+    "broad_tags": ["Robotics", "Industrial Engineering"],
+    "specific_tags": [
+      "Robotic arm digital twin",
+      "Unity versus Gazebo simulation",
+      "Real-time 3D rendering and physics emulation",
+      "Sensor data emulation",
+      "Industrial asset lifecycle simulation"
+    ]
+  },
+  {
+    "paper_id": "9f81b14a0f21",
+    "broad_tags": ["Robotics", "Industrial Engineering"],
+    "specific_tags": [
+      "Smart manufacturing digital twin",
+      "Unity and ROS integration",
+      "MoveIt robotic arm motion planning",
+      "Real-time digital twin latency and accuracy",
+      "Industry 4.0 intelligent automation"
+    ]
+  },
+  {
+    "paper_id": "17d0e7c4b35f",
+    "broad_tags": ["Quantum Computing", "Machine Learning"],
+    "specific_tags": [
+      "Quantum machine learning",
+      "PennyLane and Fujitsu Qulacs simulation",
+      "Quantum versus classical algorithm benchmarking",
+      "High-dimensional optimization landscapes",
+      "Noisy quantum simulation limitations"
+    ]
+  },
+  {
+    "paper_id": "8022ea22e5c6",
+    "broad_tags": ["Artificial Intelligence", "Ethics"],
+    "specific_tags": [
+      "Conversational AI language models",
+      "ChatGPT capabilities and applications",
+      "AI bias and stereotyping",
+      "Employment impact of generative AI",
+      "Ethical AI deployment"
+    ]
+  },
+  {
+    "paper_id": "5cac99a776dc",
+    "broad_tags": ["Health Informatics", "Machine Learning", "Cardiology"],
+    "specific_tags": [
+      "Cardiovascular disease diagnosis",
+      "Stacked ensemble machine learning",
+      "Clinical risk factor classification",
+      "Early heart disease prediction",
+      "Diagnostic model benchmarking"
+    ]
+  },
+  {
+    "paper_id": "047b03273e2d",
+    "broad_tags": ["Health Informatics", "Machine Learning"],
+    "specific_tags": [
+      "Brain stroke prediction",
+      "Electronic health records analysis",
+      "Stacked machine learning classifier",
+      "Clinical decision support",
+      "Stroke risk stratification"
+    ]
+  },
+  {
+    "paper_id": "109713795b4d",
+    "broad_tags": ["Natural Language Processing", "Artificial Intelligence"],
+    "specific_tags": [
+      "Implicit gender cue mitigation",
+      "Case-based reasoning and LLM rewriting",
+      "Algorithmic fairness in text",
+      "Gender bias in recruitment and biographies",
+      "Semantic-preserving text debiasing"
+    ]
+  },
+  {
+    "paper_id": "fcdf59590ddd",
+    "broad_tags": ["Computer Science Education", "Gender Studies"],
+    "specific_tags": [
+      "Gender-inclusive computing education",
+      "TechMate web-based educator toolkit",
+      "Research-to-practice intervention translation",
+      "Toolkit usability evaluation",
+      "Structural barriers in higher education computing"
+    ]
+  },
+  {
+    "paper_id": "71c031870d0c",
+    "broad_tags": ["Computer Science Education", "Gender Studies"],
+    "specific_tags": [
+      "Women in computer science PhD programs",
+      "Gender disparities in doctoral progression",
+      "Master-to-PhD career transition survey",
+      "Women Career Lunch intervention",
+      "Academic pipeline retention factors"
+    ]
+  },
+  {
+    "paper_id": "2f876043e545",
+    "broad_tags": ["Computer Science Education", "Gender Studies"],
+    "specific_tags": [
+      "Women's underrepresentation in computing",
+      "TechMate open-access web toolkit",
+      "Gender equality initiatives in ICT education",
+      "Evidence-based academic interventions",
+      "Higher education educator guidance"
+    ]
+  },
+  {
+    "paper_id": "a1668e44c39e",
+    "broad_tags": ["Genomics", "Gastroenterology"],
+    "specific_tags": [
+      "Inflammatory bowel disease epigenetics",
+      "Peripheral blood DNA methylation",
+      "Epigenetic age acceleration clocks",
+      "Illumina 450K methylation profiling",
+      "Longitudinal IBD disease progression",
+      "Treatment response methylation biomarkers"
+    ]
+  },
+  {
+    "paper_id": "358d66a25417",
+    "broad_tags": ["Cybersecurity", "Machine Learning", "Internet of Things"],
+    "specific_tags": [
+      "IoT cyber-physical threat detection",
+      "Multimodal on-device sensor fusion",
+      "Hybrid CNN-RNN-Transformer architecture",
+      "Edge hardware real-time intrusion detection",
+      "Accelerometer and gyroscope attack traces",
+      "CICIDS-2017 and IoT-23 benchmarks"
+    ]
+  },
+  {
+    "paper_id": "6693f3319ecb",
+    "broad_tags": ["Mathematics"],
+    "specific_tags": [
+      "Fuzzy fractional integro-differential equations",
+      "Volterra-Fredholm integral equations",
+      "Caputo-weighted fractional calculus",
+      "Banach and Krasnoselskii fixed-point theorems",
+      "Ulam-Hyers-Rassias stability",
+      "Modified Adomian decomposition method"
+    ]
+  },
+  {
+    "paper_id": "d25012f44333",
+    "broad_tags": ["Performance Studies", "Media Studies", "Cultural Studies"],
+    "specific_tags": [
+      "Performance art curation",
+      "Fear of missing out (FOMO)",
+      "Digital participatory culture",
+      "Prosumption and social media",
+      "Body commodification in late capitalism",
+      "Liveness and affective spectatorship"
+    ]
+  },
+  {
+    "paper_id": "9f6cefcee98f",
+    "broad_tags": ["Art History", "Performance Studies", "Anthropology"],
+    "specific_tags": [
+      "Contemporary textile art practice",
+      "Kaunas Textile Art Biennial",
+      "Anthropological art theory",
+      "Performative enactment in textiles",
+      "International art biennials"
+    ]
+  },
+  {
+    "paper_id": "0d2ee819650a",
+    "broad_tags": ["Neurology", "Medicine"],
+    "specific_tags": [
+      "Progressive multiple sclerosis",
+      "International Progressive MS Alliance",
+      "Global MS research strategy",
+      "Primary and secondary progressive MS",
+      "Neuroprotective therapy development",
+      "Active secondary progressive MS terminology"
+    ]
+  },
+  {
+    "paper_id": "cd160460a9f9",
+    "broad_tags": ["Neurology", "Medicine"],
+    "specific_tags": [
+      "Progressive multiple sclerosis therapeutics",
+      "Experimental medicine clinical trials",
+      "Compartmentalized neuroinflammation",
+      "Neurodegeneration therapeutic targeting",
+      "International Progressive MS Alliance funding"
+    ]
+  },
+  {
+    "paper_id": "6b0f18ab576e",
+    "broad_tags": ["Biostatistics", "Health Economics"],
+    "specific_tags": [
+      "Parametric survival curve extrapolation",
+      "External evidence integration",
+      "Cost-effectiveness modeling",
+      "Maximum likelihood survival estimation",
+      "Secondary analysis without patient-level data",
+      "Clinical trial survival uncertainty reduction"
+    ]
+  },
+  {
+    "paper_id": "73af1d84741f",
+    "broad_tags": ["Educational Data Mining", "Statistics"],
+    "specific_tags": [
+      "Educational cluster analysis",
+      "Open University Learning Analytics Dataset",
+      "Context-driven clustering method selection",
+      "Early identification of at-risk students",
+      "Learner group profiling"
+    ]
+  },
+  {
+    "paper_id": "08413a64ec61",
+    "broad_tags": ["Immunology", "Nephrology"],
+    "specific_tags": [
+      "Staphylococcus aureus bloodstream infections",
+      "Hemodialysis patient immunity",
+      "Circulating T-cell phenotyping",
+      "Antigen-specific exTh17 and CD4 cells",
+      "Pre-existing immune imprinting",
+      "Staphylococcus aureus vaccine development"
+    ]
+  },
+  {
+    "paper_id": "12a23ee9e911",
+    "broad_tags": ["Dermatology", "Nephrology", "Oncology"],
+    "specific_tags": [
+      "Kidney transplant recipient skin cancer",
+      "Squamous cell carcinoma risk",
+      "SUNTRAC risk stratification calculator",
+      "BSSCII dermatological surveillance guidelines",
+      "Long-term immunosuppression monitoring",
+      "Irish tertiary centre retrospective cohort"
+    ]
+  },
+  {
+    "paper_id": "2fd59064324a",
+    "broad_tags": ["Biostatistics", "Bioinformatics", "Immunology"],
+    "specific_tags": [
+      "Model-based clustering",
+      "Flow and mass cytometry analysis",
+      "High-dimensional cell population identification",
+      "Finite mixture models",
+      "Automated cytometry gating"
+    ]
+  },
+  {
+    "paper_id": "429fef01050c",
+    "broad_tags": ["Human-Computer Interaction", "Artificial Intelligence", "Psychology"],
+    "specific_tags": [
+      "AI companion mobile applications",
+      "Parasocial interaction and emotional dependence",
+      "UX dark patterns and monetization",
+      "Chatbot anthropomorphism",
+      "Manual user experience evaluation",
+      "Erotica and stereotypes in AI chatbots"
+    ]
+  },
+  {
+    "paper_id": "c0e1b7ef5296",
+    "broad_tags": ["Artificial Intelligence", "Natural Language Processing"],
+    "specific_tags": [
+      "Large language model reasoning benchmark",
+      "Topological grid puzzle solving",
+      "Global spatial invariant reasoning",
+      "Chain-of-thought error taxonomy",
+      "Causal failure mode interventions",
+      "Spatial constraint tracking"
+    ]
+  },
+  {
+    "paper_id": "0b51c3713841",
+    "broad_tags": ["Computer Vision", "Software Engineering", "Sports Analytics"],
+    "specific_tags": [
+      "Metamorphic testing for pose estimation",
+      "Rugby tackling video analysis",
+      "Computer vision domain shift",
+      "Occlusion and motion blur failures",
+      "Met-Pose testing framework"
+    ]
+  },
+  {
+    "paper_id": "b2efafff2244",
+    "broad_tags": ["Computer Architecture", "High-Performance Computing"],
+    "specific_tags": [
+      "Reduced-precision floating-point formats",
+      "Hardware SIMD vectorization",
+      "IEEE-754 continuum representations",
+      "Memory and data transfer compression",
+      "Intel Xeon Phi and x86 microarchitectures",
+      "Byte-level vector permutations"
+    ]
+  },
+  {
+    "paper_id": "2ecd3ed6609f",
+    "broad_tags": ["Software Engineering", "Science and Technology Studies"],
+    "specific_tags": [
+      "Responsibility in software engineering",
+      "Human values in software design",
+      "Source code clone detection tool development",
+      "Reflexive thematic interview analysis",
+      "Developer ethical reflection practices"
+    ]
+  },
+  {
+    "paper_id": "1abc4aa1fb88",
+    "broad_tags": ["Digital Forensics", "Formal Methods"],
+    "specific_tags": [
+      "Digital artefact tampering",
+      "Formal event reconstruction models",
+      "Anti-forensic tampering representation",
+      "State-space analysis scalability",
+      "Digital forensic reasoning"
+    ]
+  },
+  {
+    "paper_id": "3459c54d5313",
+    "broad_tags": ["Human-Computer Interaction", "Gender Studies"],
+    "specific_tags": [
+      "Gender-based online harm mitigation",
+      "Responsible AI and technology design",
+      "Sociotechnical imaginaries framework",
+      "Online violence against women and girls",
+      "Participatory HCI workshop design"
+    ]
+  },
+  {
+    "paper_id": "faff7dc9ffa3",
+    "broad_tags": ["Computer Vision", "Machine Learning"],
+    "specific_tags": [
+      "Few-shot video classification",
+      "Appearance and temporal alignment",
+      "Frame-level feature matching",
+      "Temporal order-preserving priors",
+      "Inductive and transductive prototype refinement",
+      "Kinetics and Something-Something V2 benchmarks"
+    ]
+  },
+  {
+    "paper_id": "a8cbd5049624",
+    "broad_tags": ["Cognitive Neuroscience", "Linguistics"],
+    "specific_tags": [
+      "French Sign Language neural processing",
+      "EEG neural entrainment",
+      "Temporal response functions",
+      "Visual motion versus linguistic tracking",
+      "Deaf signers versus hearing non-signers",
+      "Frontal cortex sign onset encoding"
+    ]
+  },
+  {
+    "paper_id": "41e5f50b99b8",
+    "broad_tags": ["Cognitive Neuroscience", "Computational Linguistics"],
+    "specific_tags": [
+      "Naturalistic speech perception neurophysiology",
+      "Social context in lexical expectation",
+      "Mistral-Instruct LLM lexical predictions",
+      "Temporal response functions",
+      "Speaker-specific versus local linguistic context"
+    ]
+  },
+  {
+    "paper_id": "e23bbb8289f5",
+    "broad_tags": ["Cognitive Neuroscience", "Speech Science"],
+    "specific_tags": [
+      "Ecologically valid speech neurophysiology",
+      "Continuous naturalistic speech paradigms",
+      "Multiagent communication neuroscience",
+      "Neural encoding and entrainment",
+      "Functional brain mapping challenges"
+    ]
+  },
+  {
+    "paper_id": "946806680423",
+    "broad_tags": ["Cognitive Neuroscience", "Linguistics"],
+    "specific_tags": [
+      "Neural synchronization to linguistic structures",
+      "Naturalistic continuous speech comprehension",
+      "Magnetoencephalography (MEG)",
+      "Phrase and sentence neural tracking",
+      "Anisochronous versus isochronous speech"
+    ]
+  },
+  {
+    "paper_id": "895c227a4705",
+    "broad_tags": ["Cognitive Neuroscience", "Biomedical Engineering"],
+    "specific_tags": [
+      "Functional near-infrared spectroscopy (fNIRS)",
+      "Continuous speech neural tracking",
+      "Temporal response functions for haemodynamic signals",
+      "Naturalistic listening paradigms",
+      "fNIRS hyperscanning"
+    ]
+  },
+  {
+    "paper_id": "c6652f17b01f",
+    "broad_tags": ["Biomedical Engineering", "Audio Engineering", "Neuroscience"],
+    "specific_tags": [
+      "EEG-based auditory attention decoding",
+      "Neurosteered hearing instruments",
+      "Real-time brain-computer interface",
+      "Canonical correlation analysis stimulus-response model",
+      "Multi-microphone speech separation",
+      "Noisy acoustic environment speech enhancement"
+    ]
+  }
+]

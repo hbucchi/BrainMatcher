@@ -1,0 +1,552 @@
+[
+  {
+    "paper_id": "7c9f0152d874",
+    "title": "De-Anonymization of Health Data: A Survey of Practical Attacks, Vulnerabilities and Challenges",
+    "abstract": "Health data ranks among the most sensitive personal information disclosing serious details about individuals. Although anonymization is used, vulnerabilities persist, leading to de-anonymization and privacy risks highlighted by regulations like the General Data Protection Regulation (GDPR). This survey examines de-anonymization attacks on health datasets, focusing on methodologies employed, data targeted, and the effectiveness of current anonymization practices. Unlike previous surveys that lack consensus on essential empirical questions, we provide a comprehensive summary of practical attacks, offering a more logical perspective on real-world risk. Our investigation systematically categorizes these practical attacks, revealing insights into suc cess rates, generality and reproducibility, new analytics used, and the specific vulnerabilities they exploit. The study covers health-related d"
+  },
+  {
+    "paper_id": "8c6c3e5fee19",
+    "title": "Survey on Multi-Path Routing Protocols of Underwater Wireless Sensor Networks: Advancement and Applications",
+    "abstract": "Underwater wireless sensor networks (UWSNs) are a prominent research topic in academia and industry, with many applications such as ocean, seismic, environmental, and seabed explorations. The main challenges in deploying UWSN are high ocean interference and noise, which results in longer propagation time, low bandwidth, and changes in network topology. To mitigate these problems, routing protocols have been identified as an efficient solution. Over the years, several protocols have been proposed in this direction and among them, the most popular are the ones that use multi-path propagation. However, there is a lack of compilation of studies that highlight the advancement of multi-path routing protocols of UWSN through the years. Hence, getting a heuristic idea of the existing protocols is crucial. In this study, we present a comprehensive survey of UWSNs multi-path routing protocols and "
+  },
+  {
+    "paper_id": "bcb99f557bac",
+    "title": "Dual-Order Resource Allocation in 5G H-CRAN Using Matching Theory and Ant Colony Optimization Algorithm",
+    "abstract": "The problem of resource allocation in a Heterogeneous Cloud Radio Access Network (H-CRAN) through user association is a combinatorial optimization problem, which is addressed in this paper. The process of resource allocation is divided into two orders- namely, Primary Order Resource Allocation and Secondary Order Resource Allocation. The association process is initiated at first by using Matching Theory based on the user's Quality of Service (QoS) and the available bandwidth of the best serving base station (BS). The varying QoS demands of the users are met using Ant Colony Optimization (ACO) on the remaining channels, which improves the average data rate and throughput of the users. Hence, the proposed algorithm combines both the co¬operative game approach and the constructive greedy approach to enhance the performance metrics of the users. Results of simulations are compared with tradi"
+  },
+  {
+    "paper_id": "1182df8f5355",
+    "title": "A Novel Approach to Mitigate the Intensity Underestimation Problem Of Classical MHCPP in 5G Small Cell Networks",
+    "abstract": "Stochastic Geometry is an important tool to model and analyze 5G small cell networks. Most of the network models suffer from intensity underestimation problem as Matern’s hard core point process (MHCPP) fails to capture the true intensity of the simultaneously active small cells in a given region. In this paper, we propose a novel model called Displaced Offspring Hard Core Point Process (DO-HCPP) by applying displacement theorem to shift the discs through a predefined angle in an iterative manner to obtain the maximum achievable intensity in a given region. Simulation results show that the intensity is much higher for our proposed model compared to traditional MHCPP."
+  },
+  {
+    "paper_id": "175fc0161707",
+    "title": "Python Based Portable Virtual Text Reader",
+    "abstract": "The idea of this paper is to build an automated virtual reader. In this modern era, there is an urge for an automated reader which is cost-effective, accurate and also portable at the same time. The product is based on a Raspberry Pi module that also has a camera connected to it which is used to take pictures. The whole bodywork is also integrated with Optical Character Recognition (OCR), Text-To-Speech (TTS) and a speaker. A Graphical User Interface (GUI) helps the users to take pictures with the help of a single click. A button is also integrated with the Raspberry Pi which helps initiate the program and carry out all the functions. After the successful capturing of the picture, the system carries out some basic image processing black and white conversion and de-noising. The processed image is then supplied to the Tesseract-OCR which understands the characters and TTS is used to conver"
+  },
+  {
+    "paper_id": "20ea4d6c9410",
+    "title": "Strategies to promote the dissemination of psychosocial digital health resources for those affected by cancer: scoping review",
+    "abstract": "Purpose The objective of this review is to map the evidence on dissemination strategies employed to promote awareness and uptake of psychosocial digital health resources for those affected by cancer while also addressing the barriers and facilitators to effective dissemination. Methods A scoping review was undertaken using the Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews (PRISMA-ScR) protocol. A wide range of keywords was used to form search terms for four databases, namely MEDical Literature Analysis and Retrieval System onLINE (MEDLINE), Cumulated Index in Nursing and Allied Health Literature (CINAHL), Embase, and PsycInfo. Results We screened 5045 articles for inclusion after the initial automated removal of duplicate and ineligible items. A total of 4691 articles were excluded during title and abstract screening. A further 324 artic"
+  },
+  {
+    "paper_id": "0868645a1e85",
+    "title": "A LangChain-based pipeline for one-shot synthetic text generation using generative pre-trained transformers in palliative care research",
+    "abstract": "As the world's population ages, nursing homes are of increasing importance. In order to care for a growing number of older adults, intelligent technologies are needed. Artificial Intelligence can be utilised to enhance palliative care in nursing homes. However, the data needed to train artificially intelligent agents is lacking within this sensitive domain due to privacy issues. Therefore, it is difficult for researchers to develop technological solutions. With the advent of large language models, such as ChatGPT, new text generation methods are made possible using limited data. In this pilot study, we investigate the use of large language models to generate synthetic data.We investigate the feasibility of using GPT-3.5 and GPT-4o models along with one-shot prompting to produce synthetic nurse notes which faithfully describe nursing home residents with met or unmet palliative care needs."
+  },
+  {
+    "paper_id": "067ef202a747",
+    "title": "Fine-Tuning Generative Pre-Trained Transformers for Clinical Dialogue Summarization",
+    "abstract": "Automated clinical dialogue summarization can help make health professional workflows more efficient. With the advent of large language models, machine learning can be used to provide accurate and efficient summarization tools. Generative Pre-Trained Transformers (GPT) have shown huge promise in this area. While larger GPT models, such as GPT-4, have been used, these models pose their own problems in terms of precision and expense. Fine-tuning smaller models can lead to more accurate results with less computational expense. In this paper, we fine-tune a GPT-3.5 model to summarize clinical dialogue. We use both default hyperparameters along with manual hyperparameters for comparison purposes. We also compare our default model to past work using ROUGE-1, ROUGE-2, ROUGE-L, and BERTScores. We find our model outperforms GPT-4 across all measures. As our fine-tuning process is based on the sma"
+  },
+  {
+    "paper_id": "1a36baefcbd0",
+    "title": "MANet: A Deep Learning Framework for Multi-Cancer Microarray Analysis, Classification, and Visualization",
+    "abstract": "Machine learning (ML) methods have been used much more frequently in recent years to extract gene expression data from microarray studies, especially in cancer research. Even after the continued interest in applying ML to scientific cancer research, there is still no universal approach for categorizing cancer microarray data. A system is needed that can detect and classify a normal profile and a cancer profile, specifying the type of cancer. Due to the variance and high dimensionality of microarray data, it is difficult to extract the relevant descriptors and provide insights that can be helpful in identifying cancer types and stages. In this paper, we proposed MANet: a methodology using cancer microarray data based on Deep Learning (DL) to classify 13 different types of cancers as well as normal profiles. To implement this methodology, we used a Curated Microarray Database (CuMiDa) that"
+  },
+  {
+    "paper_id": "a1a487d7e4ce",
+    "title": "Where Care: A Patient Localization System for Nursing Homes",
+    "abstract": "As the world's population continues to increase rapidly, there is a growing demand for healthcare services. Nursing homes are becoming more and more populated; the demands placed on care staff continue to grow exponentially. New approaches to care, such as palliative techniques, need to be considered to ensure residents are cared for in years to come. Localization can be used to track changes in behaviour and provide new insights into residents' palliative needs. Low-cost, reliable systems can be developed to help nurses monitor resident locations within nursing homes. This paper proposes a Bluetooth Low Energy localization system called “Where Care”. The proposed system uses smartphones and wireless Bluetooth beacons to localize residents in a test facility. A novel beacon placement technique and localization algorithm are used to provide real-time resident locations. Data collected is "
+  },
+  {
+    "paper_id": "9827d0288e94",
+    "title": "Identification of unmet palliative care needs of nursing home residents: A scoping review protocol",
+    "abstract": "Introduction Nursing home residents often have life limiting illnesses in combination with multiple comorbidities, cognitive deficits, and frailty. Due to these complex characteristics, a high proportion of nursing home residents require palliative care. However, many do not receive palliative care relative to this need resulting in unmet care needs. To the best of our knowledge, there have been no literature reviews to synthesise the evidence on how nursing home staff identify unmet palliative care needs and to determine what guidelines, policies, and frameworks on identifying unmet palliative care needs of nursing home residents are available. Aim The aim of this scoping review is to map and summarise the evidence on identifying unmet palliative care needs of residents in nursing homes. Methods This scoping review will be guided by the JBI Manual for Evidence Synthesis. The search will"
+  },
+  {
+    "paper_id": "9d466a7ad444",
+    "title": "Express Yourself Simply: Mobile AI for Bridging Communication Gaps",
+    "abstract": "Doodle Me is an AI mobile application designed to bridge communication gaps and barriers. This tool is beneficial for individuals with articulation and phonological speech disorders. By using advanced machine learning algorithms, particularly a Convolutional Neural Network (CNN), the application interprets user-created drawings in real-time. This app provides a universal mode of expression that transcends traditional language barriers. The CNN model is trained on the QuickDraw dataset which achieves an accuracy of 92.6%. The application is accessible and practical, functioning seamlessly across all smartphones. Doodle Me enhances communication by recognizing and categorizing doodles, and provides visual and auditory feedback to users. This tool provides a holistic approach by aiding at rehabilitation of numerous medical conditions. It deals with multilinguistics of different age groups a"
+  },
+  {
+    "paper_id": "7985781d65b6",
+    "title": "A Comprehensive Survey of Wireless Time-Sensitive Networking (TSN): Architecture, Technologies, Applications, and Open Issues",
+    "abstract": "Time-sensitive networking (TSN) is expected to be a key component of critical machine-type communication networks in areas such as Industry 4.0, robotics and autonomous vehicles. With rising mobility requirements in industrial applications and the prevalence of wireless networks, wireless network integration into TSN is becoming increasingly important. This survey article presents a comprehensive review of the current literature on wireless TSN, including an overview of the architecture of a wireless TSN network and an examination of the various wireless technologies and protocols that can be or are used in such networks. In addition, the article discusses industrial applications of wireless TSN, among them industrial automation, robotics, and autonomous vehicles. The article concludes by summarizing the challenges and open issues related to the integration of TSN into wireless networks,"
+  },
+  {
+    "paper_id": "dd412c05341d",
+    "title": "Comparative Performance Evaluation of 5G-TSN Applications in Indoor Factory Environments",
+    "abstract": "While Time-Sensitive Networking (TSN) enhances the determinism, real-time capabilities, and reliability of Ethernet, future industrial networks will not only use wired but increasingly wireless communications. Wireless networks enable mobility, have lower costs, and are easier to deploy. However, for many industrial applications, wired connections remain the preferred choice, particularly those requiring strict latency bounds and ultra-reliable data flows, such as for controlling machinery or managing power electronics. The emergence of 5G, with its Ultra-Reliable Low-Latency Communication (URLLC) promises to enable high data rates, ultra-low latency, and minimal jitter, presenting a new opportunity for wireless industrial networks. However, as 5G networks include wired links from the base station towards the core network, a combination of 5G with time-sensitive networking is needed to g"
+  },
+  {
+    "paper_id": "4d4d8dc131d0",
+    "title": "Scalability Analysis of 5G-TSN Applications in Indoor Factory Settings",
+    "abstract": "This paper has been accepted for presentation at IEEE Wireless Communications and Networking Conference (WCNC) 2025 Workshops. arXiv admin note: text overlap with arXiv:2501.12792 While technologies such as Time-Sensitive Networking (TSN) improve deterministic behaviour, real-time functionality, and robustness of Ethernet, future industrial networks aim to be increasingly wireless. While wireless networks facilitate mobility, reduce cost, and simplify deployment, they do not always provide stringent latency constraints and highly dependable data transmission as required by many manufacturing systems. The advent of 5G, with its Ultra-Reliable Low-Latency Communication (URLLC) capabilities, offers potential for wireless industrial networks. 5G offers elevated data throughput, very low latency, and negligible jitter. As 5G networks typically include wired connections from the base station t"
+  },
+  {
+    "paper_id": "f3ae7425031a",
+    "title": "A GSO‐based multi‐objective technique for performance optimization of blockchain‐based industrial Internet of things",
+    "abstract": "The latest developments in the industrial Internet of things (IIoT) have opened up a collection of possibilities for many industries. To solve the massive IIoT data security and efficiency problems, a potential approach is considered to satisfy the main needs of IIoT, such as high throughput, high security, and high efficiency, which is named blockchain. The blockchain mechanism is considered a significant approach to boosting data protection and performance. In the quest to amplify the capabilities of blockchain‐based IIoT, a pivotal role is accorded to the Glowworm Swarm Optimization (GSO) algorithm. Inspired by the collaborative brilliance of glowworms in nature, the GSO algorithm offers a unique approach to harmonizing these conflicting aims. This paper proposes a new approach to improve the performance optimization of blockchain‐based IIoT using the GSO algorithm due to the blockcha"
+  },
+  {
+    "paper_id": "e1f34228c352",
+    "title": "Personalised Programming Education with Knowledge Tracing",
+    "abstract": "In traditional programming education, addressing diverse student needs and providing effective and scalable learning experiences is challenging. Conventional methods struggle to adapt to varying learning styles and offer personalised feedback. AI-based Programming Tools (AIPTs) have shown promise in automating feedback, simplifying programming concepts, and guiding students. Their widespread adoption is hindered by limitations related to accuracy, explanation, and personalisation. Conversely, AIPTs tailored for expert programmers, such as ChatGPT and Copilot, have gained popularity for their productivity-enhancing capabilities, but they still fall short in terms of personalisation, neglecting individual students’ unique knowledge and skills. Our research aims to leverage AI to create AIPTs that offer personalised feedback through adaptive learning, accommodating diverse student backgroun"
+  },
+  {
+    "paper_id": "0f13eeb0cf34",
+    "title": "Machine learning applications to diffuse reflectance spectroscopy in optical diagnosis: a systematic review",
+    "abstract": "52 pages, Preprint, Systematic Review Diffuse Reflectance Spectroscopy has demonstrated a strong aptitude for identifying and differentiating biological tissues. However, the broadband and smooth nature of these signals require algorithmic processing, as they are often difficult for the human eye to distinguish. The implementation of machine learning models for this task has demonstrated high levels of diagnostic accuracies and led to a wide range of proposed methodologies for applications in various illnesses and conditions. In this systematic review, we summarise the state of the art of these applications, highlight current gaps in research and identify future directions. This review was conducted in accordance with the PRISMA guidelines. 77 studies were retrieved and in-depth analysis was conducted. It is concluded that diffuse reflectance spectroscopy and machine learning have strong"
+  },
+  {
+    "paper_id": "4066432b983b",
+    "title": "Explainable AI-Based Feature Selection Approaches for Raman Spectroscopy",
+    "abstract": "Background: Raman Spectroscopy is a non-invasive technique capable of characterising tissue constituents and detecting conditions such as cancer with high accuracy. Machine learning techniques can automate this task and discover relevant data patterns. However, the high-dimensional, multicollinear nature of Raman data makes their deployment and explainability challenging. A model’s transparency and ability to explain decision pathways have become crucial for medical integration. Consequently, an effective method of feature-reduction while minimising information loss is sought. Methods: Two new feature selection methods for Raman spectroscopy are introduced. These methods are based on explainable deep learning approaches, considering Convolutional Neural Networks and Transformers. Their features are extracted using GradCam and attention scores, respectively. The performance of the extract"
+  },
+  {
+    "paper_id": "5a21b7f1ed14",
+    "title": "Automated analysis of pore structures in biomaterials",
+    "abstract": "Schematic representation of factors affecting automated pore size determination and requirements for improvement."
+  },
+  {
+    "paper_id": "65fd32f9fcca",
+    "title": "Students’ attitudes and experiences toward mental health support services in Ireland: A qualitative study",
+    "abstract": "Background: There is a high prevalence of mental health difficulties among students in higher education. Barriers to seeking mental health support are well documented in this population. However, there is very little research on students’ experiences of accessing mental health support services in Ireland. This study aims to: 1) explore students’ experiences of accessing mental health support services in Ireland, and 2) investigate barriers to the use and continuous utilisation of these services. Methods: We distributed an anonymous online survey to students at University College Cork through mailing lists and posters. The results presented in this study are a thematic analysis of the open-ended responses describing experiences with mental health support services before and during the COVID-19 pandemic. Results: This analysis produced three main themes encompassing students’ experience se"
+  },
+  {
+    "paper_id": "cd7586384996",
+    "title": "Application of the CeHRes Framework to the Development of Pathway: An HCI Perspective",
+    "abstract": "Mental health difficulties are highly prevalent among young people. Despite this, research shows that many young people do not seek help for mental health difficulties. In this paper, we explore the experiences of students who have accessed mental health support services in Ireland. Their experiences highlight the barriers students face while accessing mental health support. We found that students lack access to the necessary information to support their decision-making process when selecting a support service. For instance, how a service operates, what kind of support a service provides, the privacy policies, etc. Based on these identified needs, we designed a prototype of an application called Pathway. Pathway aims to address these barriers by providing students with mental health support services that fit their preferences. It also provides detailed information on mental health suppor"
+  },
+  {
+    "paper_id": "26020e8c04f9",
+    "title": "Experience of Students in Using Online Mental Health Interventions: A Qualitative Study",
+    "abstract": "Online mental health interventions have been posited as a way to reduce the mental health treatment gap among students in higher education. The effectiveness of these interventions is often limited by low user adherence. A potential solution is to improve user adherence by producing user-centred interventions. A total of 450 students from University College Cork, Ireland participated in the survey, “Tell us About Your Mental Health Post-COVID-19”. The survey examined students’ mental health over the past year, their use of technological supports, their use of mental health support services and their ratings of mental health support services used. This study explores students’ experiences with technological support. The thematic analysis of 138 open-ended responses produced seven main themes: 1) Appeal 2) Barriers to Use 3) Discovery 4) Drawbacks 5) Purpose 6) Reasons for Stopping and 7) "
+  },
+  {
+    "paper_id": "c653c7268bd0",
+    "title": "IoT-based healthcare system for real-time maternal stress monitoring",
+    "abstract": "Excessive stress during pregnancy could cause adverse effects for the mother and her unborn baby, disrupting the normal maternal adaptation throughout pregnancy. Such conditions could be tackled to some degree via traditional clinical techniques, although an automated healthcare system is required for providing a continuous stress management system. Internet of Things (IoT) systems are promising alternatives for such real-time stress monitoring. In conventional IoT-based stress monitoring, stress-related data is collected, and the stress level is determined using a pre-defined model. However, these systems are insufficient for pregnant women whose physiological data are changing over the course of their pregnancy. Therefore, an adaptive monitoring system is needed to estimate stress levels, considering the maternal adaptation such as heart rate elevation in pregnancy. In this paper, we p"
+  },
+  {
+    "paper_id": "5001caec7f95",
+    "title": "IUGC: A benchmark of landmark detection in end-to-end intrapartum ultrasound biometry",
+    "abstract": "Accurate intrapartum biometry plays a crucial role in monitoring labor progression and preventing complications. However, its clinical application is limited by challenges such as the difficulty in identifying anatomical landmarks and the variability introduced by operator dependency. To overcome these challenges, the Intrapartum Ultrasound Grand Challenge (IUGC) 2025, in collaboration with the International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI), was organized to accelerate the development of automatic measurement techniques for intrapartum ultrasound analysis. The challenge featured a large-scale, multi-center dataset comprising over 32,000 images from 24 hospitals and research institutes. These images were annotated with key anatomical landmarks of the pubic symphysis (PS) and fetal head (FH), along with the corresponding biometric parameter-"
+  },
+  {
+    "paper_id": "96416c8b7879",
+    "title": "First International StepUP Competition for Biometric Footstep Recognition: Methods, Results and Remaining Challenges",
+    "abstract": "Biometric footstep recognition, based on a person's unique pressure patterns under their feet during walking, is an emerging field with growing applications in security and safety. However, progress in this area has been limited by the lack of large, diverse datasets necessary to address critical challenges such as generalization to new users and robustness to shifts in factors like footwear or walking speed. The recent release of the UNB StepUP-P150 dataset, the largest and most comprehensive collection of high-resolution footstep pressure recordings to date, opens new opportunities for addressing these challenges through deep learning. To mark this milestone, the First International StepUP Competition for Biometric Footstep Recognition was launched. Competitors were tasked with developing robust recognition models using the StepUP-P150 dataset that were then evaluated on a separate, de"
+  },
+  {
+    "paper_id": "3b337fee309b",
+    "title": "Denoising Single Images by Feature Ensemble Revisited",
+    "abstract": "Image denoising is still a challenging issue in many computer vision subdomains. Recent studies have shown that significant improvements are possible in a supervised setting. However, a few challenges, such as spatial fidelity and cartoon-like smoothing, remain unresolved or decisively overlooked. Our study proposes a simple yet efficient architecture for the denoising problem that addresses the aforementioned issues. The proposed architecture revisits the concept of modular concatenation instead of long and deeper cascaded connections, to recover a cleaner approximation of the given image. We find that different modules can capture versatile representations, and a concatenated representation creates a richer subspace for low-level image restoration. The proposed architecture’s number of parameters remains smaller than in most of the previous networks and still achieves significant impro"
+  },
+  {
+    "paper_id": "beae06559fb4",
+    "title": "Rethinking Gradient Weight’s Influence over Saliency Map Estimation",
+    "abstract": "Class activation map (CAM) helps to formulate saliency maps that aid in interpreting the deep neural network’s prediction. Gradient-based methods are generally faster than other branches of vision interpretability and independent of human guidance. The performance of CAM-like studies depends on the governing model’s layer response and the influences of the gradients. Typical gradient-oriented CAM studies rely on weighted aggregation for saliency map estimation by projecting the gradient maps into single-weight values, which may lead to an over-generalized saliency map. To address this issue, we use a global guidance map to rectify the weighted aggregation operation during saliency estimation, where resultant interpretations are comparatively cleaner and instance-specific. We obtain the global guidance map by performing elementwise multiplication between the feature maps and their corresp"
+  },
+  {
+    "paper_id": "01427ecb50f9",
+    "title": "Video-based beat-by-beat blood pressure monitoring via transfer deep-learning",
+    "abstract": "Currently, learning physiological vital signs such as blood pressure (BP), hemoglobin levels, and oxygen saturation, from Photoplethysmography (PPG) signal, is receiving more attention. Despite successive progress that has been made so far, continuously revealing new aspects characterizes that field as a rich research topic. It includes a diverse number of critical points represented in signal denoising, data cleaning, employed features, feature format, feature selection, feature domain, model structure, problem formulation (regression or classification), and model combinations. It is worth noting that extensive research efforts are devoted to utilizing different variants of machine learning and deep learning models while transfer learning is not fully explored yet. So, in this paper, we are introducing a per-beat rPPG-to-BP mapping scheme based on transfer learning. An interesting repre"
+  },
+  {
+    "paper_id": "b1ef7c078eab",
+    "title": "Beat-Based PPG-ABP Cleaning Technique for Blood Pressure Estimation",
+    "abstract": "A growing attention is given to exploiting Photoplethysmography (PPG) signals in non-invasively measuring of many physiological vital signs. Many machine deep learning models were trained for predicting the continuous arterial blood pressure (ABP) or just the systolic and diastolic blood pressure (BP) values based on a public database. However, jointly cleaning the PPG-ABP dataset that is the most critical pre-processing step for training quality is still in need for more investigations. There is a considerable amount of anomaly data that has to be excluded before any training stage. This paper introduces a two-level joint PPG-ABP cleaning technique conducted in a signal level and per-beat level. Many quality metrics have been checked successively for excluding improper data. These metrics achieve a coarse cleaning step. Finally, principal component analysis (PCA) is exploited for fine c"
+  },
+  {
+    "paper_id": "412fb66a8e6f",
+    "title": "Improved D2D Millimeter Wave Communications for 5G Networks Using Deep Learning",
+    "abstract": "Mode selection is normally used in conjunction with Device-to-Device (D2D) millimeter wave (mmWave) communications in 5G networks to overcome the low coverage area, poor reliability and vulnerable to path blocking of mmWave transmissions. Thus, producing a high-efficient D2D mmWave using mode selection based on select the optimal mode with low complexity turns to be a big challenge towards ubiquitous D2D mmWave communications. In this paper, low complexity and high-efficient mode selection in D2D mmWave communications based on deep learning is introduced utilizing the artificial intelligence. In which, deep learning is used to estimate the optimal mode y in the case of blocking of mmWave transmission or low coverage area of mmWave communications. Then, the proposed deep learning model is based on training the model with almost use cases in offline phase to predict the optimal mode for da"
+  },
+  {
+    "paper_id": "b690ad828382",
+    "title": "Adaptive location‐based millimetre wave beamforming using compressive sensing based channel estimation",
+    "abstract": "Analogue beamforming is normally used in conjunction with millimetre wave (mmWave) communications to overcome the high propagation and penetration losses inherent in mmWave transmissions. Thus, producing a high‐efficient mmWave beamforming using low beamforming training (BT) complexity turns to be a big challenge towards ubiquitous mmWave communications. In this study, low‐complex and high‐efficient adaptive mmWave BT using compressive sensing (CS) based channel estimation is introduced utilising mobile station (MS) localisation. In which, MS positioning is used to estimate the ranges of angle of departures and angle of arrivals of the mmWave channel considering the statistics of its angular spread. Then, an adaptive multi‐level beam search using CS‐based channel estimation is used to estimate the best transmit/receive beam for establishing the mmWave link. Thus, the antenna weight vecto"
+  },
+  {
+    "paper_id": "f0960be35233",
+    "title": "A Hybrid Feature and Trust-Aggregation Recommender System in the Social Internet of Things",
+    "abstract": "The Social Internet of Things (SIoT) is presented as a new paradigm of the Internet of Things that solves the problems of network navigability and provides enhanced service discovery and composition. It aims to socialize the IoT devices and allow them to interact just like humans by creating multiple social relationships. In SIoT scenarios, a device can offer multiple services, and different devices can offer the same services with different parameters and factors of interest, which leads to data sparsity and sheer volume of services. However, this sheer volume of available services makes it difficult for devices to navigate and select the ones that best fit their needs or preferences. On the other hand, the heterogeneous nature and dynamic connectivity of SIoT networks raise the cold start problem in service recommendations. Few works explored the integration of trust-aware approaches w"
+  },
+  {
+    "paper_id": "6c854729a476",
+    "title": "A Multimodal Latent-Features-Based Service Recommendation System for the Social Internet of Things",
+    "abstract": "L'Internet social des objets (SIoT) révolutionne la façon dont nous interagissons avec notre vie quotidienne. En ajoutant la dimension sociale aux appareils connectés, le SIoT a le potentiel de changer radicalement la façon dont nous interagissons avec les appareils intelligents. Cette infrastructure connectée permet des niveaux sans précédent de commodité, d'automatisation et d'accès à l'information, nous permettant de faire plus avec moins d'effort. Cependant, cette nouvelle technologie révolutionnaire apporte également un besoin pressant de systèmes de recommandation de services. À mesure que le SIoT augmente en portée et en complexité, il devient de plus en plus important pour les entreprises et les individus et les objets SIoT pour disposer de sources fiables de produits, de services et d'informations adaptés à leurs besoins spécifiques. De nouveaux travaux ont été proposés pour fou"
+  },
+  {
+    "paper_id": "61f9fd2661fb",
+    "title": "Energy-Aware Selective Inference Task Offloading for Real-Time Edge Computing Applications",
+    "abstract": "IoT has recently witnessed a boom in AI deployment at the edge as a result of the newly developed small size Machine Learning (ML) models and integrated hardware accelerators. Although it brings huge benefits such as privacy-preserving and low-latency applications, it still suffers from typical resource limitations of edge devices. A new approach aims to deploy multiple inference models varying in size and accuracy onboard the edge device which could alleviate some of these limitations. This dynamic system can be leveraged to provide real-time energy efficient application by smartly allocating inference tasks to inference local models or offload to edge servers based on current constraints. In this work, we tackle the problem of efficiently allocating inference models for a given set of inference tasks between local inference models and edge server models in parallel under given time and"
+  },
+  {
+    "paper_id": "c16996a52c32",
+    "title": "Hybrid metaheuristics for selective inference task offloading under time and energy constraints for real-time IoT sensing systems",
+    "abstract": "The recent widespread of AI-powered real-time applications necessitates the use of edge computing for inference task offloading. Power constrained edge devices are required to balance between processing inference tasks locally or offload to edge servers. This decision is determined according to the time constraint demanded by the real-time nature of applications, and the energy constraint dictated by the device’s power budget. This problem is further exacerbated in the case of systems leveraging multiple local inference models varying in size and accuracy. In this work, we tackle the problem of assigning inference models to inference tasks either using local inference models or by offloading to edge servers under time and energy constraints while maximizing the overall accuracy of the system. This problem is shown to be strongly NP-hard and therefore, we propose a hybrid genetic algorith"
+  },
+  {
+    "paper_id": "e5e648af98ec",
+    "title": "TAI-PRM: trustworthy AI—project risk management framework towards Industry 5.0",
+    "abstract": "Artificial Intelligence (AI) is increasingly being used in manufacturing to automate tasks and process data, leading to what has been termed Industry. 4.0. However, as we move towards Industry 5.0, there is a need to incorporate societal and human-centric dimensions into the development and deployment of AI software artefacts. This requires blending ethical considerations with existing practices and standards. To address this need, the TAI-PRM framework has been developed. It builds upon established methods, such as Failure Mode and Effect Analysis (FMEA) and the Industrial ISO 31000, to manage risks associated with AI artefacts in the manufacturing sector. The framework identifies ethical considerations as hazards that can impact system processes and sustainability and provides tools and metrics to manage these risks. To validate the framework, it was applied in an EU project for Digita"
+  },
+  {
+    "paper_id": "a4b416c8b025",
+    "title": "Deep Neural Network for Constraint Acquisition Through Tailored Loss Function",
+    "abstract": "The significance of learning constraints from data is underscored by its potential applications in real-world problem-solving. While constraints are popular for modeling and solving, the approaches to learning constraints from data remain relatively scarce. Furthermore, the intricate task of modeling demands expertise and is prone to errors, thus constraint acquisition methods offer a solution by automating this process through learnt constraints from examples or behaviours of solutions and non-solutions. This work introduces a novel approach grounded in Deep Neural Network (DNN) based on Symbolic Regression that, by setting suitable loss functions, constraints can be extracted directly from datasets. Using the present approach, direct formulation of constraints was achieved. Furthermore, given the broad pre-developed architectures and functionalities of DNN, connections and extensions w"
+  },
+  {
+    "paper_id": "45c2bccbc0e2",
+    "title": "A responsible AI framework: pipeline contextualisation",
+    "abstract": "Incorporating ethics and values within the life cycle of an AI asset means securing its development, deployment, use, and decommission under these perspectives. These approaches depend on the market domain where AI is operational – considering the interaction and the impact on humans if any process does not perform as expected – and the legal compliance , both required to ensure adequate fulfilment of ethics and values. Specifically, in the manufacturing sector, standards were developed since the 1990’s to guarantee, among others, the correct use of mechanical machinery, systems robustness, low product variability, workers safety, system security, and adequate implementation of system constraints. However, it is challenging to blend the existing practices with the needs associated with deployments of AI in a trustworthy manner. This document provides an extended framework for AI Manageme"
+  },
+  {
+    "paper_id": "a904fa3c645a",
+    "title": "Risk as a driver for AI framework development on manufacturing",
+    "abstract": "Incorporating ethics and values within the life cycle of an AI asset means to secure, under these perspectives, its development, deployment, use and decommission. These processes must be done safely, following current legislation, and incorporating the social needs towards having greater well-being over the agents and environment involved. Standards, frameworks and ethical imperatives—which are also considered a backbone structure for legal considerations—drive the development process of new AI assets for industry. However, given the lack of concrete standards and robust AI legislation, the gap between ethical principles and actionable approaches is still considerable. Different organisations have developed various methods based on multiple ethical principles to facilitate practitioners developing AI components worldwide. Nevertheless, these approaches can be driven by a self-claimed eth"
+  },
+  {
+    "paper_id": "60efce5741cf",
+    "title": "Probabilistic Tsunami Hazard and Risk Analysis: A Review of Research Gaps",
+    "abstract": "Tsunamis are unpredictable and infrequent but potentially large impact natural disasters. To prepare, mitigate and prevent losses from tsunamis, probabilistic hazard and risk analysis methods have been developed and have proved useful. However, large gaps and uncertainties still exist and many steps in the assessment methods lack information, theoretical foundation, or commonly accepted methods. Moreover, applied methods have very different levels of maturity, from already advanced probabilistic tsunami hazard analysis for earthquake sources, to less mature probabilistic risk analysis. In this review we give an overview of the current state of probabilistic tsunami hazard and risk analysis. Identifying research gaps, we offer suggestions for future research directions. An extensive literature list allows for branching into diverse aspects of this scientific approach."
+  },
+  {
+    "paper_id": "1710f391d804",
+    "title": "Decomposition heuristics for the Hybrid Flexible Flowshop with transportation times",
+    "abstract": "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+  },
+  {
+    "paper_id": "7db99f66c8c8",
+    "title": "A Two-Phase Hybrid Approach for the Hybrid Flexible Flowshop with Transportation Times",
+    "abstract": "We present a two-phase heuristic approach for the Hybrid Flexible Flowshop with Transportation Times (HFFTT) which combines a metaheuristic with constraint programming (CP). In the first phase an adapted version of a state-of-the-art metaheuristic for the Hybrid Flowshop generates an initial solution. In the second phase, a CP approach reoptimizes the solution with respect to the last stages. Although this research is still in progress, the initial computational results are very promising. In fact, we show that the proposed hybrid approach outperforms both the adapted version of and earlier CP approaches."
+  },
+  {
+    "paper_id": "1142ff85698f",
+    "title": "A multi-objective supplier selection framework based on user-preferences",
+    "abstract": "This paper introduces an interactive framework to guide decision-makers in a multi-criteria supplier selection process. State-of-the-art multi-criteria methods for supplier selection elicit the decision-maker’s preferences among the criteria by processing pre-collected data from different stakeholders. We propose a different approach where the preferences are elicited through an active learning loop. At each step, the framework optimally solves a combinatorial problem multiple times with different weights assigned to the objectives. Afterwards, a pair of solutions among those computed is selected using a particular query selection strategy, and the decision-maker expresses a preference between them. These two steps are repeated until a specific stopping criterion is satisfied. We also introduce two novel fast query selection strategies, and we compare them with a myopically optimal query"
+  },
+  {
+    "paper_id": "fdcacb76c730",
+    "title": "The hybrid flexible flowshop with transportation times",
+    "abstract": "This paper presents the hybrid, flexible flowshop problem with transportation times between stages, which is an extension of an existing scheduling problem that is well-studied in the literature. We explore different models for the problem with Constraint Programming, MILP, and local search, and compare them on generated benchmark problems that reflect the problem of the industrial partner. We then study two different factory layout design problems, and use the optimization tool to understand the impact of the design choices on the solution quality. LIPIcs, Vol. 210, 27th International Conference on Principles and Practice of Constraint Programming (CP 2021), pages 16:1-16:18"
+  },
+  {
+    "paper_id": "c8b34c4ae54b",
+    "title": "Invariants for time-series constraints",
+    "abstract": "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+  },
+  {
+    "paper_id": "14c8f4e9d7b2",
+    "title": "From welcome to progression - fostering first-year success: A case study from AnSEO and the Teaching and Learning Unit at Munster Technological University",
+    "abstract": "Growing concerns around student retention and progression rates in Ireland have sharpened institutional focus on the first-year experience and the need for targeted, transition-focused support. This case study examines how Munster Technological University’s (MTU’s) award-winning teams, AnSEO (an Irish language term for ‘here’), the Student Engagement Office, and the Teaching and Learning Unit (TLU), are shaping first-year student success. Drawing on MTU’s post-merger context, the paper outlines how AnSEO and TLU have evolved from small, agile teams within the Cork Institute of Technology (CIT) to become key drivers of student success practice across the University. Together, the units deliver a coordinated suite of initiatives that integrate academic support, coaching, skills development, student–staff partnership, structured feedback, peer-led engagement, employability development, and "
+  },
+  {
+    "paper_id": "69fba76e7366",
+    "title": "Asynchronous online mathematics learning support: an exploration of interaction data to inform future provision",
+    "abstract": "Over the past 30 years, higher education institutions (HEIs) worldwide have been grappling with the difficulties experienced by many students entering higher education due to their poor pre-entry core mathematical skills. In the Republic of Ireland and the UK, the provision of mathematics learning support (MLS) is the approach most commonly adopted by HEIs to deal with this problem, providing free one-to-one mathematical support and/or workshops for students. However, despite the availability of such supports and research that suggests that engagement with these supports can have a positive impact on student retention and progression, ensuring high levels of student engagement with these supports remains a significant challenge. In more recent years, some institutions have started to provide online MLS which takes many different forms but mainly provide links to websites, revision notes,"
+  },
+  {
+    "paper_id": "62e7ea61a045",
+    "title": "The limping child: an algorithm to outrule musculoskeletal sepsis",
+    "abstract": "The acutely limping child presents a significant diagnostic challenge.The purpose of this study was to create a clinically useful algorithm to allow exclusion of 'musculoskeletal sepsis' as a differential diagnosis in the child presenting with limp.Data were collected on all 286 limping children admitted to our centre over a 3-year-period. Using logistic regression analysis, the predictive model was constructed, to exclude infection.Duration of symptoms, constitutional symptoms, temperature, white cell count and ESR were significantly different in children with musculoskeletal infection (P 1, 37.0 degrees C; and ESR >35 mm/h were present, the predicted probability of infection was 0.66, falling to 0.01 when none were present.This multivariate model enables us to rule out musculoskeletal infection with 99% certainty in limping children with none of these three presenting variables."
+  },
+  {
+    "paper_id": "6bea9d9f655c",
+    "title": "SAT Instances Generation Using Graph Variational Autoencoders",
+    "abstract": "This paper presents a SAT instance generator using a Graph Variational Autoencoder (GVAE2SAT) architecture that outperforms existing generative deep learning models in speed and requires minimal post-processing. Our computational analyses benchmark this model against current deep learning techniques, introducing advanced metrics for more accurate evaluation. This new model is unique in its ability to maintain partial satisfiability of SAT instances while significantly reducing computational time. Although no method perfectly addresses all challenges in generating SAT instances, our approach marks a significant step forward in the efficiency and effectiveness of SAT instance generation."
+  },
+  {
+    "paper_id": "4e024ed4ec46",
+    "title": "SAT Feature Analysis for Machine Learning Classification Tasks",
+    "abstract": "The extraction of meaningful features from CNF instances is crucial to applying machine learning to SAT solving, enabling algorithm selection and configuration for solver portfolios and satisfiability classification. While many approaches have been proposed for feature extraction, their relevance to these tasks is unclear. Their applicability and comparison of the information extracted and the computational effort needed are complicated by the lack of working or updated implementations, negatively affecting reproducibility. In this paper, we analyse the performance of five sets of features presented in the literature on SAT/UNSAT and problem category classification over a dataset of 3000 instances across ten problem classes distributed equally between SAT and UNSAT. To increase reproducibility and encourage research in this area, we released a Python library containing an updated and cle"
+  },
+  {
+    "paper_id": "993da9c176f4",
+    "title": "Using Machine Learning Classifiers in SAT Branching [Extended Abstract]",
+    "abstract": "The Boolean Satisfiability Problem (SAT) can be framed as a binary classification task. Recently, numerous machine and deep learning techniques have been successfully deployed to predict whether a CNF has a solution. However, these approaches do not provide a variables assignment when the instance is satisfiable and have not been used as part of SAT solvers. In this work, we investigate the possibility of using a machine-learning SAT/UNSAT classifier to assign a truth value to a variable. A heuristic solver can be created by iteratively assigning one variable to the value that leads to higher predicted satisfiability. We test our approach with and without probing features and compare it to a heuristic assignment based on the variable's purity. We consider as objective the maximisation of the number of literals fixed before making the CNF unsatisfiable. The preliminary results show that t"
+  },
+  {
+    "paper_id": "40126169be7b",
+    "title": "Automated SAT Problem Feature Extraction using Convolutional Autoencoders",
+    "abstract": "The Boolean Satisfiability Problem (SAT) was the first known NP-complete problem and has a very broad literature focusing on it. It has been applied successfully to various real-world problems, such as scheduling, planning and cryptography. SAT problem feature extraction plays an essential role in this field. SAT solvers are complex, fine-tuned systems that exploit problem structure. The ability to represent/encode a large SAT problem using a compact set of features has broad practical use in instance classification, algorithm portfolios, and solver configuration. The performance of these techniques relies on the ability of feature extraction to convey helpful information. Researchers often craft these features “by hand” to capture particular structures of the problem. Instead, in this paper, we extract features using semi-supervised deep learning. We train a convolutional autoencoder (A"
+  },
+  {
+    "paper_id": "f89ac4d0ba5b",
+    "title": "First tests of a novel radiation hard CMOS sensor process for Depleted Monolithic Active Pixel Sensors",
+    "abstract": "The upgrade of the ATLAS [1] tracking detector for the High-Luminosity Large Hadron Collider (LHC) at CERN requires novel radiation hard silicon sensor technologies. Significant effort has been put into the development of monolithic CMOS sensors but it has been a challenge to combine a low capacitance of the sensing node with full depletion of the sensitive layer. Low capacitance brings low analog power. Depletion of the sensitive layer causes the signal charge to be collected by drift sufficiently fast to separate hits from consecutive bunch crossings (25 ns at the LHC) and to avoid losing the charge by trapping. This paper focuses on the characterization of charge collection properties and detection efficiency of prototype sensors originally designed in the framework of the ALICE Inner Tracking System (ITS) upgrade [2]. The prototypes are fabricated both in the standard TowerJazz 180nm"
+  },
+  {
+    "paper_id": "fd2ff6de28f3",
+    "title": "Efficient Error Detection for NTT Using Algebraic Invariants (AIC) Checking for PQC and FHE on FPGA",
+    "abstract": "Polynomial multiplication is the most computationally demanding arithmetic operation used in many Post-Quantum Cryptographic (PQC) and Fully Homomorphic Encryption (FHE) algorithms. The Number Theoretic Transform (NTT) is the most efficient technique for performing polynomial multiplication in these schemes. However, at the implementation level, NTT designs used in PQC and FHE are vulnerable to information leakage due to intentional fault injection attacks. Preventing both intentional and unintentional faults has become a major concern for next-generation secure processors. In this regard, we introduce Full and Partial Recomputation–based Algebraic Invariant Checking (FR-AIC and PR-AIC) schemes to robustly safeguard the arithmetic operations of the NTT processing element (PE). The FR-AIC achieves a high fault detection rate, and the lightweight PR-AIC offers reduced hardware overhead at "
+  },
+  {
+    "paper_id": "2ebc446a8c25",
+    "title": "LLM-Powered Question Answering for Environmental, Social, and Governance (ESG) Reports",
+    "abstract": "Sustainability reporting has become a crucial tool for companies to demonstrate commitment and performance on Environmental, Social, and Governance (ESG) matters. However, implementing ESG reporting presents many challenges, including data standardization as well as conforming to various reporting frameworks and standards such as Global Reporting Initiative, Sustainability Accounting Standards Board, Task Force on Climate-related Financial Disclosures, and European Sustainability Reporting Board. These challenges are more prevalent, especially in small-to-medium enterprises. To address these issues, this paper proposes a question answering framework leveraging Retrieval-Augmented Generation combined with large language models to support ESG management in business environments. The framework aims to ease the required resources and efforts for ESG analysis, improve the accuracy and relevan"
+  },
+  {
+    "paper_id": "177aab8e6cfb",
+    "title": "Manifold spirals, disc-halo interactions, and the secular evolution in N-body models of barred galaxies",
+    "abstract": "The manifold theory of barred-spiral structure provides a dynamical mechanism explaining how spiral arms beyond the ends of galactic bars can be supported by chaotic flows extending beyond the bar's co-rotation zone. We discuss its applicability to N-body simulations of secularly evolving barred galaxies. In these simulations, we observe consecutive `incidents' of spiral activity, leading to a time-varying disc morphology. Besides disc self-excitations, we provide evidence of a newly noted excitation mechanism related to the `off-centering' effect: particles ejected in elongated orbits at major incidents cause the disc center-of-mass to recoil and be set in a wobble-type orbit with respect to the halo center of mass. The time-dependent m=1 perturbation on the disc by the above mechanism correlates with the excitation of new incidents of non-axisymmetric activity beyond the bar. At every "
+  },
+  {
+    "paper_id": "004b39cf33f5",
+    "title": "A Class of Symmetric Factored Approximate Inverses and Hybrid Two-Level Solver",
+    "abstract": "A new class of symmetric factored approximate inverses is proposed and used in conjunction with the Preconditioned Conjugate Gradient method for solving sparse symmetric linear systems. Additionally, a new hybrid two-level solver is proposed utilizing a block independent set reordering, in order to create the two level hierarchy. The Schur complement is formed explicitly by inverting the blocks created by reordering. Then, the preconditioned conjugate gradient method is used in conjunction with the symmetric factored approximate inverse to solve the reduced order linear system. Furthermore, numerical results on the performance and convergence behavior for solving various model problems are presented."
+  },
+  {
+    "paper_id": "6883e1368044",
+    "title": "A framework for simulating large scale cloud infrastructures",
+    "abstract": "Cloud infrastructures are continuously growing in size, since more cloud nodes are added to already existing hyper-scale infrastructures. These hyper-scale infrastructures are also becoming heterogeneous as different types of accelerators are added in order to increase performance per watt for certain types of applications and allow for various HPC workloads to migrate to Cloud environments. The introduction of diverse workloads that migrate in the Cloud along with increasing volume of incoming tasks results in phenomena of network congestion, underutilization and resource fragmentation. Simulators are used to analyze, study and possibly improve Cloud environments. However, existing Cloud simulation tools lack the ability to handle heterogeneous resources and tasks that span across multiple Cloud nodes. Moreover, they are mostly sequential and cannot scale to large numbers of Cloud nodes"
+  },
+  {
+    "paper_id": "961b5e5ac6a6",
+    "title": "A parallel Self Mesh-Adaptive N-body method based on approximate inverses",
+    "abstract": "A new parallel Self Mesh-Adaptive N-body method based on approximate inverses is proposed. The scheme is a three-dimensional Cartesian-based method that solves the Poisson equation directly in physical space, using modified multipole expansion formulas for the boundary conditions. Moreover, adaptive-mesh techniques are utilized to form a class of separate smaller n-body problems that can be solved in parallel and increase the total resolution of the system. The solution method is based on multigrid method in conjunction with the symmetric factored approximate sparse inverse matrix as smoother. The design of the parallel Self Mesh-Adaptive method along with discussion on implementation issues for shared memory computer systems is presented. The new parallel method is evaluated through a series of benchmark simulations using N-body models of isolated galaxies or galaxies interacting with d"
+  },
+  {
+    "paper_id": "7990f6229f79",
+    "title": "On the Number of Queries Required to Determine an Optimal Alternative",
+    "abstract": "Given the assumption that a user’s preference relation, on a finite set of alternatives, is in a particular family of preference relations, we consider the problem of how many queries are required to determine sufficient information about the preference relation that an alternative can be returned that is optimal for the user. We focus especially on queries based on comparisons between two alternatives and related forms of query. We consider both a fixed version of this problem, where the user is given a questionnaire (or batch of queries), and is asked to answer them all; and a dynamic, i.e., interactive, version, where the choice of query can depend on previous answers. We derive upper and lower bounds for the numbers of queries required, and give preference families that achieve these bounds; and we determine the solution of the batch problem for linear preference families."
+  },
+  {
+    "paper_id": "e414133ed177",
+    "title": "Scale-Invariant Variations of Max Regret",
+    "abstract": "Max regret is frequently used, in situations when there is uncertainty about a user preference model in a multi-objective optimisation problem, as a measure of how close an alternative is to being necessarily optimal. It is used in a termination condition for a dialogue with a user, and for recommending a compromise solution, and in different ways of generating informative queries. In this paper we consider linear user preference models based on simple weighted sums of the objectives. Unfortunately, max regret lacks a desirable scale-invariance property: changing the units (or the linear scaling) of the objectives can significantly alter the relative values of max regret between alternatives, even though the choice of units is often somewhat arbitrary. In this paper we define variations of max regret in which the regret, of an alternative given a particular user model, is divided by a fu"
+  },
+  {
+    "paper_id": "85cb955d0632",
+    "title": "A statistical approach to learning constraints",
+    "abstract": "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+  },
+  {
+    "paper_id": "baf7177395b0",
+    "title": "Enforcing Natural Properties of Choice Functions, with Application for Combination",
+    "abstract": "One important and natural representation of preferences is a choice function, which returns the preferred options amongst any given subset of the alternatives. There are some very intuitive coherence conditions that might be assumed for an agent’s choice function, in particular path independence, and a consistency condition stating that there is always at least one preferred alternative among any non-empty set. However, an elicited choice function may not satisfy path independence, because of the elicitation being incomplete, or because of there being some incoherence in the agent’s reported choice function (despite the agent assenting to the general coherence conditions). Furthermore, if we wish to combine the choice functions of more than one agent, simple natural combination operations can lose path independence. This paper develops methods for enforcing path independence and restorin"
+  },
+  {
+    "paper_id": "940471825d10",
+    "title": "On the Variation of Max Regret with Respect to the Scaling of the Objectives",
+    "abstract": "In a multi-objective optimisation problem, when there is uncertainty regarding the correct user preference model, max regret is a natural measure for how far an alternative is from being necessarily optimal (i.e., optimal with respect to every candidate preference model). It can be used for recommending a relatively safe choice to the user, or used in the generation of an informative query, and in the decision to terminate the user interaction, because an alternative is sufficiently close to being necessarily optimal. We consider a common and simple form of user preference model: a weighted average over the objectives (with unknown weights). However, changing the scale of an objective by a linear factor leads to an essentially different set of preference models, and this changes the max regret values (and potentially their relative ordering), sometimes very considerably. Since the scalin"
+  },
+  {
+    "paper_id": "33e7d51b88eb",
+    "title": "Detection of Wake Word Jamming",
+    "abstract": "Personal Voice Assistants (PVAs) such as Apple's Siri, Amazon's Alexa and Google Home continuously monitor the acoustic environment for a wake word to start interaction with the user. However, the wake word detection is susceptible to disruptions caused by acoustic interference. Interference might be by noise (e.g. background music, chatter, engine sounds) or a targeted jamming signal designed to disrupt PVA operations. As PVAs are increasingly used for critical applications such as medicine and the military, it is necessary to identify an attack. In this work, we re-design the wake word detection algorithm such that it is not only robust against an attack but is also able to identify an attack. Only if it is possible to identify an ongoing attack it is possible to employ appropriate countermeasures, i.e. remove the attacker. We modify the wake word detection model to function as a three"
+  },
+  {
+    "paper_id": "7715127d2d2d",
+    "title": "Temporal sequence of muscle activation in the glute bridge exercise",
+    "abstract": "The glute bridge (GB) is a foundational exercise strengthening lower posterior muscles and valuable for fitness, strength training, rehabilitation, and physical therapy. While the contributions of the muscles involved in GB have been investigated (Gasibat et al., 2023; Lehecka et al., 2017; Youdas et al., 2017), the temporal sequence of their activation remains unexplored."
+  },
+  {
+    "paper_id": "6690fb3d4161",
+    "title": "A Survey on the Use of Artificial Intelligence for Injury Prediction in Sports",
+    "abstract": "Artificial Intelligence (AI) could play a significant role in injury prediction in sports due to its capabilities to detect and identify hidden patterns across multi-modal heterogeneous data sources. This paper aims at providing an up-to-date survey of the state-of-the-art in machine learning for injury predictions in sports. Finally, a number of considerations have been also drawn to discuss about the future research challenges required to be tackled to move this field forward."
+  },
+  {
+    "paper_id": "f483e313ba9c",
+    "title": "Comparing Person-Specific and Independent Models on Subject-Dependent and Independent Human Activity Recognition Performance",
+    "abstract": "The distinction between subject-dependent and subject-independent performance is ubiquitous in the human activity recognition (HAR) literature. We assess whether HAR models really do achieve better subject-dependent performance than subject-independent performance, whether a model trained with data from many users achieves better subject-independent performance than one trained with data from a single person, and whether one trained with data from a single specific target user performs better for that user than one trained with data from many. To those ends, we compare four popular machine learning algorithms’ subject-dependent and subject-independent performances across eight datasets using three different personalisation–generalisation approaches, which we term person-independent models (PIMs), person-specific models (PSMs), and ensembles of PSMs (EPSMs). We further consider three diff"
+  },
+  {
+    "paper_id": "641bc656553b",
+    "title": "Motion Sensors-Based Machine Learning Approach for the Identification of Anterior Cruciate Ligament Gait Patterns in On-the-Field Activities in Rugby Players",
+    "abstract": "Anterior cruciate ligament (ACL) injuries are common among athletes. Despite a successful return to sport (RTS) for most of the injured athletes, a significant proportion do not return to competitive levels, and thus RTS post ACL reconstruction still represents a challenge for clinicians. Wearable sensors, owing to their small size and low cost, can represent an opportunity for the management of athletes on-the-field after RTS by providing guidance to associated clinicians. In particular, this study aims to investigate the ability of a set of inertial sensors worn on the lower-limbs by rugby players involved in a change-of-direction (COD) activity to differentiate between healthy and post-ACL groups via the use of machine learning. Twelve male participants (six healthy and six post-ACL athletes who were deemed to have successfully returned to competitive rugby and tested in the 5–10 year"
+  },
+  {
+    "paper_id": "e7fa24884eaf",
+    "title": "Using Domain Knowledge for Interpretable and Competitive Multi-Class Human Activity Recognition",
+    "abstract": "Human activity recognition (HAR) has become an increasingly popular application of machine learning across a range of domains. Typically the HAR task that a machine learning algorithm is trained for requires separating multiple activities such as walking, running, sitting, and falling from each other. Despite a large body of work on multi-class HAR, and the well-known fact that the performance on a multi-class problem can be significantly affected by how it is decomposed into a set of binary problems, there has been little research into how the choice of multi-class decomposition method affects the performance of HAR systems. This paper presents the first empirical comparison of multi-class decomposition methods in a HAR context by estimating the performance of five machine learning algorithms when used in their multi-class formulation, with four popular multi-class decomposition methods"
+  },
+  {
+    "paper_id": "deab7192f8d7",
+    "title": "Children's perceived social competence and parental incarceration: Comparing gender and national contexts",
+    "abstract": "Previous research demonstrates that children who experience parental incarceration are at increased risk of negative psychological, educational, behavioral and social outcomes. However, the mechanisms driving this disadvantage remain poorly understood. The stigma attached to incarceration and related processes, like negative perceptions of children with incarcerated parents, offer one potential explanation. Both individuals who experience incarceration and their families are vulnerable to negative stereotyping, which evidence shows undermines social engagement and hinders positive outcomes. Stigma surrounding parental incarceration is often gendered, with both the child's and the incarcerated parent's gender influencing the nature of the stigma associated. Furthermore, national context is noted for its role in shaping how parental incarceration is perceived and experienced. However, perc"
+  },
+  {
+    "paper_id": "d3baf2de99a4",
+    "title": "Protocol",
+    "abstract": "This is the protocol for a Campbell systematic review. The objectives are as follows. Identify and map all existing primary studies and systematic reviews (published and unpublished) on social, emotional, educational, and behavioural issues in families affected by parental incarceration, creating a live, searchable and publicly available Evidence and Gap Map. We will focus on children affected by parental incarceration, their caregivers, and incarcerated parents. This map will include primary studies, reviews as well as intervention and evaluation papers. The purpose of the current research is to provide researchers, practitioners, and policymakers with a map of available evidence, identifying areas that warrant additional research or synthesis, as well as highlighting gaps in our knowledge."
+  },
+  {
+    "paper_id": "c0a2407ffcb9",
+    "title": "Generic Super Heroes: Can They Exist?",
+    "abstract": "The term ‘superhero’ would seem, at first glance, to be generic. That is to say, ‘superhero’ may be a word or term used to refer to any caped, masked or costumed crusader who fights crime, whether super powered, inhuman, demigod, or genius playboy billionaire philanthropist. However, the legalities of super heroes are far more nuanced than that. This article discusses the use of ‘super heroes’ in light of the fact that the term is covered by a trade mark right jointly held by Marvel and DC. It discusses the protection that Marvel and DC maintain over their mark, the impact of this protection, the challenge to the validity of the registration which was heard in 2016, and the possibility of a declaration of genericide, which would allow the term superhero to be freely used."
+  },
+  {
+    "paper_id": "bf6fd080045a",
+    "title": "Using IP rights to protect human rights: copyright for ‘revenge porn’ removal",
+    "abstract": "‘Revenge pornography’ is a concept which embraces a broad spectrum of the non-consensual distribution of private sexual images. Acknowledging the harms that arise from this practice and the human rights implications of ‘revenge pornography’, this paper focuses on the difficulty of removing those images from the Internet. It considers the legal vehicles which can be employed to force websites and third-party operators to remove private sexual images, including privacy law and copyright notice and takedown systems. It concludes that the piecemeal approach to image removal is insufficient, and that a more cohesive and appropriate approach to image removal is required to ensure that victim-survivors’ rights to private and family life are properly protected."
+  },
+  {
+    "paper_id": "0b6954fed55b",
+    "title": "Child/youth leadership and climate cases",
+    "abstract": "This article examines the phenomenon of child/youth leadership within climate litigation. We argue that it is a part of postpaternalism, whereby children/youth engage in grassroots action (for the first time, on a global scale), rather than well-meaning adults ‘giving’ them their rights. Analysis is provided of 15 child/youth-involved climate cases. We identified that the leadership of children is inherent in their taking of these cases, and particularly in the way that they assert their constitutional/human rights as legal actors. We found significant reference in applications to children’s leadership in their communities and countries. Children are engaging in leadership as they see it on behalf of all children/youth; or on behalf of humanity more broadly. We found some limited reference to their leadership in the judgments and outcomes of cases. We conclude by arguing that the involve"
+  },
+  {
+    "paper_id": "826159b1c34f",
+    "title": "Introduction - Children’s rights and environmental rights",
+    "abstract": "This editorial introduces a special issue examining the emerging intersection of children’s rights and environmental rights at a moment of accelerating ecological crisis. The articles in this issue explore children’s agency, postpaternalism, participation, health, access to information, intergenerational justice, international accountability, and the limits of anthropocentric rights frameworks. The collection highlights the institutional infrastructures required to make rights meaningful, including accessible research, evidence, standing, monitoring, remedies, and genuine opportunities for influence. It also examines the burdens placed on children when systems of governance fail. Taken together, the contributions develop an urgent, critically self-reflective research agenda that recognises children and young people as significant legal and political actors without making them responsible"
+  },
+  {
+    "paper_id": "32cf68e3cc2c",
+    "title": "The environmental action of children/youth and its impact on human rights law",
+    "abstract": "The chapter considers how the action of children and youth for the environment, which started out with protests and conversations with adults in power, has now had an impact on the law. Children and youth have been taking cases and petitions before national courts and international bodies such as the UN Committee on the Rights of the Child. They have in some cases been making legal history with those actions. International human rights law instruments such as the UN Convention on the Rights of the Child have also benefited from this action. For example, children and youth inspired and hugely shaped a UN human rights document – the General Comment of the UN Committee on the Rights of the Child on children's rights and the environment with a special focus on climate change. This chapter involves the input of young writers who were in a global children's advisery team which supported the Co"
+  },
+  {
+    "paper_id": "d079ba2c180a",
+    "title": "The Rights of Children and Youth in the Climate Crisis: Action and Litigation",
+    "abstract": "The climate crisis is a human rights crisis as health, homes, education, and numerous other areas of human life are affected. In this work, the authors examine how the UN Convention on the Rights of the Child applies to the climate crisis and argue that children and youth are rights-makers, reshaping legal and political norms for everyone. The authors also analyse ways in which children/youth are leading the fight against climate change with rights advocacy. Their climate action at national level, in international forums, and in the courts is examined. It is concluded that children/youth have had distinct impacts across these different arenas in which human rights are shaped. Participation rights for children/youth, then, are bringing tangible change not just for themselves, but for everyone. The book will be an invaluable resource for academics, researchers and policy-makers working in "
+  },
+  {
+    "paper_id": "480573f826cb",
+    "title": "Child and Youth Friendly Justice for the Climate Crisis: Relying on the UN Convention on the Rights of the Child",
+    "abstract": "The climate crisis is a human rights crisis, and one of the worst affected groups is children and youth. This same group has been key to climate action in and outside of the courts. As well as engaging in numerous consultative fora such as COP, and in the introduction of a General Comment on the right of children to a healthy environment, they have gone on to become key litigators in climate cases/applications at both national and international level. These justice processes are, however, notoriously ill suited to the particular needs of children and youth. Child friendly justice is a concept which has been elaborated in recent years by the Council of Europe. Yet climate litigation is very different to the cases (e.g. in family law) in which children have traditionally been partiesamongst other things it can involve very public campaigns. This article considers child and youth friendly j"
+  },
+  {
+    "paper_id": "8195e3a002af",
+    "title": "Assisted dying and autonomy as an end in itself: a response to Donaldson",
+    "abstract": "Braun has recently argued in this journal that an autonomy-based approach to assisted dying avoids the expressivist objection, namely that limiting access to assisted dying to those with irremediable suffering contains the implicit judgement that this suffering makes their life less worthy of living. Contrastingly, the autonomy-based approach would remove these beneficence-based constraints and allow assisted dying to be provided to anyone who requests it. In short, this provision would be shorn of any objective judgement and instead be provided according to the patient’s subjective, autonomous preferences. Against this, Donaldson has argued that Braun’s apparently autonomy-based approach does not escape the expressivist objection. Instead, because a doctor may acquiesce to or decline a request, their participation necessarily implies a judgement that a particular patient’s assisted deat"
+  },
+  {
+    "paper_id": "b949ab37508d",
+    "title": "The ethics of anti-love drugs qua precommitment strategy",
+    "abstract": "The ethics of anti-love drugs – pharmaceutical interventions to dampen one’s feelings of love for, say, a former partner – have been the subject of a growing body of research. Scientific research on these drugs is fairly nascent and ethical debates about their implications are therefore by necessity largely speculative. Nonetheless, insofar as future developments in anti-love drugs propose to affect a value as personal and important as love, these ethical debates are imperative. In this article, I propose to add a new dimension to ethical discourse on anti-love drugs by contextualising it within existing ethical debates on precommitment. An agent who consumes an anti-love drug does so to limit their future behavior – i.e. preventing themselves from reigniting their former relationship—based on their present preferences. The use of anti-love drugs is therefore an unambiguous example of a "
+  },
+  {
+    "paper_id": "9593ea478adf",
+    "title": "Theorising Gambling Self-Exclusion Agreements: The Inadequacy of Procedural Autonomy",
+    "abstract": "Gambling self-exclusion agreements enable a person to have themselves prevented from gambling for some future period. In light of evidence of their effectiveness in helping problem gamblers manage their addiction, these agreements enjoy growing popularity. In particular, several jurisdictions now oblige gambling operators to offer self-exclusion to their clientele. If self-exclusion has a unique value that is distinct from paternalistic measures, such as forced exclusion, it is surely because it prizes the gambler’s autonomy. In this article, however, I will argue that self-exclusion’s theoretical basis cannot, in fact, be found in a procedural theory of autonomy that only regards agents’ own values and decisions. Rather, I will contend that if agents may bind their future selves in only some ways—for example, by preventing themselves from gambling but not preventing themselves from self"
+  },
+  {
+    "paper_id": "236feadbb71c",
+    "title": "Sexuality education and international standards",
+    "abstract": "The #MeToo movement has exposed the need for education about consent, power dynamics and positive relationships. International human rights instruments oblige states to provide sexuality education, and there have been some legal challenges to state provision of such education. Courts at regional and domestic levels have focused on the benefits to the state of sexuality education, holding it permissible if it is ‘objective’ and if parents may educate privately to avoid it. It is argued in this article however that greater focus is required on sexuality education as primarily a child’s human right, independent of state discretion and/or parental rights."
+  },
+  {
+    "paper_id": "c620a29e4fe7",
+    "title": "Mens rea, motive and assisted suicide",
+    "abstract": "The issue of decriminalising euthanasia and/or assisted suicide has been the subject of a number of high-profile cases, the most recent of which was the Court of Appeal decision in R (Nicklinson & Lamb) v Ministry of Justice [2013] EWCA Civ 961. This paper will focus on the offence of assisted suicide and Martin's argument that the Policy for Prosecutors in Respect of Cases of Encouraging or Assisting Suicide , issued by the DPP following the House of Lords' final judgment in R (Purdy) v DPP [2009] UKHL 45 failed to provide foreseeability where a prospective assister was not someone with an emotional connection to the requester. The success of this claim offers a fresh opportunity to examine a somewhat neglected aspect of the Policy that emanated from the Purdy case, namely its potential challenge to the oft-stated claim that motive is irrelevant to mens rea . It is my contention that th"
+  },
+  {
+    "paper_id": "d7bb1d7598e8",
+    "title": "Measuring students' perceptions of virtual reality for learning anatomy using the general extended technology acceptance model for E-learning",
+    "abstract": "Anatomy is fundamental to medical disciplines. However, its complexity can be challenging to learners, and traditional anatomy teaching may not be easily accessible. Virtual Reality has the potential to supplement anatomy education, but its effectiveness depends on students' willingness to accept it. This study aimed to measure students' perceptions of using anatomy software, 3D Organon, for learning anatomy, the factors influencing their acceptance of 3D Organon, and their perceived improvement in understanding eye and ear anatomy. Data were collected from eight MSc in Human Anatomy and nine BSc in Neuroscience students who used 3D Organon to learn eye and ear anatomy. 3D Organon acceptance was assessed using descriptive statistics for the variables of the General Extended Technology Acceptance Model for E‐Learning: perceived ease of use, perceived usefulness, behavioral intention, self"
+  },
+  {
+    "paper_id": "de81d4439368",
+    "title": "Comparison of ‘Complete Anatomy’ (CA) to conventional methods for teaching laryngeal anatomy to first-year dental and dental hygiene students in Ireland",
+    "abstract": "Background: Digital 3D visualisation tools have been increasingly used to supplement anatomy teaching with positive results reported in knowledge acquisition, 3D spatial understanding, and active student engagement. Despite their well-documented benefits, evidence of their learning effect on head and neck anatomy is limited. Methods: This cross-over design study aimed to compare using Complete Anatomy (CA) and conventional methods (prosections and plastic models) to learn laryngeal anatomy. Fifty-four first-year dental and dental hygiene students were randomly assigned to a CA and a conventional group. Pre- and post-tests were used to compare groups' knowledge gains, and a feedback questionnaire was used to compare students' perceptions towards CA. Results: Both groups improved significantly in the post-test compared to the pre-test (Cohen's d ≥ 0.8). The conventional group significantly"
+  },
+  {
+    "paper_id": "aaa915ab649f",
+    "title": "Visualizing Anatomy in Dental Morphology Education",
+    "abstract": "Tooth morphology is a foundation course for all dental healthcare students including dentists, dental hygiene, dental therapy, and dental nursing students. This chapter explores the conventional and innovative teaching methods to deliver tooth morphology educational modules. The teaching tools are explored with a 2D and 3D lens, with a particular focus on visualization, student understanding, and engagement. Traditional methods of teaching tooth morphology must be complemented with innovative pedagogical approaches in order to maintain student's attention and accommodate their diverse learning methods. Teaching 3D anatomy enables students to visualize and spatially comprehend the link between various anatomical components. Online tests and quizzes motivate students and are also beneficial in preparing students for exams. Online self-examinations offering visualization with 3D teeth enabl"
+  },
+  {
+    "paper_id": "2719bbd08c1c",
+    "title": "Sorted-Pareto Dominance and Qualitative Notions of Optimality",
+    "abstract": "Pareto dominance is often used in decision making to compare decisions that have multiple preference values --- however it can produce an unmanageably large number of Pareto optimal decisions. When preference value scales can be made commensurate, then the Sorted-Pareto relation produces a smaller, more manageable set of decisions that are still Pareto optimal. Sorted-Pareto relies only on qualitative or ordinal preference information, which can be easier to obtain than quantitative information. This leads to a partial order on the decisions, and in such partially-ordered settings, there can be many different natural notions of optimality. In this paper, we look at these natural notions of optimality, applied to the Sorted-Pareto and min-sum of weights case; the Sorted-Pareto ordering has a semantics in decision making under uncertainty, being consistent with any possible order-preservin"
+  },
+  {
+    "paper_id": "792a1137d324",
+    "title": "Sorted Pareto Dominance: An Extension to Pareto Dominance and Its Application in Soft Constraints",
+    "abstract": "The Pareto dominance relation compares decisions with each other over multiple aspects, and any decision that is not dominated by another is called Pareto optimal, which is a desirable property in decision making. However, the Pareto dominance relation is not very discerning, and often leads to a large number of non-dominated or Pareto optimal decisions. By strengthening the relation, we can narrow down this nondominated set of decisions to a smaller set, e.g., for presenting a smaller number of more interesting decisions to a decision maker. In this paper, we look at a particular strengthening of the Pareto dominance called Sorted-Pareto dominance, giving some properties that characterise the relation, and giving a semantics in the context of decision making under uncertainty. We then examine the use of the relation in a Soft Constraints setting, and explore some algorithms for generati"
+  },
+  {
+    "paper_id": "05eb36386ac8",
+    "title": "Atbalstītās lēmumu pieņemšanas tiesiskais regulējums Īrijā: īss pārskats",
+    "abstract": "Legislation to recognize and respect the rights of persons with disabilities, as required by the CRPD, was enacted in Ireland in 2015, although it was not formally commenced until 2023. The Assisted Decision-Making (Capacity) Act 2015 provides for many important changes in Irish law such as a presumption of capacity for all adults, a functional assessment of capacity, giving effect to the relevant person’s will and preference, and the abolition of an archaic system of wardship which had been in place since 1871. This essay describes the legislative process for the introduction of the Act, the key changes and guiding principles, new decision support options to be provided, and some remaining challenges following the enactment of the legislation."
+  },
+  {
+    "paper_id": "47bf7a9cbf3f",
+    "title": "Cilvēktiesībās balstīta veselības aprūpe cilvēkiem ar garīgiem traucējumiem",
+    "abstract": "Rakstu krājums sagatavots Latvijas Zinātnes padomes finansētā un Latvijas Universitātes īstenotā pētniecības projektā “Cilvēktiesībās balstīta pieeja pacientu ar garīga rakstura traucējumiem un ierobežotu lemtspēju ārstēšanā: tiesiskā, ētiskā un klīniskā perspektīva” (Nr. lzp-2020/1-0397)."
+  },
+  {
+    "paper_id": "d1c5a77ea4b2",
+    "title": "Patients' and doctors’ views and experiences of the patient safety trajectory of breast cancer care",
+    "abstract": "Successful breast cancer outcomes can be jeopardised by adverse events. Understanding and integrating patients' and doctors' perspectives into care trajectories could improve patient safety. This study assessed their views on, and experiences of, medical error and patient safety.A cross-sectional, quantitative 20-40 item questionnaire for patients attending Cork University Hospital Cancer Centre and breast cancer doctors in the Republic of Ireland was developed. Domains included demographics, medical error experience, patient safety opinions and concerns.184 patients and 116 doctors completed the survey. Of the doctors, 41.4% felt patient safety had deteriorated over the previous five years and 54.3% felt patient safety measures were inadequate compared to 13.0% and 27.7% of patients respectively. Of the 30 patients who experienced medical errors/negligence claims, 18 reported permanent "
+  },
+  {
+    "paper_id": "c4c16d883c17",
+    "title": "The Court as a Site of 'Rediscrimination'",
+    "abstract": "This chapter provides an ethnographic analysis of how Travellers perceive the Courts and ‘justice’ (in the context of equality litigation), centring their experiences of discrimination and marginalisation. In presenting data on the adverse experiences of Travellers who have taken equality cases to the Irish District Court, Ireland’s lowest court level, we recognise the inability of existing desk-based research to capture emotional and memorial elements of adversarial court appearances for Irish Travellers. Speaking to existing literature promoting the importance of understanding how justice is experienced through court observation and lived experience. These observations allowed the authors to experience the Court through the eyes of Travellers, follow-up interviews provided insight into individual experiences which would not be accessible via observation. Ultimately, this discussion fee"
+  },
+  {
+    "paper_id": "3f1046a5bd7f",
+    "title": "Justicia ambiental intergeneracional",
+    "abstract": "This article examines intergenerational environmental justice in light of children’s emergence as leading actors in climate litigation. It surveys theoretical critiques that move beyond the traditional linear and paternalistic perspective, incorporating insights from queer theory and decolonial approaches. The notion of «generation» is also revisited through sociological and anthropological lenses that highlight the coexistence of multiple cohorts in the present, while the climate crisis is shown to demand an immediate allocation of responsibilities, rather than the mere safeguarding of a hypothetical future. The article ultimately advances a post-paternalist framework that recognises the agency of children and weaves together critical temporalities with the urgency and structural inequalities that define today’s ecological landscape."
+  },
+  {
+    "paper_id": "a986a27e4def",
+    "title": "COP and the Experiences of Children and Youth",
+    "abstract": "This article examines how children and youth exercise political agency – and confront its limits – within global climate governance processes linked to the United Nations Framework Convention on Climate Change ( unfccc ). It draws on 20 in-depth, semi-structured interviews with climate advocates aged 11 to 29 who have attended (or attempted to attend) unfccc Conferences of the Parties ( cop s). Using an intersectional, rights-based framework informed by postpaternalist theory, we analyse the motivations, barriers, enablers and perceived impacts of child and youth participation. Findings show that peer mentoring and organisational support foster transnational advocacy, while adult-centrism, tokenism and material constraints continue to limit meaningful influence – particularly for participants under 18. Despite these challenges, young advocates adopt creative strategies such as informal l"
+  },
+  {
+    "paper_id": "81ef04b32d38",
+    "title": "Temporalities in Crisis: Analysing the Sacchi v. Argentina Case and Children's Rights in the Climate Emergency",
+    "abstract": "This article examines the Sacchi v. Argentina case, a landmark legal action led by children against five states for their role in climate change, analysed through the lens of temporality. The case, brought before the Committee on the Rights of the Child, was pivotal in linking the climate crisis to children's rights, despite being ruled inadmissible. This paper explores the multiple temporalities inherent in the climate crisis, such as urgency, gradualness and intergenerational effects, and how they intersect with legal frameworks and children's unique experience of time. By focusing on the narratives and claims of the child petitioners, this study investigates the disproportionate impacts of climate change on younger generations and the ways in which the law constructs time, offering a new perspective on the relationship between human rights and environmental justice. The analysis contr"
+  },
+  {
+    "paper_id": "e0fb2dab18ae",
+    "title": "Violencias y tramas estatales: la vida cotidiana de niños y jóvenes en barrios populares",
+    "abstract": "RESUMEN A la luz de una trayectoria de experiencias de formación, investigación e intervención con jóvenes de sectores populares que participan de centros juveniles de un municipio bonaerense, nos detenemos en la densa trama de violencias - heterogéneas y ambiguas - que puntúa su cotidianeidad. Considerar estas tramas con sus temporalidades, intensidades y moralidades, sus relaciones complejas con el Estado, sus normas, agentes, y el impacto que producen en las vidas diarias de los y las jóvenes, procura resaltar la necesidad de comprender estas experiencias más allá de perspectivas subjetivistas, afirmaciones sobre las determinaciones estructurales o miradas planas sobre el papel del Estado. A partir de una reconstrucción del contexto sociohistórico de indagación y de escenas de trabajo de campo que dan cuenta de experiencias y perspectivas de los y las jóvenes en torno a las violencias"
+  },
+  {
+    "paper_id": "dd844f38c358",
+    "title": "‘We Could Not Imagine Their Home Could Be Our Home’: Towards a Feminist Legal Geography of home",
+    "abstract": "In this paper, we introduce a feminist legal geographic approach to home. This is a generative framework for articulating and theorising the relationship between law and home. Integrating feminist socio-legal theory and feminist geography, this perspective brings feminist legal and geographic theory to the mainstream law and home literature and illuminates the many ways law is entwined with home. Through three case studies, we underscore the analytical timeliness of feminist approaches to law and home by illustrating shifts in politics and ideology and demonstrate the ways in which feminist legal geography reveals common threads that link together seemingly disparate or disconnected cases. Crucially, our approach drives a shift in how responsibility and accountability for structural and systemic violence is identified and understood through the concept of home, and the role of resistance"
+  },
+  {
+    "paper_id": "0bcbd6caae70",
+    "title": "Home-Making as Race-Making in Palestine",
+    "abstract": "Under the ceasefire “agreement” announced in October 2025, Israel is required to allow hundreds of thousands of tents and mobile shelters into Gaza for those who have lost their homes. This has not happened. This essay argues that home-making is a race-making project and that settler colonialism is a racial project with home at its centre, conditioned by logics of construction and destruction to produce extreme residential segregation, replacement, and domination, and the debasing of the human personality. Thinking race through home amid settler colonialism, this essay asks: When will Gazans hold a key, and unlock the front door to their own homes again?"
+  },
+  {
+    "paper_id": "70310d8287c7",
+    "title": "Nowhere home",
+    "abstract": "The war in Gaza is killing home. Some are asking whether domicide should be a crime. But is there more at stake? This essay explores the concept of home in international law, the role of international law in the global regime of homemaking, and the prospects and limits of criminalising the destruction of home."
+  },
+  {
+    "paper_id": "169e1267c9a2",
+    "title": "Cryopreservation and the death of legal personhood",
+    "abstract": "In the more than half a century since James Bedford reportedly became the first person to undergo whole body cryopreservation in 1967, the number of cryogenic 'patients' and people who have registered to be cryopreserved upon their death has slowly but steadily increased. These preserved 'patients' present problems for both bioscience and bioethics. But they also present problems for several core legal principles - including the concept of legal personhood in private law. This article introduces the concept of private law personhood and identifies its three core tenets: private law personhood terminates at death; it is focused on the self-interested individual; and it is ill-equipped to weigh the interests of the individual against those of society. This article argues that each of these core tenets is fundamentally challenged by the existence of cryopreserved individuals, who have an aw"
+  },
+  {
+    "paper_id": "f7de3bc9664c",
+    "title": "Theorising Respect and Disrespect by and About Children and Young People: A Qualitative Systematic Literature Review",
+    "abstract": "Respect is a foundational moral and social value, yet its conceptualisation by and about children and young people remains underexplored. This systematic qualitative literature review examines how respect and disrespect are theorised, defined or conceptualised in relation to children and young people, and the extent to which their perspectives are represented in schools, higher education, care and community settings. Guided by PRISMA protocols, 10 databases were searched, yielding 814 records; 26 peer‐reviewed articles met the inclusion criteria. Five overarching themes emerged: (1) Recognition and moral worth , emphasising respect as a universal entitlement and basis for rights; (2) Relational and reciprocal dynamics , highlighting mutuality, dialogue and authentic engagement; (3) Respect as a behavioural , emotional and cultural construct , shaped by norms, authority and gendered expec"
+  },
+  {
+    "paper_id": "0dcae32ac63e",
+    "title": "The political economy of school exclusion in Northern Ireland: the intersection of perspectives from mainstream education, alternative provision and an official education body",
+    "abstract": "This paper examines the context of school exclusion in Northern Ireland. In doing so, we explore the political economy of exclusion, focusing in particular on the intersection of perspectives between four key stakeholder groups: principals (n = 7) and teachers (n = 31) in mainstream schools, representatives from an official education body (n = 8), and staff from Education Other Than at School (EOTAS) Centres (n = 4) who provide alternative education for young people who have been permanently excluded from mainstream schools or who have social, emotional, behavioural and well-being needs that cannot be met in mainstream schools. The study used qualitative data from individual and small group interviews and focus groups with the stakeholders mentioned above. School exclusion has been under-researched in Northern Ireland and this paper addresses this gap. Additionally, official exclusion da"
+  },
+  {
+    "paper_id": "26a2cbdb47bd",
+    "title": "Young children's right to be heard on the quality of their education: Addressing potential misunderstandings in the context of early childhood education",
+    "abstract": "In early childhood education many researchers and professionals across the world have embraced the United Nations Convention on the Rights of the Child's requirement to include young children in decision‐making. In the context of ongoing discussion about young children's capacity to share their views and opinions about matters affecting them, there is often a focus on demonstrating ‘evidence’ that young children can participate in decision‐making as capable meaning‐makers in their own lives, defying traditional paternalistic approaches and assumptions. While acknowledging the important work that has been undertaken to support children's participatory rights, this article seeks to raise questions about whether understanding the right of young children to be heard, particularly in relation to the quality of their education, may have been subject to a form of ‘rights inflation’ that has ext"
+  },
+  {
+    "paper_id": "08f4649271f0",
+    "title": "Children's Human Rights to ‘Participation’ and ‘Protection’: Rethinking the relationship using Barnahus as a case example",
+    "abstract": "The relationship between children's human rights to protection and to what is commonly referred to as ‘participation’ has received significant attention, with many scholars critiquing the purported tension between the two approaches and demonstrating how child participation should be a core feature of child protection. Less attention has been paid to the converse and, we argue, essential precursor of participatory protection practice – the significance of the child's right to be protected from harm as a means to ensuring successful child participation. Drawing on the example of the multidisciplinary Barnahus model, this article explores the multifaceted relationship between participation and protection, suggesting that there needs to be greater acknowledgement of the role of collective child participation in delivering the conditions where individual children who have witnessed or experi"
+  },
+  {
+    "paper_id": "7e794011f40a",
+    "title": "Children's participation in international fora: The experiences and perspectives of children and adults",
+    "abstract": "Children and young people are increasingly participating in events organised by international organisations. In spite of a growing body of research on children's participation in decision‐making, little is known about their experiences and the perceptions of adults who attend. This article compares the experiences of 16 children and 12 adults who participated in high‐level global events. Three themes were identified, Representation, Capacity and Impact. Findings suggest that while children and adults identified similar opportunities and challenges for meaningful participation, children's perceptions of their engagement differed from adults' in that they were more likely to be positive about the value of their contribution."
+  },
+  {
+    "paper_id": "fc304e0b1856",
+    "title": "Children, classrooms and challenging behaviour: do the rights of the many outweigh the rights of the few?",
+    "abstract": "Schools present a unique context for the generation and resolution of conflicts of human rights. While the conflicts that arise are many and various, a default response appears to be the prioritisa..."
+  },
+  {
+    "paper_id": "ba4da4c4f6be",
+    "title": "Article 31, Creative Arts, and Children in Conflict with the Law: A Children’s Rights Analysis",
+    "abstract": "Substantial work has been devoted to the rights that children in conflict with the law are entitled to under the UN Convention on the Rights of the Child because of and through their contact with the justice system. However, less attention has been given thus far to how many of the other rights children are entitled to under the Convention are implemented when children come into conflict with the law. This article aims to make a case for better recognition of the relevance and importance of Article 31 rights, particularly rights relating to participation in cultural life and the arts, for children in conflict with the law. In addition to recognising the intrinsic value of these rights for all children, it aims to highlight the potential instrumental value of better recognition of these rights in supporting the realisation of the specific rights children in conflict with the law are entit"
+  },
+  {
+    "paper_id": "e1801610b209",
+    "title": "Creative arts in the Irish youth justice system: A children’s rights approach?",
+    "abstract": "Arts-based approaches are used as a means of working with young people in youth justice systems in many jurisdictions, and pursue a variety of aims. However, studies which evaluate these programmes rarely consider their outcomes with reference to the children’s rights standards under the UN Convention on the Rights of the Child. Drawing on a study with young people and practitioners in Ireland, this article aims to examine how creative arts are used with young people within the Irish youth justice system, and to consider how these approaches create opportunities and challenges for the realisation of children’s rights under the UN Convention on the Rights of the Child."
+  }
+]
