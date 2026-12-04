@@ -1,0 +1,3532 @@
+[
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Henrietta Zeffert",
+    "Role": "Senior Lecturer",
+    "Specialty": "I am a scholar working at the intersection of human rights law, international law and critical legal geography.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/030d088d-86dd-4c8c-9eca-0f4453eef823",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Olufemi Amao",
+    "Role": "Professor (Scale 2)",
+    "Specialty": "Company Law and Sustainability, ESG, Business & Human Rights, Corporate Social Responsibility, Corporate Governance, Multinational Corporations and African Union Law.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/06f3f018-7e9a-47bd-9d98-9d23544b8bf8",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Samantha Morgan-Williams",
+    "Role": "Lecturer",
+    "Specialty": "Samantha's research works across multidisciplinary themes but can broadly be defined as a human rights profile with a focus on how individuals interact with legal actors in order to address human rights violations.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/0c0d0845-fdf6-4409-aa16-f7e1c7a861d6",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Ken Brown",
+    "Role": "Professor and Chair",
+    "Specialty": "Artificial Intelligence, machine learning, decision support, human-centric computing, constraint programming, optimisation, and distributed reasoning.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/0f70fcd2-c154-4176-8a0d-915338d9789c",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Mary Tumelty",
+    "Role": "Senior Lecturer",
+    "Specialty": "Health Law; Patient Safety; ADR; Empirical Legal Research.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/193ea803-f9d5-4a78-b865-23fb74f08628",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Aisling Parkes",
+    "Role": "Senior Lecturer",
+    "Specialty": "In her daily work as an academic, Aisling enjoys researching and teaching in Children’s Rights, Child Law, International Disability Law, Sports Law and alternative dispute resolution processes from a children’s rights pe",
+    "Profile_URL": "https://research.ucc.ie/en/persons/1e6f6b04-40f5-46c4-a44f-8f9f17932bb4",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Enkhbold Nyamsuren",
+    "Role": "Lecturer",
+    "Specialty": "I have an interdisciplinary research background revolving around the general topic of intelligent software development at the intersection of a variety of fields including AI, Cognitive Science, Software Engineering, and",
+    "Profile_URL": "https://research.ucc.ie/en/persons/20a85efe-a513-44c3-b79b-de13a146ae40",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Maria Kotsoni",
+    "Role": "Lecturer",
+    "Specialty": "Dr. Kotsoni’s research interests lie broadly in the area of comparative constitutional law, social rights, and European human rights law, with a focus on the protection of social rights in the Council of Europe and the E",
+    "Profile_URL": "https://research.ucc.ie/en/persons/22afef6c-910a-4f2b-b958-6d2abf0285c8",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Cormac Sreenan",
+    "Role": "Professor",
+    "Specialty": "(1) Wireless sensor networks; (2) Next generation computer networks; (3) Wireless mesh networks; (4) Multimedia networking & systems.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/23a553b8-2237-4ee2-af82-09c626c94010",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Ursula Kilkelly",
+    "Role": "Vice President Global Engagement",
+    "Specialty": "Prof Kilkelly’s research strategy has three core elements as follows: Giving legal effect to international children's rights law through legal incorporation, non-legal methods of implementation and research and advocacy;",
+    "Profile_URL": "https://research.ucc.ie/en/persons/2618748f-c59c-454f-8a80-3e149f96b5e3",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Aislinn O'Connell",
+    "Role": "Senior Lecturer",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.ucc.ie/en/persons/272ca3d6-64f5-4200-b8ac-263a1b12d6b4",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Harry Nguyen",
+    "Role": "Senior Lecturer",
+    "Specialty": "Reliable and Trustworthy Artificial Intelligence/Machine Learning Robust Decision Optimization Smart Systems for Sustainable Development Goals",
+    "Profile_URL": "https://research.ucc.ie/en/persons/290a4dd8-dc76-449d-9c3f-d54cb1a6915e",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Laura Lundy",
+    "Role": "Professor",
+    "Specialty": "Professor Lundy's expertise is threefold.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/2ab2c723-2fd4-45b2-b941-f6efe130eee9",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Klaas-Jan Stol",
+    "Role": "Professor",
+    "Specialty": "Open Source, Inner Source, crowdsourcing, theory development, research methodology, grounded theory",
+    "Profile_URL": "https://research.ucc.ie/en/persons/2c60d2e5-4855-4c29-8dad-5cb90009d032",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Conor O'Mahony",
+    "Role": "Dean/Head Of School",
+    "Specialty": "Professor O'Mahony's research interests lie broadly in the areas of constitutional law and child law, with a particular focus on family and children's rights.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/2ee8993a-a23d-4fbd-99ee-5727cbf9d075",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Marie Aronsson-Storrier",
+    "Role": "Lecturer",
+    "Specialty": "Marie’s research interests include international lawmaking, disasters, disaster risk creation, development, human rights, international law on the use of force, and global security.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/34737b29-4a57-49af-a36a-d6c169d2a6f1",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Utz Roedig",
+    "Role": "Professor",
+    "Specialty": "My research interest is computer networks and security.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/37718e87-1570-4953-92e3-6d34c3bb7755",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dirk H J Pesch",
+    "Role": "Head Of School",
+    "Specialty": "My research focuses on the design, optimisation and evaluation of communication protocols, management techniques, and system architectures for the Internet of Things (IoT) and networked Cyber-Physical Systems (CPS) and t",
+    "Profile_URL": "https://research.ucc.ie/en/persons/3b205225-1b20-4965-b309-38346241717d",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Luca Longo",
+    "Role": "Senior Lecturer",
+    "Specialty": "Artificial Intelligence and Data Analytics",
+    "Profile_URL": "https://research.ucc.ie/en/persons/3c5584be-681d-41cb-ade0-221aa3860d28",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Aisling O'Driscoll",
+    "Role": "Senior Lecturer",
+    "Specialty": "Dr O' Driscoll's current research interests are in communication protocols and network management for wireless networks with applications domains including vehicular networks and IoT.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/3cf29c1b-d115-4b60-aab2-84971c8f015b",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Siobhan O'Neill",
+    "Role": "Research Support Officer",
+    "Specialty": "Siobhán’s research interests span a wide range of interconnected domains, unified by a focus on human wellbeing, development, and experience.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/3e97cf47-9d54-4187-958e-f5ef3e9301fd",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Barry O'Sullivan",
+    "Role": "Professor",
+    "Specialty": "Artificial Intelligence; Constraint Programming; Operations Research; Machine Learning; AI Policy and Ethics; International Security and Diplomacy.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/43b9dad8-6e8f-4470-a816-250bfb46ff34",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Mohamed Seliem",
+    "Role": "Research Fellow",
+    "Specialty": "Future of Networks, Systems &amp; Cybersecurity",
+    "Profile_URL": "https://research.ucc.ie/en/persons/450a6389-d472-469e-9bf2-0752652fa56f",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Ita Ryan",
+    "Role": "Senior Postdoctoral Researcher",
+    "Specialty": "Future of Networks, Systems &amp; Cybersecurity",
+    "Profile_URL": "https://research.ucc.ie/en/persons/458de194-48a3-4f3f-9f5c-92efe76fa753",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Basker Palaniswamy",
+    "Role": "Postdoctoral Researcher",
+    "Specialty": "Computer Science",
+    "Profile_URL": "https://research.ucc.ie/en/persons/4901cb4e-c51c-49c8-bd37-7bf42dee3bd0",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Bernard Long",
+    "Role": "Lecturer",
+    "Specialty": "Theoretical aspects of gambling regulation, bioethics, AI ethics, contract theory, precommitment.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/490bd26b-e1d9-4a21-8f73-02124a7a1833",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Padraigh Jarvis",
+    "Role": "Postdoctoral Researcher",
+    "Specialty": "Computer Science",
+    "Profile_URL": "https://research.ucc.ie/en/persons/4e13474f-6dc4-4f5c-8548-ff3ad7417253",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Felicitas Benziger",
+    "Role": "Lecturer",
+    "Specialty": "My research interests are broadly located in the areas of international and comparative constitutional law.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/50a6fdf2-ffb8-48db-ab9f-a537530af2ef",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "David Murphy",
+    "Role": "Senior Lecturer",
+    "Specialty": "My research interests are in the areas of Virtual Reality/XR, Interactive 3D Simulation, Generative AI, Biosensors, and Spatial Sound.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/5499a4f6-4584-4fd8-bed1-af956d8650b9",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Claire Murray",
+    "Role": "Senior Lecturer",
+    "Specialty": "My current research focuses on mental health and capacity law, and maternal and reproductive rights.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/57300cb9-1fe2-419c-8484-3e381229a586",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Salvatore Tedesco",
+    "Role": "Lecturer",
+    "Specialty": "Salvatore's research interest include wearable and pervasive computing, edge intelligence, edge AI, and applied artificial intelligence, with applications in healthcare and well-being, human motion analysis in sports and",
+    "Profile_URL": "https://research.ucc.ie/en/persons/5cc8696d-c50e-4225-933d-3e8a650660f7",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Ahmed Zahran",
+    "Role": "Senior Lecturer",
+    "Specialty": "Future of Networks, Systems &amp; Cybersecurity",
+    "Profile_URL": "https://research.ucc.ie/en/persons/7396e7e1-5dc5-4bcb-ad0b-572f652ac954",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Paolo Palmieri",
+    "Role": "Senior Lecturer",
+    "Specialty": "Most of my research work in cyber security focuses on cryptography and privacy, but I also enjoy working on broader interdisciplinary topics such as smart cities.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/744de655-e84f-45e0-b993-9708ffb418cf",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Ahmed Abdelreheem",
+    "Role": "Postdoctoral Researcher",
+    "Specialty": "Future of Networks, Systems &amp; Cybersecurity",
+    "Profile_URL": "https://research.ucc.ie/en/persons/758ebb3e-e675-43d9-927c-c2f51e8c1a82",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Liam O'Toole",
+    "Role": "Research Support Officer",
+    "Specialty": "Computer Science",
+    "Profile_URL": "https://research.ucc.ie/en/persons/7827be8b-a483-42c0-bee3-e490aa975d8c",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Steven David Prestwich",
+    "Role": "Lecturer",
+    "Specialty": "Steve works on Constraint Programming, Boolean Satisfiability (SAT),Artificial Intelligence, reasoning under uncertainty, evolutionarysearch, local search, hybrid search, problem modeling, and symmetry.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/7a0cfa8c-f8d5-4041-8a92-0484d32dfe92",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Tadgh Connery",
+    "Role": "Research Assistant",
+    "Specialty": "Currently, my research interests include: death anxiety, dying, body disposal attitudes, sensory processing sensitivity (paritularly in relation to mental health and measurement), the relationship betwen nature and exist",
+    "Profile_URL": "https://research.ucc.ie/en/persons/865ff856-419a-48ed-81e0-e003caba2a69",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Seán Óg Murphy",
+    "Role": "Research Support Officer",
+    "Specialty": "Future of Networks, Systems &amp; Cybersecurity",
+    "Profile_URL": "https://research.ucc.ie/en/persons/8d890bb7-3bd9-4ad6-9773-ee14f88d4bc8",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Noreen O'Meara",
+    "Role": "Professor",
+    "Specialty": "Sustainability Institute",
+    "Profile_URL": "https://research.ucc.ie/en/persons/8f17eed8-895f-496e-b15d-7397c2824e4b",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Fidelma White",
+    "Role": "Professor (Scale 2)",
+    "Specialty": "Commercial law, e-commerce, consumer law and public sector audit.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/900b77a9-4d79-4f7d-b274-bcb96d1f0013",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Kate Falconer",
+    "Role": "Senior Lecturer",
+    "Specialty": "Social and legal understandings of the dead body, private law (particularly personal property and trusts)",
+    "Profile_URL": "https://research.ucc.ie/en/persons/9448e159-4b9d-4777-b377-d06bbad6137c",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Douglas Cubie",
+    "Role": "Senior Lecturer",
+    "Specialty": "Dug’s main research interests are in the areas of humanitarian action, disaster law, climate justice and refugee protection.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/97f867b2-a920-4e1f-a84b-c6a7e55cf405",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Louise Forde",
+    "Role": "Lecturer",
+    "Specialty": "Louise’s research is focused on international children’s rights law, and she is particularly interested in how international children's rights principles can be used to develop domestic law and policy.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/98529a07-bce2-483f-84ee-157508f291e3",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Andrea Visentin",
+    "Role": "Senior Lecturer",
+    "Specialty": "His research focuses on optimization, artificial intelligence, and their combination.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/a40a3b8d-8d59-44c6-afe9-d9870acb6719",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Aoife Daly",
+    "Role": "Professor",
+    "Specialty": "Aoife's primary research relates to human rights based approaches and particularly children's rights.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/a79078be-1147-42b2-a615-80823efe1eef",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Patrick O'Callaghan",
+    "Role": "Professor (Scale 2)",
+    "Specialty": "My main areas of research are personality rights, tort law and comparative private law.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/aa3d32ec-5df7-4941-97dd-817c9bf08131",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Luis Quesada",
+    "Role": "Research Support Officer",
+    "Specialty": "I am mostly interested in combinatorial optimization problems encountered during the configuration of telecommunication networks (e.g.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/ad0d145e-b36f-48f7-b504-32f58ba39a25",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Krishnendu Guha",
+    "Role": "Lecturer",
+    "Specialty": "Embedded Systems; Hardware Security; Cloud/ IoT Security; Real Time Systems; Blockchain; Quantum Computing",
+    "Profile_URL": "https://research.ucc.ie/en/persons/b8275ce5-a5ea-4675-b471-0d5a9fb85f53",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Md Noor-A-Rahim",
+    "Role": "Lecturer",
+    "Specialty": "Future of Networks, Systems &amp; Cybersecurity",
+    "Profile_URL": "https://research.ucc.ie/en/persons/ba3d4cbd-ccde-4911-9de3-6bb334a214d4",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Rosane Minghim",
+    "Role": "Senior Lecturer",
+    "Specialty": "Centre for Research Training in Artificial Intelligence (CRT-AI); Artificial Intelligence and Data Analytics",
+    "Profile_URL": "https://research.ucc.ie/en/persons/ba854033-3b6e-4722-ada3-ebcee6bf1386",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Muhammad Yeasir Arafat",
+    "Role": "Senior Postdoctoral Researcher",
+    "Specialty": "Future of Networks, Systems &amp; Cybersecurity",
+    "Profile_URL": "https://research.ucc.ie/en/persons/bd84de13-fd37-4461-a09f-5e85fa2927c5",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Marius-Sabin Tabirca",
+    "Role": "Senior Lecturer",
+    "Specialty": "Dr Sabin Tabirca's research focuses on the area of Computation for Scientific Visualisation with main directions on 2D and 3D Visualisation for Life Sciences and on Visualisation for Mobile Devices.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/be42bdfc-2436-452e-86ea-0cf85bebe7f9",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Guillaume Escamocher",
+    "Role": "Research Support Officer",
+    "Specialty": "Artificial Intelligence and Data Analytics",
+    "Profile_URL": "https://research.ucc.ie/en/persons/c06e0a5b-5897-49af-9eb3-e27494605dde",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Laura Maye",
+    "Role": "Lecturer",
+    "Specialty": "Sustainability Institute",
+    "Profile_URL": "https://research.ucc.ie/en/persons/c25dfa18-2193-48fc-a55c-2d6e42d7fa0b",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Deirdre Madden",
+    "Role": "Professor (Scale 2)",
+    "Specialty": "Medical law and ethics with particular emphasis on reproduction, consent, confidentiality, patient safety, professional regulation, end of life care, and research ethics.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/c5bb363e-e1d2-4d32-ba4a-40a135e7e297",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Holger Claussen",
+    "Role": "Professor",
+    "Specialty": "Computer Science",
+    "Profile_URL": "https://research.ucc.ie/en/persons/ce55936a-0ae7-4b9c-89fe-a3a887c114ac",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Owen Mcintyre",
+    "Role": "Professor (Scale 2)",
+    "Specialty": "Prof McIntyre’s research interests lie within the broad area of environmental and natural resources law, and he is one of the most widely cited authorities globally in the specialist field of international water resource",
+    "Profile_URL": "https://research.ucc.ie/en/persons/ce8a0cce-1007-44db-bfc5-477cf6b098a9",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Mary Donnelly",
+    "Role": "Professor (Scale 2)",
+    "Specialty": "My primary research interests lie in the areas of health law, law and capacity, law and psychiatry, law and the dead, international and comparative capacity law reform and consumer protection.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/cf504e1c-0779-4b05-9550-50ebd092874e",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Fiona Donson",
+    "Role": "Senior Lecturer",
+    "Specialty": "Children",
+    "Profile_URL": "https://research.ucc.ie/en/persons/d249da07-a473-417b-a61c-bca41a94f73f",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Maria Cahill",
+    "Role": "Professor (Scale 2)",
+    "Specialty": "My headline research interests are Freedom of Association, Subsidiarity, Sovereignty, Popular Sovereignty, Constitutional Amendability, and European Integration.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/d64ea2da-f760-4f27-b7d8-4f41da4d1933",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Tanvir Singh Badwal",
+    "Role": "Senior Research Co-Ordinator",
+    "Specialty": "Artificial Intelligence and Data Analytics",
+    "Profile_URL": "https://research.ucc.ie/en/persons/d8836f35-808b-495b-9e9a-085070010d94",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Nessa Lynch",
+    "Role": "Professor (Scale 2)",
+    "Specialty": "Professor Lynch has two distinct research areas: The first is law and technology in both the private and public law contexts.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/d8e6fc54-7774-4cee-89a3-06f7a778f6e1",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Louise Crowley",
+    "Role": "Professor (Scale 2)",
+    "Specialty": "Family Law and the recognition and regulation of multiple family formations; and the breakdown of those relationships, particularly marital breakdown.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/d98a9f82-fab2-47ca-bd2b-d2f1066a2ef9",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "David Keane",
+    "Role": "Lecturer",
+    "Specialty": "David’s research focuses on the International Convention on the Elimination of All Forms of Racial Discrimination (ICERD) and related aspects of the UN human rights system.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/daaf777c-f559-46fe-87b6-08791a211bdc",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Shaoming Zhu",
+    "Role": "Lecturer",
+    "Specialty": "Dr. Shaoming Zhu’s research interests include Conflict of Laws, ADR and Negotiation Theory, Governance Theory, NGOs and Charity Law, and Legisprudence.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/db0c1350-5249-4d50-9c7e-8f8eb09a6136",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "John Morrison",
+    "Role": "Professor (Scale 2)",
+    "Specialty": "Prof John Morrison's primary research interests include: non-traditional computing paradigms: Dataflow, Functional Programming, Bio-Inspired Computing, and Self-Organizing Systems.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/db2b5d25-70f7-4d31-bdd8-74cfaf09a5ca",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Claire Raissian",
+    "Role": "Universal Design Project Manager",
+    "Specialty": "Centre for Children's Rights and Family Law; Children",
+    "Profile_URL": "https://research.ucc.ie/en/persons/dbfba400-edd2-455b-b377-700f5b9c5f6a",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Luke Noonan",
+    "Role": "Lecturer",
+    "Specialty": "Research interests include: Criminal Law; Criminal Defences; Insanity; Diminished Responsibility; Mental Condition Defences; Fitness to stand Trial; Law of Evidence; Legal Capacity; Mental Health Law.",
+    "Profile_URL": "https://research.ucc.ie/en/persons/dc037c18-c037-4ed8-b7dd-c7042f16eb8a",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Deniz Mevlevioglu",
+    "Role": "Lecturer",
+    "Specialty": "Artificial Intelligence and Data Analytics",
+    "Profile_URL": "https://research.ucc.ie/en/persons/dd378650-546e-4d80-ad90-5b3f10f46a2b",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Jonathan McCarthy",
+    "Role": "Lecturer",
+    "Specialty": "Artificial Intelligence and Data Analytics",
+    "Profile_URL": "https://research.ucc.ie/en/persons/df432d25-44e2-4310-b163-c1375da72ea6",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Vedat Dogan",
+    "Role": "Senior Postdoctoral Researcher",
+    "Specialty": "Artificial Intelligence and Data Analytics",
+    "Profile_URL": "https://research.ucc.ie/en/persons/eb31b3aa-761c-40d6-bc89-1610d5095866",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Catherine O'Sullivan",
+    "Role": "Senior Lecturer",
+    "Specialty": "Criminal Law, Criminology, Gender and the Law, Children’s Rights and Law and Popular Culture",
+    "Profile_URL": "https://research.ucc.ie/en/persons/ec83b945-68fc-4707-8d9d-deffd8956334",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Florencia Paz Landeira",
+    "Role": "Postdoctoral Researcher",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.ucc.ie/en/persons/efe3ee05-5867-4a42-853b-9f5f0412eff0",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Roila Mavrouli",
+    "Role": "Lecturer",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.ucc.ie/en/persons/f08bb88f-9632-4f13-a734-af61545af1cf",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Seán Ó Conaill",
+    "Role": "Senior Lecturer",
+    "Specialty": "Irish Constitutional Law, Language Law and Policy, The Law of Sport, Irish Studies and the Law of Co-Operatives",
+    "Profile_URL": "https://research.ucc.ie/en/persons/fbad6933-9e32-4f0d-addb-93507af7cd7a",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Holly Faulkner",
+    "Role": "PhD Candidate",
+    "Specialty": "Senior Post-Doctoral Fellow, MaREI Centre under Horizon Europe DIRECTED Project",
+    "Profile_URL": "https://www.ucc.ie/en/law/people/",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Emily Murray",
+    "Role": "PhD Candidate",
+    "Specialty": "ERC PhD Researcher / Youth Climate Justice Project",
+    "Profile_URL": "https://www.ucc.ie/en/law/people/",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Liesl Muller",
+    "Role": "PhD Candidate",
+    "Specialty": "ERC PhD Researcher / Youth Climate Justice Project",
+    "Profile_URL": "https://www.ucc.ie/en/law/people/",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "Researcher",
+    "Name": "Matilde Vargas",
+    "Role": "Researcher",
+    "Specialty": "Research Assistant / Bystander Intervention Programme",
+    "Profile_URL": "https://www.ucc.ie/en/law/people/",
+    "Source_URL": "https://www.ucc.ie/en/law/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Deirdre Leahy",
+    "Role": "PhD Student",
+    "Specialty": "Rethinking strategies for regulation of cross-border online gambling in the EU: an examination of legal and policy frameworks",
+    "Profile_URL": "https://www.ucc.ie/en/law/research/thebusinesslawnetwork/people/",
+    "Source_URL": "https://www.ucc.ie/en/law/research/thebusinesslawnetwork/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Colin Manning",
+    "Role": "PhD Student",
+    "Specialty": "Reconciling Divergent Standards for Acquired Distinctiveness in European Trade Mark Law",
+    "Profile_URL": "https://www.ucc.ie/en/law/research/thebusinesslawnetwork/people/",
+    "Source_URL": "https://www.ucc.ie/en/law/research/thebusinesslawnetwork/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Andrea Balogh",
+    "Role": "Research Assistant",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Abdelkarim Ben Sada",
+    "Role": "Postdoctoral Researcher",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Dimitrios Bikoulis",
+    "Role": "Research Assistant",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Janet Choi",
+    "Role": "Programme Manager",
+    "Specialty": "AI CRT",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Marco Dalla",
+    "Role": "Research Assistant",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Ngoc Thu Uyen Dinh",
+    "Role": "Research Assistant",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "James Duggan",
+    "Role": "Research Support Officer",
+    "Specialty": "ADVANCE CRT",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Shameer Faziludeen",
+    "Role": "Postdoctoral Researcher",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Luis Gómez De Membrillera",
+    "Role": "Programme Manager",
+    "Specialty": "ADVANCE CRT",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Carolyn Kelleher",
+    "Role": "Research Support Officer - Admin",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Panagiotis Kyziropoulos",
+    "Role": "Senior Postdoctoral Researcher",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Mai Le",
+    "Role": "Postdoctoral Researcher",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Peter MacHale",
+    "Role": "Systems Admin Manager",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Ahmed Missaoui",
+    "Role": "Postdoctoral Researcher",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "My (Maeve) Nguyen",
+    "Role": "Research Assistant",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Chrys Ngwa",
+    "Role": "Bus Development Manager",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Mary Noonan",
+    "Role": "Administrator",
+    "Specialty": "nasc research",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Ciarán O'Connor",
+    "Role": "Research Assistant",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Siobhán O'Neill",
+    "Role": "EU Project Support Officer",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Eleanor O'Riordan",
+    "Role": "Administrator",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Linda O'Sullivan",
+    "Role": "Lab Manager",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Long Pham",
+    "Role": "Senior Research Co-ordinator",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Bastien Pietropaoli",
+    "Role": "Senior Postdoctoral Researcher",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Preeja Pradeep",
+    "Role": "Post Doctoral Researcher",
+    "Specialty": "CLEVER",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Malik Qirtas",
+    "Role": "Research Assistant",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Hamza Riaz",
+    "Role": "Senior Postdoctoral Researcher",
+    "Specialty": "nasc research",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Prathyusha Sagi",
+    "Role": "Postdoctoral Researcher",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Yusuf Sani",
+    "Role": "Senior Research Co-ordinator",
+    "Specialty": "nasc research",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Sebastian Scheurer",
+    "Role": "Postdoctoral Researcher",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Helmut Simonis",
+    "Role": "Senior Research Fellow",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Abdul Jabbar Saeed Tipu",
+    "Role": "Postdoctoral Researcher",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Eduardo Vyhmeister",
+    "Role": "Senior Postdoctoral Researcher",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "Nic Wilson",
+    "Role": "Senior Research Fellow",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "Researcher",
+    "Name": "André Zanon",
+    "Role": "Postdoctoral Researcher",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Alia",
+    "Role": "PhD Student",
+    "Specialty": "ADVANCE CRT: Secure multi-party computation on new communication paradigms",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Hamza Aguelal",
+    "Role": "PhD Student",
+    "Specialty": "ADVANCE CRT: Re-identification of anonymous datasets containing health information",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Hamzeh Asadi",
+    "Role": "PhD Student",
+    "Specialty": "Confirm: Applications of AI to Smart Manufacturing",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Muhammad Azeem",
+    "Role": "PhD Student",
+    "Specialty": "ADVANCE CRT: Machine Learning and Visualization of Soundscape Recordings for Natural Environment Monitoring",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Faiza Bibi",
+    "Role": "PhD Student",
+    "Specialty": "Connect P2: Machine learning for time-sensitive networks in wireless system (MLWICON)",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "David Bowden",
+    "Role": "PhD Student",
+    "Specialty": "Insight: The perception and cognition of 3D environments for autonomous mobile robots",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Joseph Chai",
+    "Role": "PhD Student",
+    "Specialty": "CRT AI: Geographical Mapping and Impact Assessment AI",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Samaksh Chandra",
+    "Role": "PhD Student",
+    "Specialty": "CRT AI: Artificial Intelligence",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Dung Dao",
+    "Role": "PhD Student",
+    "Specialty": "CRT AI: Medical Training Analytics Framework with enhanced ffedback using Reliable AI methods",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Liam De La Cour",
+    "Role": "PhD Student",
+    "Specialty": "CRT AI: Recommender Systems",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Sharmi Dev Gupta",
+    "Role": "PhD Student",
+    "Specialty": "CRT AI: Fairness in Artificial Intelligence",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Ege Duran",
+    "Role": "PhD Student",
+    "Specialty": "CRT AI: Combinatorial Optimization and Machine Learning",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Rasika Chamara Edirisinghe Edirisinghe Mudiyanselage",
+    "Role": "PhD Student",
+    "Specialty": "School: Language Modelling and Visualization for Parallel Text",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Yingying Gu",
+    "Role": "PhD Student",
+    "Specialty": "School: Processing and Annotation of Literary Old Text",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Suheyl Gulecyuz",
+    "Role": "PhD Student",
+    "Specialty": "Insight: Supply Chain Analytics & Decision Making",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Zarrar Haider",
+    "Role": "PhD Student",
+    "Specialty": "ADVANCE CRT: Techniques for enabling Indoor UAV Swarms",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Pol Barrachina Hernandez",
+    "Role": "PhD Student",
+    "Specialty": "Insight: Algorithms for interactive explainable scheduling. (associated with the EU project SEISMEC)",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Minh Khoi Hoang",
+    "Role": "PhD Student",
+    "Specialty": "School: Reliable AI in Financial Modelling",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Cathal Francis Hoare",
+    "Role": "PhD Student",
+    "Specialty": "School",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Arif Hossan",
+    "Role": "PhD Student",
+    "Specialty": "Connect P2: Leveraging hybrid communication technologies to support the deployment of C-ITS services on the Irish road network",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Farhan Javed",
+    "Role": "PhD Student",
+    "Specialty": "Connect P2: QoE enabled Scheduling for Scalable and Dependable Video Delivery in Vehicular Networks",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Asfa Khalid",
+    "Role": "PhD Student",
+    "Specialty": "Connect P2: Improving security and confidence in distributed Edge environments",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Jheisson Argiro Lopez Restrepo",
+    "Role": "PhD Student",
+    "Specialty": "CRT AI: Combinatorial Optimization for Smart Cities with Uncertain Environments",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Filipe Lucas de Souza",
+    "Role": "PhD Student",
+    "Specialty": "CRT AI: Constraint programming and optimisation",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Tengfei Lyu",
+    "Role": "PhD Student",
+    "Specialty": "ADVANCE CRT: Object Inclusion Rate Control For Collective Perception",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Andrew Nash",
+    "Role": "PhD Student",
+    "Specialty": "ADVANCE CRT: Data-driven security for embedded devices and infrastructure",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Hai Duc Nguyen",
+    "Role": "PhD Student",
+    "Specialty": "Insight: Advanced AI Methods for Learning Analytics",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Eoghan Luke O Riain",
+    "Role": "PhD Student",
+    "Specialty": "School: Flow in Virtual Reality",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Patrick O Toole",
+    "Role": "PhD Student",
+    "Specialty": "ADVANCE CRT: Advanced Networks for Sustainable Societies (ADVANCE 2020)",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Olugbenga Oti",
+    "Role": "PhD Student",
+    "Specialty": "Insight: Investigating the potential of signal processing and Big Data Analytics to improve the analysis of data gathered from wearable devices in healthcare applications.",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Jin Peng",
+    "Role": "PhD Student",
+    "Specialty": "HEA CyberUnite: Quantum Safe Lightweight Cryptography",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Saeid Rezaei",
+    "Role": "PhD Student",
+    "Specialty": "Confirm: Applications of AI to Smart Manufacturing",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Isabel Ronan",
+    "Role": "PhD Student",
+    "Specialty": "ADVANCE CRT: AI Interventions for Nursing Home Patients",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Nicola Rossberg",
+    "Role": "PhD Student",
+    "Specialty": "CRT AI: A priori approaches to Explainable AI",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Andromachi (Andrea) Rozaki",
+    "Role": "PhD Student",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Kinza Salim",
+    "Role": "PhD Student",
+    "Specialty": "CRT AI: Explainable Learning Intelligence for Training Health Professionals",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Emily Schiller",
+    "Role": "PhD Student",
+    "Specialty": "School: Explaining Uncertainty: Exploring the Synergies of Explainable Artificial Intelligence and Uncertainty Quantification",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Akasha Shafiq",
+    "Role": "PhD Student",
+    "Specialty": "CRT AI: Cybersecurity",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Martha Shaka",
+    "Role": "PhD Student",
+    "Specialty": "CRT AI: Deep learning in avoiding other agents in path-finding",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Nasrin Shamaeian",
+    "Role": "PhD Student",
+    "Specialty": "ENABLE: Blockchain for IoT",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "David William Shanahan",
+    "Role": "PhD Student",
+    "Specialty": "Machine Learning for IoT devices",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Iftekharul Islam Shovon",
+    "Role": "PhD Student",
+    "Specialty": "Connect P2: Secure Built-in Authentication for Quantum-safe Intelligent Digital IP Design (SQuID)",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Shafkat Khan Siam",
+    "Role": "PhD Student",
+    "Specialty": "Connect P2: Non-Terrestrial Networks for Secured and Reliable Next-Generation Wireless Communication Systems",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Japneet Singh",
+    "Role": "PhD Student",
+    "Specialty": "ENABLE: Machine Learning to Optimize Smart and Sustainable City Services",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Piotr Sobonski",
+    "Role": "PhD Student",
+    "Specialty": "ADVANCE CRT: Cyber defence mechanisms for cyber-physical production environments",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Ramin Solemani",
+    "Role": "PhD Student",
+    "Specialty": "ADVANCE CRT-Using Internet of Things for e-Health",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Maroun Tabbal",
+    "Role": "PhD Student",
+    "Specialty": "LERO: Software Development with Alternative Workforces",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Grace Tacadao",
+    "Role": "PhD Student",
+    "Specialty": "Insight: Combinatorial Problem-Solving & Optimisation",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Khanh-Tung Tran",
+    "Role": "PhD Student",
+    "Specialty": "CRT AI: Complex Neural Networks for Artificial Collective Intelligence",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Khánh Vinh Trần",
+    "Role": "PhD Student",
+    "Specialty": "Insight: Reliable and Intelligent High-Performance Computing Platform",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Muhammad Qamar Usman",
+    "Role": "PhD Student",
+    "Specialty": "ADVANCE CRT: Reliable Real-Time Video for Vehicular Networking",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Nowshaba Wani",
+    "Role": "PhD Student",
+    "Specialty": "ADVANCE CRT: Intrusion Detection for Industrial Control Systems",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Haseeb Younis",
+    "Role": "PhD Student",
+    "Specialty": "ADVANCE CRT- Drug-Protein and Off-target Interaction Prediction Using Deep Learning Based Conformal Prediction",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "Kouros Zanbouri",
+    "Role": "PhD Student",
+    "Specialty": "Connect P2: EdgeLearn - Edge Computing based Learning for Dependable Wireless Networks",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University College Cork (UCC)",
+    "Field": "Computer Science",
+    "Category": "PhD",
+    "Name": "MingXing Zhang",
+    "Role": "PhD Student",
+    "Specialty": "Insight",
+    "Profile_URL": "https://www.ucc.ie/en/compsci/people/",
+    "Source_URL": "https://www.ucc.ie/en/compsci/people/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Ms. Colleen Brownlee",
+    "Role": "Lecturer",
+    "Specialty": "Law",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Ms. Deirdre Callanan",
+    "Role": "Lecturer",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/deirdre-callanan",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Ms. Ursula Connolly",
+    "Role": "Lecturer",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/ursula-connolly",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr. Eoin Daly",
+    "Role": "Lecturer",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/eoin-daly",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr. John Danaher",
+    "Role": "Associate Professor",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/john-danaher",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Mr. Larry Donnelly",
+    "Role": "Lecturer",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/lawrence-donnelly",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr. Diarmuid Griffin",
+    "Role": "Lecturer",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/diarmuid-griffin",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr. Conor Hanly",
+    "Role": "Lecturer",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/conor-william-hanly",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr. Connie Healy",
+    "Role": "Lecturer",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/connie-healy",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Ms. Anna-Louise Hinds",
+    "Role": "Lecturer",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/anna-louise-hinds",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Professor Martin Hogg",
+    "Role": "Dean of School & Established Professor of Law",
+    "Specialty": "Dean of School & Established Professor of Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/martin-hogg",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Professor Geraint Howells",
+    "Role": "Academic Staff",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/geraint-howells",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr. Edel Hughes",
+    "Role": "Lecturer",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/edel-hughes",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr. Rónán Kennedy",
+    "Role": "Associate Professor",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/r%C3%B3n%C3%A1n-kennedy",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr. Rory Kelly",
+    "Role": "Lecturer",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/rory-kelly",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Roisin Mulgrew",
+    "Role": "Associate Professor",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/roisin-mulgrew",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Ms. Nicola Murphy",
+    "Role": "Lecturer",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/nicola-murphy",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Professor Csongor Nagy",
+    "Role": "Professor in Commercial Law",
+    "Specialty": "Professor in Commercial Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/csongor-istvan-nagy",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr. Maria O'Brien",
+    "Role": "Lecturer in Taxation",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/maria-obrien/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Professor Donncha O'Connell",
+    "Role": "Established Professor of Law",
+    "Specialty": "Established Professor of Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/donncha-oconnell",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr. Peter O'Loughlin",
+    "Role": "Lecturer",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/peter-oloughlin",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr. Charles O'Mahony",
+    "Role": "Associate Professor",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/charles-omahony",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Tom O'Malley",
+    "Role": "Emeritus Professor",
+    "Specialty": "Law",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr. Maureen O'Sullivan",
+    "Role": "Lecturer",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/maureen-osullivan",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr. Naporn 'Prompt' Popattanachai",
+    "Role": "Lecturer in Environmental & Marine Law",
+    "Specialty": "Lecturer in Environmental & Marine Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/naporn-popattanachai",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Professor Shivaun Quinlivan",
+    "Role": "Professor in Law",
+    "Specialty": "Professor in Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/shivaun-quinlivan",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr. Abigail Rekas",
+    "Role": "Lecturer",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/abigail-rekas",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Professor Ciara Smyth",
+    "Role": "Professor in (Leadership)",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/ciara-smyth",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr. Brian Tobin",
+    "Role": "Associate Professor",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/brian-tobin",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr, Illan Wall",
+    "Role": "Lecturer",
+    "Specialty": "Law",
+    "Profile_URL": "https://research.universityofgalway.ie/en/persons/illan-wall",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/staff/theacademicteam/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Abdullahi Abdurrahman",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Dr. Maureen O'Sullivan)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Hassan Abu Omar",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Dr. Anita Ferrara)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Keelin Barry",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Professor Siobhán Mullally)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Anil Sena Bayindir",
+    "Role": "PhD Candidate",
+    "Specialty": "Law (Supervisor: Dr. John Danaher & Dr. Rónán Kennedy)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Clara Bosch March",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Dr. Ciara Smyth)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Patricia Brannick",
+    "Role": "PhD Candidate",
+    "Specialty": "Law (Supervisor: Dr. Brian Tobin)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Emma Burns",
+    "Role": "PhD Candidate",
+    "Specialty": "CDLP (Supervisor: Professor Eilionóir Flynn)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Beatrice Canossi",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Dr. Anita Ferrara)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "James Carson",
+    "Role": "PhD Candidate",
+    "Specialty": "Law (Supervisor: Dr. Charles O'Mahony)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Nayia Christodoulou",
+    "Role": "PhD Candidate",
+    "Specialty": "CDLP (Supervisor: Dr. Janos Fiala-Butora)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Pearce Clancy",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Professor Ray Murphy)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Philip Collins",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Professor Siobhán Mullally)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Courtney Curran",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Dr. Anita Ferrara)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Caitriona Donnellon",
+    "Role": "PhD Candidate",
+    "Specialty": "Law (Supervisor: Dr. Charles O'Mahony)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Anna Doyle",
+    "Role": "PhD Candidate",
+    "Specialty": "Law (Supervisor: Dr. Charles O'Mahony)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Larissa Fontes De Lima",
+    "Role": "PhD Candidate",
+    "Specialty": "Law (Supervisor: Dr. Roisin Mulgrew)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Denise Gormley",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Dr. Ekaterina Yahyaoui)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "José Henríquez Leiva",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Dr. Anita Ferrara)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Stefan Hopf",
+    "Role": "PhD Candidate",
+    "Specialty": "CDLP (Supervisor: Professor Eilionóir Flynn)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Amanie Issa",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Professor Eilionóir Flynn)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Owen Moriba KaiCombey",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Dr. Eoin Daly)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Niamh Keady-Tabbal",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Professor Siobhán Mullally)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Louisa Klatt",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Dr. John Danaher)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Kirsten Larson",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Professor Siobhán Mullally & Dr. Anita Ferrara)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Gerry Liston",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Dr. Ekaterina Yahyaoui)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Xipeng Liu",
+    "Role": "PhD Candidate",
+    "Specialty": "Law (Supervisor: Dr. Rónán Kennedy)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Ilaria Lo Menzo",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Professor Shane Darcy)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Montisa Mariana",
+    "Role": "PhD Candidate",
+    "Specialty": "Law (Supervisor: Dr. Eoin Daly & Dr. Ekaterina Yahyaoui)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Ainsley McLean",
+    "Role": "PhD Candidate",
+    "Specialty": "CDLP (Supervisor: Professor Eilionóir Flynn)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Aisling McNally",
+    "Role": "PhD Candidate",
+    "Specialty": "Law (Supervisor: Dr. Diarmuid Griffin)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Kiran Mohandas Menon",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Professor Shane Darcy)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Rania Muhareb",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Professor Shane Darcy)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Monica Namanya",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Professor Siobhán Mullally & Dr. Maeve O'Rourke)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Eilís Ní Chaoimh",
+    "Role": "PhD Candidate",
+    "Specialty": "CDLP (Supervisor: Dr. Janos Fiala-Butora)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Aoife O'Donovan",
+    "Role": "PhD Candidate",
+    "Specialty": "Law (Supervisor: Dr. Brian Tobin)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Favour Offia",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Professor Siobhán Mullally)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Hege Jeanette Orefellen",
+    "Role": "PhD Candidate",
+    "Specialty": "CDLP (Supervisor: Professor Eilionóir Flynn)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Maria Portuondo",
+    "Role": "PhD Candidate",
+    "Specialty": "Law (Supervisor: Dr. Ciara Smyth)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Aoife Price",
+    "Role": "PhD Candidate",
+    "Specialty": "CDLP (Supervisor: Professor Eilionóir Flynn)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Ursula Regan",
+    "Role": "PhD Candidate",
+    "Specialty": "Law (Supervisor: Dr. Shivaun Quinlivan)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Kelsey Rhude",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Dr. Anita Ferrara)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Md. Raisul Islam Sourav",
+    "Role": "PhD Candidate",
+    "Specialty": "Law (Supervisor: Dr. Rónán Kennedy)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Sachin Yadav",
+    "Role": "PhD Candidate",
+    "Specialty": "Law (Supervisor: Dr. Shivaun Quinlivan)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Li Yi",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Professor Shane Darcy)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "University of Galway",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Parisa Zangeneh",
+    "Role": "PhD Candidate",
+    "Specialty": "Human Rights (Supervisor: Professor Ray Murphy)",
+    "Profile_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/",
+    "Source_URL": "https://www.universityofgalway.ie/business-public-policy-law/school-of-law/research/phdstudents/"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Tanya Ni Mhuirthile",
+    "Role": "Head of School",
+    "Specialty": "Head of School",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/tanya-ni-mhuirthile",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Alex Baturo",
+    "Role": "Associate Professor in Political Science",
+    "Specialty": "Associate Professor in Political Science",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/alex-baturo",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Erika Biagini",
+    "Role": "Assistant Professor in International Security",
+    "Specialty": "Assistant Professor in International Security",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/erika-biagini",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Dr Sara Bencekovic",
+    "Role": "Postdoctoral Researcher",
+    "Specialty": "Postdoctoral Researcher",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/sara-bencekovic",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Dr Keith Harrington",
+    "Role": "Postdoctoral Researcher",
+    "Specialty": "Postdoctoral Researcher",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/keith-harrington",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Alessandra Accogli",
+    "Role": "Part-time Lecturer in Law",
+    "Specialty": "Part-time Lecturer in Law",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/alessandra-accogli",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Eldad Ben Aharon",
+    "Role": "Visiting Fellow at the DCU Conflict Institute",
+    "Specialty": "Visiting Fellow at the DCU Conflict Institute",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/eldad-ben-aharon",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Dr Dickson Boateng",
+    "Role": "Postdoctoral Researcher",
+    "Specialty": "Postdoctoral Researcher",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/dickson-boateng",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Dr Alice Brawley-Chesworth",
+    "Role": "Postdoctoral Researcher in Environmental Policy and Politics",
+    "Specialty": "Postdoctoral Researcher in Environmental Policy and Politics",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/alice-brawley-chesworth",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Michael Breen",
+    "Role": "Dept Head of School/ Associate Professor in International Political Economy",
+    "Specialty": "Dept Head of School/ Associate Professor in International Political Economy",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/michael-breen",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Ross Carroll",
+    "Role": "Chair, BA in Joint Honours (Politics)",
+    "Specialty": "Chair, BA in Joint Honours (Politics)",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/ross-carroll",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Edoardo Celeste",
+    "Role": "Associate Professor of Law, Technology and Innovation; EMILDAI Chair",
+    "Specialty": "Associate Professor of Law, Technology and Innovation; EMILDAI Chair",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/edoardo-celeste",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Rónán Condon",
+    "Role": "Assistant Professor in Law",
+    "Specialty": "Assistant Professor in Law",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/ronan-condon",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Prof Eileen Connolly",
+    "Role": "Professor of Politics",
+    "Specialty": "Professor of Politics",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/eileen-connolly",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Prof Maura Conway",
+    "Role": "Paddy Moriarty Professor of Government and International Studies",
+    "Specialty": "Paddy Moriarty Professor of Government and International Studies",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/maura-conway",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Fabrizio Leonardo Cuccu",
+    "Role": "Assistant Professor in Politics",
+    "Specialty": "Assistant Professor in Politics",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/fabrizio-leonardo-cuccu",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Prof Yvonne Daly",
+    "Role": "Full Professor of Criminal Law and Evidence",
+    "Specialty": "Full Professor of Criminal Law and Evidence",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/yvonne-daly",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Brenda Daly",
+    "Role": "Associate Professor in Law",
+    "Specialty": "Associate Professor in Law",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/brenda-daly",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Aisling De Paor",
+    "Role": "Associate Professor in Law",
+    "Specialty": "Associate Professor in Law",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/aisling-de-paor",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Shelley Deane",
+    "Role": "Assistant Professor Security and International Relations",
+    "Specialty": "Assistant Professor Security and International Relations",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/shelley-deane",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Karen Devine",
+    "Role": "Assistant Professor in Politics",
+    "Specialty": "Assistant Professor in Politics",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/karen-devine",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Goran Dominioni",
+    "Role": "Chair in LLM (Master of Laws)",
+    "Specialty": "Chair in LLM (Master of Laws)",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/goran-dominioni",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Prof John Doyle",
+    "Role": "Vice President for Research",
+    "Specialty": "Vice President for Research",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/john-doyle",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Prof Federico Fabbrini",
+    "Role": "Full Professor of Law, Founding Director of Brexit Institute and Dublin European Law Institute",
+    "Specialty": "Full Professor of Law, Founding Director of Brexit Institute and Dublin European Law Institute",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/federico-fabbrini",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Dr Maria Feeney",
+    "Role": "Postdoctoral Researcher",
+    "Specialty": "Postdoctoral Researcher",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/maria-feeney",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Louise Fitzgerald",
+    "Role": "Chair, BA in International Relations",
+    "Specialty": "Chair, BA in International Relations",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/louise-fitzgerald",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr James Fitzgerald",
+    "Role": "Associate Professor of Terrorism Studies/IMSISS Associated Partner Liaison",
+    "Specialty": "Associate Professor of Terrorism Studies/IMSISS Associated Partner Liaison",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/james-fitzgerald",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Andrew Forde",
+    "Role": "Assistant prof in International Law",
+    "Specialty": "Assistant prof in International Law",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/andrew-forde",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Dr James Gallen",
+    "Role": "Chair, PhD Programme, Associate Professor in International Law",
+    "Specialty": "Chair, PhD Programme, Associate Professor in International Law",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/james-gallen",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Niamh Gaynor",
+    "Role": "Associate Professor in Politics",
+    "Specialty": "Associate Professor in Politics",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/niamh-gaynor",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Tom Hickey",
+    "Role": "Associate Professor in Constitutional Law",
+    "Specialty": "Associate Professor in Constitutional Law",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/tom-hickey",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Prof Christian Kaunert",
+    "Role": "Professor of International Security; Programme Director of IMSISS",
+    "Specialty": "Professor of International Security; Programme Director of IMSISS",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/christian-kaunert",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Dr Moign Khawaja",
+    "Role": "Government of Ireland Postdoctoral Fellow",
+    "Specialty": "Government of Ireland Postdoctoral Fellow",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/moign-khawaja",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Walt Kilroy",
+    "Role": "Assoc. Dir, Institute for International Conflict Resolution & Reconstruction",
+    "Specialty": "Assoc. Dir, Institute for International Conflict Resolution & Reconstruction",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/walt-kilroy",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Niels Kirst",
+    "Role": "Assistant Professor of EU Law",
+    "Specialty": "Assistant Professor of EU Law",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/niels-kirst",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Sarah Léonard",
+    "Role": "Jean Monnet Chair on Migration, Security and Intelligence in the European Union",
+    "Specialty": "Jean Monnet Chair on Migration, Security and Intelligence in the European Union",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/sarah-leonard",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Valesca Lima",
+    "Role": "Assistant Professor in Politics, EDI Lead Convenor",
+    "Specialty": "Assistant Professor in Politics, EDI Lead Convenor",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/valesca-lima",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Danny Marks",
+    "Role": "Assistant Professor in Environmental Policy and Politics",
+    "Specialty": "Assistant Professor in Environmental Policy and Politics",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/danny-marks",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Adam McAuley",
+    "Role": "Chair, BA in Economics, Politics, and Law",
+    "Specialty": "Chair, BA in Economics, Politics, and Law",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/adam-mcauley",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Ken McDonagh",
+    "Role": "Associate Professor of International Relations",
+    "Specialty": "Associate Professor of International Relations",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/ken-mcdonagh",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Emma McEvoy",
+    "Role": "Assistant Professor in Law",
+    "Specialty": "Assistant Professor in Law",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/emma-mcevoy",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Prof Iain McMenamin",
+    "Role": "Professor of Comparative Politics",
+    "Specialty": "Professor of Comparative Politics",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/iain-mcmenamin",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Dr Miraji Hassan Mohamed",
+    "Role": "Postdoctoral Researcher",
+    "Specialty": "Postdoctoral Researcher",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/miraji-hassan-mohamed",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Beatrice Monciunskaite",
+    "Role": "BCL Programme Chair",
+    "Specialty": "BCL Programme Chair",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/beatrice-monciunskaite",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Niall J Moran",
+    "Role": "Chair BA in Joint Honours (Law)",
+    "Specialty": "Chair BA in Joint Honours (Law)",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/niall-j-moran",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Prof Gary Murphy",
+    "Role": "Professor of Politics",
+    "Specialty": "Professor of Politics",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/gary-murphy",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Prof Donnacha Ó Beacháin",
+    "Role": "Professor of Politics",
+    "Specialty": "Professor of Politics",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/donnacha-o-beachain",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Prof Deiric Ó Broin",
+    "Role": "Chair, Grad. Cert. in MA and European Law and Policy/ MSc in Public Policy",
+    "Specialty": "Chair, Grad. Cert. in MA and European Law and Policy/ MSc in Public Policy",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/deiric-o-broin",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Lauren O'Connell",
+    "Role": "Teaching and Learning Convenor, Assistant Professor in Criminal Law",
+    "Specialty": "Teaching and Learning Convenor, Assistant Professor in Criminal Law",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/lauren-oconnell",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Researcher",
+    "Name": "Dr Tadhg O'Mahony",
+    "Role": "Research Fellow on Climate Change",
+    "Specialty": "Research Fellow on Climate Change",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/tadhg-omahony",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Eoin O'Malley",
+    "Role": "Associate Professor in Political Science",
+    "Specialty": "Associate Professor in Political Science",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/eoin-omalley",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Dr Nicholas O'Neill",
+    "Role": "Post Doctoral Researcher",
+    "Specialty": "Post Doctoral Researcher",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/nicholas-oneill",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Prof Catherine O'Rourke",
+    "Role": "Full Professor in Law",
+    "Specialty": "Full Professor in Law",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/catherine-orourke",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Roman Gabriel Olar",
+    "Role": "Assistant Professor in Political Science",
+    "Specialty": "Assistant Professor in Political Science",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/roman-gabriel-olar",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Markus Pauli",
+    "Role": "Assistant Professor in Politics",
+    "Specialty": "Assistant Professor in Politics",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/markus-pauli",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Christy Ann Petit",
+    "Role": "Assistant Professor in European Law",
+    "Specialty": "Assistant Professor in European Law",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/christy-ann-petit",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Researcher",
+    "Name": "Dr Abel Polese",
+    "Role": "Research Fellow - Government",
+    "Specialty": "Research Fellow - Government",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/abel-polese",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr John Quinn",
+    "Role": "Chair, LLM and MDPPC, Assistant Professor in Law",
+    "Specialty": "Chair, LLM and MDPPC, Assistant Professor in Law",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/john-quinn",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "PhD",
+    "Name": "Dr Valeria Resta",
+    "Role": "Postdoctoral Fellow HE Project",
+    "Specialty": "Postdoctoral Fellow HE Project",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/valeria-resta",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Prof Oliver Richmond",
+    "Role": "Professor in Politics",
+    "Specialty": "Professor in Politics",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/oliver-richmond",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Paola Rivetti",
+    "Role": "Associate Professor in Government",
+    "Specialty": "Associate Professor in Government",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/paola-rivetti",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Researcher",
+    "Name": "Dr Harikrishnan Sasikumar",
+    "Role": "Research Fellow",
+    "Specialty": "Research Fellow",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/harikrishnan-sasikumar",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Jivanta Schottli",
+    "Role": "Director, Ireland India Institute",
+    "Specialty": "Director, Ireland India Institute",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/jivanta-schottli",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Janine Silga",
+    "Role": "Assistant Professor in European Law",
+    "Specialty": "Assistant Professor in European Law",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/janine-silga",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Diarmuid Torney",
+    "Role": "Associate Professor in Politics",
+    "Specialty": "Associate Professor in Politics",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/diarmuid-torney",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Law",
+    "Category": "Faculty",
+    "Name": "Dr Eleanor Williams",
+    "Role": "Chair, Master's in International Relations and the Master's in International Security and Conflict Studies",
+    "Specialty": "Chair, Master's in International Relations and the Master's in International Security and Conflict Studies",
+    "Profile_URL": "https://www.dcu.ie/lawandgovernment/people/eleanor-williams",
+    "Source_URL": "https://www.dcu.ie/lawandgovernment/people-law-and-government"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Prof Andrew McCarren",
+    "Role": "Head of School of Computing",
+    "Specialty": "Head of School of Computing",
+    "Profile_URL": "https://www.dcu.ie/computing/people/andrew-mccarren",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Prof Paul M. Clarke",
+    "Role": "Deputy Head of School of Computing",
+    "Specialty": "Deputy Head of School of Computing",
+    "Profile_URL": "https://www.dcu.ie/computing/people/paul-m-clarke",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Brian Davis",
+    "Role": "Associate Professor / Faculty Associate Dean for Teaching and Learning (ADTL)",
+    "Specialty": "Associate Professor / Faculty Associate Dean for Teaching and Learning (ADTL)",
+    "Profile_URL": "https://www.dcu.ie/computing/people/brian-davis",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Sahraoui Dhelim",
+    "Role": "Assistant Professor / Asst. Head for Research & Innovation",
+    "Specialty": "Assistant Professor / Asst. Head for Research & Innovation",
+    "Profile_URL": "https://www.dcu.ie/computing/people/sahraoui-dhelim",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Marija Bezbradica",
+    "Role": "Associate Professor / Assistant Head for Teaching and Learning (AHTL)",
+    "Specialty": "Associate Professor / Assistant Head for Teaching and Learning (AHTL)",
+    "Profile_URL": "https://www.dcu.ie/computing/people/marija-bezbradica",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Prof Cathal Gurrin",
+    "Role": "Full Professor / Asstistant Head for Non-EU Student Recruitment",
+    "Specialty": "Full Professor / Asstistant Head for Non-EU Student Recruitment",
+    "Profile_URL": "https://www.dcu.ie/computing/people/cathal-gurrin",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Ms Linda Chan",
+    "Role": "PA to Head of School / School Administrative Support",
+    "Specialty": "PA to Head of School / School Administrative Support",
+    "Profile_URL": "https://www.dcu.ie/computing/people/linda-chan",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Prof Anya Belz",
+    "Role": "Full Professor / MSC in AI with NPL Lead",
+    "Specialty": "Full Professor / MSC in AI with NPL Lead",
+    "Profile_URL": "https://www.dcu.ie/computing/people/anya-belz",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Prof Boualem Benatallah",
+    "Role": "Full Professor",
+    "Specialty": "Full Professor",
+    "Profile_URL": "https://www.dcu.ie/computing/people/boualem-benatallah",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Prof Tomas Ward",
+    "Role": "Full Professor",
+    "Specialty": "Full Professor",
+    "Profile_URL": "https://www.dcu.ie/computing/people/tomas-ward",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Prof Mark Roantree",
+    "Role": "Professor",
+    "Specialty": "Professor",
+    "Profile_URL": "https://www.dcu.ie/computing/people/mark-roantree",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Prof Martin Crane",
+    "Role": "Professor",
+    "Specialty": "Professor",
+    "Profile_URL": "https://www.dcu.ie/computing/people/martin-crane",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Prof Suzanne Little",
+    "Role": "Professor",
+    "Specialty": "Professor",
+    "Profile_URL": "https://www.dcu.ie/computing/people/suzanne-little",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Alessandra Mileo",
+    "Role": "Associate Professor / Data Science Programme Chair",
+    "Specialty": "Associate Professor / Data Science Programme Chair",
+    "Profile_URL": "https://www.dcu.ie/computing/people/alessandra-mileo",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr David Sinclair",
+    "Role": "Associate Professor / Managing all COMSCI3 projects",
+    "Specialty": "Associate Professor / Managing all COMSCI3 projects",
+    "Profile_URL": "https://www.dcu.ie/computing/people/david-sinclair",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Monica Ward",
+    "Role": "Associate Professor",
+    "Specialty": "Associate Professor",
+    "Profile_URL": "https://www.dcu.ie/computing/people/monica-ward",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Hyowon Lee",
+    "Role": "Assistant Professor / NTRA (all 3 u/grad programmes) co-ordination",
+    "Specialty": "Assistant Professor / NTRA (all 3 u/grad programmes) co-ordination",
+    "Profile_URL": "https://www.dcu.ie/computing/people/hyowon-lee",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Claudia Mazo",
+    "Role": "Assistant Professor",
+    "Specialty": "Assistant Professor",
+    "Profile_URL": "https://www.dcu.ie/computing/people/claudia-mazo",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Tai Tan Mai",
+    "Role": "Assistant Professor / Managing all COMSCI4 projects",
+    "Specialty": "Assistant Professor / Managing all COMSCI4 projects",
+    "Profile_URL": "https://www.dcu.ie/computing/people/tai-tan-mai",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Yalemisew M Abgaz",
+    "Role": "Assistant Professor / Deputy Head for Teaching & Learning",
+    "Specialty": "Assistant Professor / Deputy Head for Teaching & Learning",
+    "Profile_URL": "https://www.dcu.ie/computing/people/yalemisew-m-abgaz",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Liting Zhou",
+    "Role": "Assistant Professor",
+    "Specialty": "Assistant Professor",
+    "Profile_URL": "https://www.dcu.ie/computing/people/liting-zhou",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Ellen Rushe",
+    "Role": "Assistant Professor / COMSCI/CASE Programme Board Chair",
+    "Specialty": "Assistant Professor / COMSCI/CASE Programme Board Chair",
+    "Profile_URL": "https://www.dcu.ie/computing/people/ellen-rushe",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Muhammad Salman Pathan",
+    "Role": "Assistant Professor / MDPPLC Chair/Deputy Chair Computing Stream Lead & Practicum Co-ordinator",
+    "Specialty": "Assistant Professor / MDPPLC Chair/Deputy Chair Computing Stream Lead & Practicum Co-ordinator",
+    "Profile_URL": "https://www.dcu.ie/computing/people/muhammad-salman-pathan",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Graham Healy",
+    "Role": "Associate Professor",
+    "Specialty": "Associate Professor",
+    "Profile_URL": "https://www.dcu.ie/computing/people/graham-healy",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Mark Humphrys",
+    "Role": "Assistant Professor",
+    "Specialty": "Assistant Professor",
+    "Profile_URL": "https://www.dcu.ie/computing/people/mark-humphrys",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr. Lili Zhang",
+    "Role": "Assistant Professor",
+    "Specialty": "Assistant Professor",
+    "Profile_URL": "https://www.dcu.ie/computing/people/dr-lili-zhang",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr John McKenna",
+    "Role": "Assistant Professor / CompuTY academic lead /Pastoral Care Lead (1st year all programmes)",
+    "Specialty": "Assistant Professor / CompuTY academic lead /Pastoral Care Lead (1st year all programmes)",
+    "Profile_URL": "https://www.dcu.ie/computing/people/john-mckenna",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Silvana MacMahon",
+    "Role": "Assistant Professor",
+    "Specialty": "Assistant Professor",
+    "Profile_URL": "https://www.dcu.ie/computing/people/silvana-macmahon",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Gerard Marks",
+    "Role": "Assistant Professor / COMBUS/EC Programme Board Chair",
+    "Specialty": "Assistant Professor / COMBUS/EC Programme Board Chair",
+    "Profile_URL": "https://www.dcu.ie/computing/people/gerard-marks",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Luca Rossetto",
+    "Role": "Assistant Professor / Managing all COMBUS4 projects",
+    "Specialty": "Assistant Professor / Managing all COMBUS4 projects",
+    "Profile_URL": "https://www.dcu.ie/computing/people/luca-rossetto",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Darragh O'Brien",
+    "Role": "Assistant Professor",
+    "Specialty": "Assistant Professor",
+    "Profile_URL": "https://www.dcu.ie/computing/people/darragh-obrien",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Sunder Ali Khowaja",
+    "Role": "Assistant Professor /Deputy Chair MCM Programme Board Chair",
+    "Specialty": "Assistant Professor /Deputy Chair MCM Programme Board Chair",
+    "Profile_URL": "https://www.dcu.ie/computing/people/sunder-ali-khowaja",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Mr Ray Walshe",
+    "Role": "Assistant Professor",
+    "Specialty": "Assistant Professor",
+    "Profile_URL": "https://www.dcu.ie/computing/people/ray-walshe",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Ms Jane Kernan",
+    "Role": "Assistant Professor / Pastoral Care Lead (1st year all programmes) / IGNITE progr (year 1 programmes) co-ordinator",
+    "Specialty": "Assistant Professor / Pastoral Care Lead (1st year all programmes) / IGNITE progr (year 1 programmes) co-ordinator",
+    "Profile_URL": "https://www.dcu.ie/computing/people/jane-kernan",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Hossein Javidnia",
+    "Role": "Assistant Professor / ERASMUS/ECIUEC Coordinator (All programmes)",
+    "Specialty": "Assistant Professor / ERASMUS/ECIUEC Coordinator (All programmes)",
+    "Profile_URL": "https://www.dcu.ie/computing/people/hossein-javidnia",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Dongyun Nie",
+    "Role": "Assistant Professor / Deputy Chair COMBUS/EC Programme",
+    "Specialty": "Assistant Professor / Deputy Chair COMBUS/EC Programme",
+    "Profile_URL": "https://www.dcu.ie/computing/people/dongyun-nie",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Liang Xu (Charlie)",
+    "Role": "Assistant Professor / Deputy Chair DS Programme / Managing all DS4 projects",
+    "Specialty": "Assistant Professor / Deputy Chair DS Programme / Managing all DS4 projects",
+    "Profile_URL": "https://www.dcu.ie/computing/people/liang-xu-charlie",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Michael Scriney",
+    "Role": "Assistant Professor / Ed Tech Lead",
+    "Specialty": "Assistant Professor / Ed Tech Lead",
+    "Profile_URL": "https://www.dcu.ie/computing/people/michael-scriney",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Pierpaolo Dondio",
+    "Role": "Assistant Professor / Deputy Chair COMSCI/CASE Programme",
+    "Specialty": "Assistant Professor / Deputy Chair COMSCI/CASE Programme",
+    "Profile_URL": "https://www.dcu.ie/computing/people/pierpaolo-dondio",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Irina Tal",
+    "Role": "Assistant Professor / MCM Programme Board Chair",
+    "Specialty": "Assistant Professor / MCM Programme Board Chair",
+    "Profile_URL": "https://www.dcu.ie/computing/people/irina-tal",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Dr Mohammed Amine Togou",
+    "Role": "Assistant Professor / MCM Practicum Management",
+    "Specialty": "Assistant Professor / MCM Practicum Management",
+    "Profile_URL": "https://www.dcu.ie/computing/people/mohammed-amine-togou",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  },
+  {
+    "University": "Dublin City University (DCU)",
+    "Field": "Computer Science",
+    "Category": "Faculty",
+    "Name": "Mr Benyamin Izadpanah",
+    "Role": "Analyst Programmer I",
+    "Specialty": "Analyst Programmer I",
+    "Profile_URL": "https://www.dcu.ie/computing/people/benyamin-izadpanah",
+    "Source_URL": "https://www.dcu.ie/computing/people"
+  }
+]
