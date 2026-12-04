@@ -1,0 +1,1139 @@
+[
+  {
+    "paper_id": "f2cbc4b5b113",
+    "broad_tags": [
+      "Internet & Technology Law",
+      "International Law",
+      "EU Law"
+    ],
+    "specific_tags": [
+      "geo-location technology",
+      "extraterritorial jurisdiction",
+      "online content regulation",
+      "territorial sovereignty",
+      "internet governance",
+      "cross-border legal jurisdiction"
+    ]
+  },
+  {
+    "paper_id": "2588d89a777e",
+    "broad_tags": [
+      "Corporate Law",
+      "EU Law"
+    ],
+    "specific_tags": [
+      "Corporate Sustainability Due Diligence Directive",
+      "transnational value chains",
+      "corporate social liability",
+      "network liability model",
+      "UN Guiding Principles on Business and Human Rights",
+      "organisational liability"
+    ]
+  },
+  {
+    "paper_id": "d249978083d8",
+    "broad_tags": [
+      "Biochemistry & Proteomics",
+      "Biomedical Science"
+    ],
+    "specific_tags": [
+      "age-related sarcopenia",
+      "skeletal muscle proteome",
+      "proteomic biomarker discovery",
+      "frailty syndrome",
+      "neuromuscular aging",
+      "differential diagnosis of sarcopenia"
+    ]
+  },
+  {
+    "paper_id": "558995806205",
+    "broad_tags": [
+      "Biochemistry & Proteomics",
+      "Biomedical Science"
+    ],
+    "specific_tags": [
+      "Duchenne muscular dystrophy",
+      "Becker muscular dystrophy",
+      "DMD gene and dystrophin isoforms",
+      "clinical and tissue proteomics",
+      "multisystemic dystrophinopathy",
+      "organ-organ communication",
+      "neuromuscular biomarker discovery"
+    ]
+  },
+  {
+    "paper_id": "884194ed5b38",
+    "broad_tags": [
+      "Biochemistry & Proteomics",
+      "Biomedical Science"
+    ],
+    "specific_tags": [
+      "tongue proteome",
+      "skeletal muscle aging",
+      "myosin heavy chain isoform MyHC-13",
+      "annexin A membrane repair",
+      "calcium-binding proteins",
+      "contractile and cytoskeletal proteins"
+    ]
+  },
+  {
+    "paper_id": "7ab52392a1f0",
+    "broad_tags": [
+      "Oncology & Hematology",
+      "Biochemistry & Proteomics"
+    ],
+    "specific_tags": [
+      "multiple myeloma",
+      "phosphoproteomic profiling",
+      "ex vivo drug sensitivity resistance testing",
+      "Bortezomib and Lenalidomide response",
+      "high-resolution mass spectrometry",
+      "site-specific protein phosphorylation",
+      "personalized cancer therapy"
+    ]
+  },
+  {
+    "paper_id": "08d7a9147646",
+    "broad_tags": [
+      "Oncology & Hematology"
+    ],
+    "specific_tags": [
+      "multiple myeloma",
+      "plasma cell disorder",
+      "targeted cancer therapy",
+      "molecular mechanisms of blood cancer"
+    ]
+  },
+  {
+    "paper_id": "cbcf70869054",
+    "broad_tags": [
+      "Biochemistry & Proteomics",
+      "Systems Biology"
+    ],
+    "specific_tags": [
+      "Duchenne muscular dystrophy",
+      "multi-system pathophysiological crosstalk",
+      "top-down and bottom-up proteomics",
+      "multi-omics integration",
+      "integromic bioanalysis",
+      "dystrophinopathy"
+    ]
+  },
+  {
+    "paper_id": "2ca1c47ee209",
+    "broad_tags": [
+      "Biochemistry & Proteomics",
+      "Cell Biology"
+    ],
+    "specific_tags": [
+      "mass spectrometry-based proteomics",
+      "skeletal muscle proteome",
+      "top-down and bottom-up proteomics",
+      "subproteomics",
+      "post-translational modifications",
+      "myogenesis and fiber type specification",
+      "neuromuscular disorders"
+    ]
+  },
+  {
+    "paper_id": "9aa6fd83659e",
+    "broad_tags": [
+      "Machine Learning",
+      "Health Informatics",
+      "Oncology & Hematology"
+    ],
+    "specific_tags": [
+      "multiple myeloma",
+      "proteomics-based treatment prediction",
+      "clinical decision support system",
+      "Random Forest and support vector machines",
+      "chemotherapy sensitivity classification",
+      "small-cohort data balancing"
+    ]
+  },
+  {
+    "paper_id": "f1c8ade53c2a",
+    "broad_tags": [
+      "Sustainability & Environmental Studies",
+      "Economics"
+    ],
+    "specific_tags": [
+      "Sustainability Window method",
+      "economic growth versus degrowth",
+      "environmental and social productivity of GDP",
+      "sustainable development scenario paths",
+      "GDP sustainability bounds"
+    ]
+  },
+  {
+    "paper_id": "ff780ec9bcee",
+    "broad_tags": [
+      "Sustainability & Environmental Studies",
+      "Economics"
+    ],
+    "specific_tags": [
+      "Sustainability Window method",
+      "economic growth versus degrowth",
+      "environmental and social productivity of GDP",
+      "sustainable development scenario paths",
+      "GDP sustainability bounds"
+    ]
+  },
+  {
+    "paper_id": "819791d95043",
+    "broad_tags": [
+      "Computer Science Education",
+      "Software Engineering"
+    ],
+    "specific_tags": [
+      "hybrid programming environment",
+      "block-based to text-based programming transition",
+      "Java programming",
+      "Snap! visual programming language",
+      "introductory computer science education"
+    ]
+  },
+  {
+    "paper_id": "2f7a767c2bd0",
+    "broad_tags": [
+      "Wireless Communications & Networks",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "cellular-connected UAVs",
+      "deep reinforcement learning",
+      "adaptive UAV height optimization",
+      "interference mitigation",
+      "spectrum efficiency and QoS",
+      "urban ground base stations"
+    ]
+  },
+  {
+    "paper_id": "969de6b2e03e",
+    "broad_tags": [
+      "Software Engineering",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "Automated Machine Learning libraries",
+      "static source code analysis",
+      "SonarQube software quality metrics",
+      "Python code quality tools",
+      "software maintainability and security",
+      "empirical library benchmarking"
+    ]
+  },
+  {
+    "paper_id": "b05f59f9ab48",
+    "broad_tags": [
+      "Machine Learning",
+      "Natural Language Processing"
+    ],
+    "specific_tags": [
+      "Benford's Law",
+      "recurrent neural networks",
+      "long short-term memory networks",
+      "neural network weight distributions",
+      "neural language models",
+      "optimizer comparison"
+    ]
+  },
+  {
+    "paper_id": "0410b8b69cfc",
+    "broad_tags": [
+      "Machine Learning",
+      "Natural Language Processing"
+    ],
+    "specific_tags": [
+      "Benford's Law",
+      "recurrent neural networks",
+      "long short-term memory networks",
+      "neural network weight distributions",
+      "neural language models",
+      "optimizer comparison"
+    ]
+  },
+  {
+    "paper_id": "d3f51bb07c74",
+    "broad_tags": [
+      "Software Engineering",
+      "Artificial Intelligence"
+    ],
+    "specific_tags": [
+      "AI-assisted code translation",
+      "Large Language Models",
+      "DeepSeek R1 and ChatGPT 4.1",
+      "SonarQube static analysis",
+      "software maintainability and reliability",
+      "clean code metrics"
+    ]
+  },
+  {
+    "paper_id": "32c1dc8d8053",
+    "broad_tags": [
+      "Machine Learning",
+      "Energy Systems"
+    ],
+    "specific_tags": [
+      "electricity price forecasting",
+      "Automated Machine Learning",
+      "Integrated Single Electricity Market",
+      "day-ahead energy markets",
+      "time series forecasting",
+      "energy cost-aware scheduling"
+    ]
+  },
+  {
+    "paper_id": "13157db6017e",
+    "broad_tags": [
+      "Software Engineering"
+    ],
+    "specific_tags": [
+      "static source code analysis tools",
+      "SonarQube and Coverity",
+      "Snyk Code and ESLint",
+      "Klocwork and PMD",
+      "software maintainability evaluation",
+      "tool selection taxonomy"
+    ]
+  },
+  {
+    "paper_id": "886762dd9206",
+    "broad_tags": [
+      "Software Engineering"
+    ],
+    "specific_tags": [
+      "Java source code analysis",
+      "open-source software systems",
+      "source code feature dependencies",
+      "developer coding patterns",
+      "linear regression analysis"
+    ]
+  },
+  {
+    "paper_id": "689d9d870c90",
+    "broad_tags": [
+      "Cybersecurity",
+      "Artificial Intelligence"
+    ],
+    "specific_tags": [
+      "explainable artificial intelligence",
+      "intrusion detection systems",
+      "Industry 5.0 cybersecurity",
+      "adversarial XAI",
+      "deep learning security",
+      "systematic literature review"
+    ]
+  },
+  {
+    "paper_id": "5b7b8b4e820c",
+    "broad_tags": [
+      "Natural Language Processing",
+      "Environmental Science & Sustainability"
+    ],
+    "specific_tags": [
+      "water quality monitoring",
+      "social media analytics",
+      "Large Language Models",
+      "late-fusion text classification",
+      "BERTopic topic modeling",
+      "smart and sustainable cities"
+    ]
+  },
+  {
+    "paper_id": "0e5513cdeff2",
+    "broad_tags": [
+      "Natural Language Processing",
+      "Public Health",
+      "Health Informatics"
+    ],
+    "specific_tags": [
+      "COVID-19 contact tracing apps",
+      "sentiment analysis",
+      "mobile app user reviews",
+      "polarity classification",
+      "digital public health surveillance"
+    ]
+  },
+  {
+    "paper_id": "0607a387bb19",
+    "broad_tags": [
+      "Computer Vision",
+      "Artificial Intelligence"
+    ],
+    "specific_tags": [
+      "visual sentiment analysis",
+      "natural disaster imagery",
+      "social media image analysis",
+      "deep learning",
+      "crowdsourced benchmark dataset"
+    ]
+  },
+  {
+    "paper_id": "55d8f217c937",
+    "broad_tags": [
+      "Natural Language Processing",
+      "Public Health",
+      "Health Informatics"
+    ],
+    "specific_tags": [
+      "COVID-19 contact tracing apps",
+      "sentiment analysis",
+      "mobile app user reviews",
+      "polarity classification",
+      "digital public health surveillance"
+    ]
+  },
+  {
+    "paper_id": "e1c64b736bcc",
+    "broad_tags": [
+      "Educational Technology",
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "second-language vocabulary acquisition",
+      "virtual reality serious games",
+      "visuospatial bootstrapping",
+      "spatial mnemonics",
+      "computer-assisted language learning",
+      "AMSTP-UE game design framework"
+    ]
+  },
+  {
+    "paper_id": "fddfedb79ed3",
+    "broad_tags": [
+      "Machine Learning",
+      "Cybersecurity",
+      "Health Informatics"
+    ],
+    "specific_tags": [
+      "Splitfed Learning",
+      "Multi-Head Split Learning",
+      "privacy-preserving machine learning",
+      "information leakage",
+      "healthcare data governance",
+      "distributed learning on resource-constrained clients"
+    ]
+  },
+  {
+    "paper_id": "f78bad648776",
+    "broad_tags": [
+      "Natural Language Processing"
+    ],
+    "specific_tags": [
+      "multilingual language models",
+      "low-resource machine translation",
+      "model fine-tuning workflow",
+      "adaptMLLM open-source tool",
+      "LLM playgrounds",
+      "translation model deployment"
+    ]
+  },
+  {
+    "paper_id": "1e4110b5d9e1",
+    "broad_tags": [
+      "Natural Language Processing"
+    ],
+    "specific_tags": [
+      "English-Irish neural machine translation",
+      "Transformer architecture",
+      "SentencePiece Byte Pair Encoding",
+      "Multidimensional Quality Metrics",
+      "human translation evaluation",
+      "low-resource language translation"
+    ]
+  },
+  {
+    "paper_id": "74b660b44bce",
+    "broad_tags": [
+      "Cybersecurity",
+      "Networks & IoT",
+      "Health Informatics"
+    ],
+    "specific_tags": [
+      "Healthcare IoT",
+      "access control models",
+      "RBAC and ABAC",
+      "CapBAC and CAAC",
+      "emergency access management",
+      "medical data privacy compliance"
+    ]
+  },
+  {
+    "paper_id": "c34b95754984",
+    "broad_tags": [
+      "Energy Systems",
+      "Cybersecurity",
+      "Distributed Systems & Blockchain"
+    ],
+    "specific_tags": [
+      "virtual power plants",
+      "blockchain energy trading",
+      "Proof of Energy Market protocol",
+      "differential privacy",
+      "distributed energy resources",
+      "demand response management"
+    ]
+  },
+  {
+    "paper_id": "f90ea490538d",
+    "broad_tags": [
+      "Distributed Systems & Blockchain",
+      "Systems Engineering"
+    ],
+    "specific_tags": [
+      "blockchain technology",
+      "engineering systems data management",
+      "decentralized auditability and traceability",
+      "sensor-enabled ICT systems",
+      "multi-party process management"
+    ]
+  },
+  {
+    "paper_id": "93d7517d4101",
+    "broad_tags": [
+      "Computer Vision",
+      "Machine Learning",
+      "Biomedical Engineering"
+    ],
+    "specific_tags": [
+      "Generative Adversarial Networks",
+      "X-ray image synthesis",
+      "self-attention mechanism",
+      "multi-scale gradient learning",
+      "mode collapse mitigation",
+      "MS-SSIM and Frechet Inception Distance",
+      "imbalanced biomedical datasets"
+    ]
+  },
+  {
+    "paper_id": "620d67292733",
+    "broad_tags": [
+      "Cybersecurity",
+      "Networks & IoT"
+    ],
+    "specific_tags": [
+      "smart parking recommender systems",
+      "k-anonymity",
+      "differential privacy",
+      "Laplace mechanism",
+      "mobility pattern privacy",
+      "privacy-utility trade-off"
+    ]
+  },
+  {
+    "paper_id": "68d7866ee13e",
+    "broad_tags": [
+      "Wireless Communications & Networks",
+      "Signal Processing"
+    ],
+    "specific_tags": [
+      "signal-to-noise ratio estimation",
+      "orthogonal frequency-division multiplexing",
+      "comb-type pilot subcarriers",
+      "circular correlation",
+      "Zadoff-Chu preamble sequence",
+      "normalized mean square error"
+    ]
+  },
+  {
+    "paper_id": "6c3a7267b731",
+    "broad_tags": [
+      "Wireless Communications & Networks"
+    ],
+    "specific_tags": [
+      "Cognitive Radio Networks",
+      "joint channel assignment and routing",
+      "primary user spectrum activity",
+      "route stability",
+      "dynamic spectrum access"
+    ]
+  },
+  {
+    "paper_id": "2ae4339161cd",
+    "broad_tags": [
+      "Natural Language Processing",
+      "Educational Technology"
+    ],
+    "specific_tags": [
+      "stylometry analysis",
+      "academic integrity",
+      "machine-generated text detection",
+      "authorship attribution",
+      "style change detection",
+      "Gemini-generated text datasets"
+    ]
+  },
+  {
+    "paper_id": "2daa72157265",
+    "broad_tags": [
+      "Cybersecurity",
+      "Networks & IoT",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "IoT malware detection",
+      "temporal convolutional networks",
+      "ARM OpCode analysis",
+      "deep learning classification",
+      "malware dataset benchmarking"
+    ]
+  },
+  {
+    "paper_id": "d5a8ac51b66d",
+    "broad_tags": [
+      "Finance & Banking",
+      "Artificial Intelligence"
+    ],
+    "specific_tags": [
+      "Robotic Process Automation",
+      "banking risk management",
+      "fraud detection",
+      "credit risk analysis",
+      "regulatory compliance reporting",
+      "digital banking transformation"
+    ]
+  },
+  {
+    "paper_id": "8bf0a540f779",
+    "broad_tags": [
+      "Accounting & Finance",
+      "Artificial Intelligence"
+    ],
+    "specific_tags": [
+      "Robotic Process Automation",
+      "digital accounting transformation",
+      "accounting compliance and efficiency",
+      "workforce displacement",
+      "enterprise system integration"
+    ]
+  },
+  {
+    "paper_id": "438f4e070dce",
+    "broad_tags": [
+      "Environmental Science & Sustainability",
+      "Machine Learning",
+      "Biochemistry & Proteomics"
+    ],
+    "specific_tags": [
+      "plastic pollution biodegradation",
+      "metaproteomics",
+      "PETase enzyme",
+      "polyethylene terephthalate degradation",
+      "Random Forests and Convolutional Neural Networks",
+      "microbial enzyme discovery"
+    ]
+  },
+  {
+    "paper_id": "d125719a8622",
+    "broad_tags": [
+      "Energy Systems",
+      "Artificial Intelligence"
+    ],
+    "specific_tags": [
+      "renewable energy grid integration",
+      "explainable artificial intelligence",
+      "responsible AI governance",
+      "LIME and SHAP interpretability",
+      "sustainable energy management",
+      "regulatory compliance"
+    ]
+  },
+  {
+    "paper_id": "8e9b75c3bb01",
+    "broad_tags": [
+      "Machine Learning",
+      "Public Health"
+    ],
+    "specific_tags": [
+      "COVID-19 epidemic forecasting",
+      "Long Short-Term Memory networks",
+      "time series forecasting",
+      "real-time epidemiological data",
+      "Egypt and Saudi Arabia"
+    ]
+  },
+  {
+    "paper_id": "7c78b0d9004c",
+    "broad_tags": [
+      "Machine Learning",
+      "Distributed Systems"
+    ],
+    "specific_tags": [
+      "federated learning",
+      "client selection models",
+      "heterogeneous edge devices",
+      "decentralized model training",
+      "non-IID data distribution"
+    ]
+  },
+  {
+    "paper_id": "e49bf51f178f",
+    "broad_tags": [
+      "Computer Vision",
+      "Biomedical Engineering",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "markerless gait analysis",
+      "clinical gait classification",
+      "CNN-LSTM ensemble model",
+      "spatiotemporal and sagittal kinematic parameters",
+      "skeletal landmark estimation",
+      "transfer learning"
+    ]
+  },
+  {
+    "paper_id": "f09516253e38",
+    "broad_tags": [
+      "History",
+      "Sociology"
+    ],
+    "specific_tags": [
+      "Magdalene Laundries in Ireland",
+      "post-mortem disappearance",
+      "institutional burial geography and exhumations",
+      "survivor testimony and archival records",
+      "Waterford Magdalene Women Database",
+      "High Park Dublin exhumation"
+    ]
+  },
+  {
+    "paper_id": "f61ab43b3d64",
+    "broad_tags": [
+      "Human Geography",
+      "History",
+      "Sociology"
+    ],
+    "specific_tags": [
+      "Waterford Magdalene Laundry",
+      "carceral geographies",
+      "gendered coercive confinement",
+      "institutional memory and spatial legacies",
+      "survivor oral histories",
+      "public pedagogy and university reuse"
+    ]
+  },
+  {
+    "paper_id": "33938685b1a9",
+    "broad_tags": [
+      "Education",
+      "Political Science",
+      "History"
+    ],
+    "specific_tags": [
+      "European unification narratives",
+      "EU memory politics",
+      "history textbook analysis",
+      "collective European identity",
+      "upper secondary education",
+      "comparative cross-national study"
+    ]
+  },
+  {
+    "paper_id": "62ea79c4ffba",
+    "broad_tags": [
+      "Psychology",
+      "Criminology"
+    ],
+    "specific_tags": [
+      "knife-carrying tolerance",
+      "anti-knife crime messaging",
+      "aggressive masculinity and honor culture",
+      "structural equation modeling",
+      "injury-based campaign posters",
+      "trust in authority"
+    ]
+  },
+  {
+    "paper_id": "db46d6e0cbfe",
+    "broad_tags": [
+      "Computational Neuroscience",
+      "Biomedical Engineering",
+      "Psychology"
+    ],
+    "specific_tags": [
+      "threat-driven respiration",
+      "anxiety and depression physiology",
+      "mechanistic respiratory control model",
+      "amygdala and brainstem feedback",
+      "WESAD wearable sensor dataset",
+      "homeostatic breathing recovery"
+    ]
+  },
+  {
+    "paper_id": "3beb6511c47b",
+    "broad_tags": [
+      "Networks & IoT",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "6G virtualized software-defined networks",
+      "statistical drift detection",
+      "vSDN hypervisors",
+      "xLSTM traffic forecasting",
+      "KSWIN and Page-Hinkley tests",
+      "SLA-compliant network slicing"
+    ]
+  },
+  {
+    "paper_id": "44e4fcba3772",
+    "broad_tags": [
+      "Energy Systems",
+      "Networks & IoT"
+    ],
+    "specific_tags": [
+      "Fault Location Isolation and Service Restoration",
+      "edge computing",
+      "smart grid resilience",
+      "Irish electricity grid",
+      "distributed energy resources",
+      "network simulation test platform"
+    ]
+  },
+  {
+    "paper_id": "a7951e3891a7",
+    "broad_tags": [
+      "Wireless Communications & Networks",
+      "Networks & IoT"
+    ],
+    "specific_tags": [
+      "vehicular ad hoc networks",
+      "medium access control protocol",
+      "dynamic packet fragmentation",
+      "prioritized emergency traffic",
+      "quality of service in IoT"
+    ]
+  },
+  {
+    "paper_id": "60c309404b45",
+    "broad_tags": [
+      "Health Informatics",
+      "Networks & IoT"
+    ],
+    "specific_tags": [
+      "IoT-based music therapy",
+      "elderly anxiety management",
+      "physiological vital sign monitoring",
+      "connected care mobile application",
+      "clinical hospital pilot study"
+    ]
+  },
+  {
+    "paper_id": "cf7491e734b5",
+    "broad_tags": [
+      "Quantum Information & Physics"
+    ],
+    "specific_tags": [
+      "high-dimensional quantum teleportation",
+      "qudit entanglement distribution",
+      "quantum switches",
+      "superposition of causal orders",
+      "noisy quantum channels",
+      "quantum communication fidelity"
+    ]
+  },
+  {
+    "paper_id": "953dd663a25e",
+    "broad_tags": [
+      "Health Informatics",
+      "Machine Learning",
+      "Networks & IoT"
+    ],
+    "specific_tags": [
+      "Internet of Medical Things",
+      "association rule mining",
+      "heart disease risk prediction",
+      "remote patient monitoring",
+      "clinical decision support"
+    ]
+  },
+  {
+    "paper_id": "505c3642a7ce",
+    "broad_tags": [
+      "Health Informatics",
+      "Networks & IoT"
+    ],
+    "specific_tags": [
+      "IoT health monitoring dashboard",
+      "anxiety risk classification",
+      "Node-MCU sensor prototype",
+      "physiological vital sign sensing",
+      "pandemic remote health monitoring"
+    ]
+  },
+  {
+    "paper_id": "877b97609231",
+    "broad_tags": [
+      "Quantum Computing",
+      "Cybersecurity",
+      "Cloud Computing"
+    ],
+    "specific_tags": [
+      "distributed quantum computing",
+      "multi-cloud quantum architecture",
+      "Quantum Key Distribution protocol",
+      "quantum cryptography",
+      "heterogeneous cloud service providers"
+    ]
+  },
+  {
+    "paper_id": "6d9eaf2811c1",
+    "broad_tags": [
+      "Theoretical & Mathematical Physics"
+    ],
+    "specific_tags": [
+      "Minkowski spacetime tetrads",
+      "intrinsic spin structures",
+      "Lorentz boosts and so(1,3) Lie algebra",
+      "Pauli Clifford algebra",
+      "Newman-Penrose null frames",
+      "Dirac rest spinors"
+    ]
+  },
+  {
+    "paper_id": "4de8026309dc",
+    "broad_tags": [
+      "Atmospheric Physics & Meteorology",
+      "Applied Mathematics"
+    ],
+    "specific_tags": [
+      "nonlinear mountain waves",
+      "Lagrangian fluid dynamics",
+      "Clausius-Clapeyron and Kirchhoff equations",
+      "temperature-dependent precipitation",
+      "moist atmospheric thermodynamics",
+      "Feldberg meteorological field data"
+    ]
+  },
+  {
+    "paper_id": "f3fd11145a69",
+    "broad_tags": [
+      "Applied Mathematics",
+      "Fluid Mechanics"
+    ],
+    "specific_tags": [
+      "deep-water extreme Stokes waves",
+      "dynamic fluid pressure",
+      "nonlinear water waves",
+      "maximum principles",
+      "stagnation point excision"
+    ]
+  },
+  {
+    "paper_id": "af27e30d1464",
+    "broad_tags": [
+      "Criminology",
+      "Criminal Justice & Law"
+    ],
+    "specific_tags": [
+      "procedural justice in prisons",
+      "institutional legitimacy",
+      "normative prisoner compliance",
+      "custodial management",
+      "scoping literature review"
+    ]
+  },
+  {
+    "paper_id": "d94e80d00161",
+    "broad_tags": [
+      "Nursing & Healthcare Management",
+      "Public Health"
+    ],
+    "specific_tags": [
+      "ageing nursing workforce",
+      "nurse recruitment and retention",
+      "migrant and foreign-trained nurses",
+      "healthcare workforce planning",
+      "Irish health services"
+    ]
+  },
+  {
+    "paper_id": "6ace009bce90",
+    "broad_tags": [
+      "Higher Education",
+      "Legal Education"
+    ],
+    "specific_tags": [
+      "first-year law student induction",
+      "expectation sharing and setting",
+      "student engagement and retention",
+      "higher education pedagogy",
+      "first-year academic transition"
+    ]
+  },
+  {
+    "paper_id": "bf0fbfd188b2",
+    "broad_tags": [
+      "Statistics & Network Science",
+      "Political Science"
+    ],
+    "specific_tags": [
+      "Signed Exponential Random Graph Model",
+      "dynamic signed networks",
+      "structural balance theory",
+      "international relations networks",
+      "inferential network modeling"
+    ]
+  },
+  {
+    "paper_id": "c7d1f0c7b55d",
+    "broad_tags": [
+      "Statistics & Network Science",
+      "Innovation Studies"
+    ],
+    "specific_tags": [
+      "Temporal Exponential Random Graph Model",
+      "dynamic bipartite networks",
+      "German electrical engineering patents",
+      "inventor collaboration and team formation",
+      "time-varying actor sets"
+    ]
+  },
+  {
+    "paper_id": "9817bc0657eb",
+    "broad_tags": [
+      "Statistics & Network Science"
+    ],
+    "specific_tags": [
+      "Relational Event Model for Spurious Events",
+      "empirical Bayesian data augmentation",
+      "false-discovery event bias",
+      "Syrian civil war combat data",
+      "student co-location sensor networks"
+    ]
+  },
+  {
+    "paper_id": "47a44bcae7cc",
+    "broad_tags": [
+      "Statistics & Network Science",
+      "Political Science"
+    ],
+    "specific_tags": [
+      "longitudinal event network modeling",
+      "multivariate Poisson counting processes",
+      "international combat aircraft trade",
+      "trade gravity model",
+      "semiparametric time-varying effects"
+    ]
+  },
+  {
+    "paper_id": "1aabd76e7256",
+    "broad_tags": [
+      "Statistics & Network Science"
+    ],
+    "specific_tags": [
+      "tie-oriented dynamic network models",
+      "Temporal Exponential Random Graph Model",
+      "Separable TERGM",
+      "Relational Event Model",
+      "discrete and continuous-time networks",
+      "arms transfers and email networks"
+    ]
+  },
+  {
+    "paper_id": "f54cbf16369c",
+    "broad_tags": [
+      "Machine Learning",
+      "Control & Systems Engineering"
+    ],
+    "specific_tags": [
+      "deep Gaussian processes",
+      "dynamic system identification",
+      "stochastic linear time-invariant systems",
+      "uncertainty quantification",
+      "nonlinear dynamical systems"
+    ]
+  },
+  {
+    "paper_id": "65f6f15cd3a9",
+    "broad_tags": [
+      "Quantum Computing",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "quantum reservoir computing",
+      "quantum Wiener architecture",
+      "fading-memory and universality proof",
+      "weak continuous quantum measurements",
+      "deep kernel theory",
+      "concatenated quantum harmonic oscillators"
+    ]
+  },
+  {
+    "paper_id": "0f181c25561b",
+    "broad_tags": [
+      "Health Informatics",
+      "Machine Learning",
+      "Clinical Medicine"
+    ],
+    "specific_tags": [
+      "intravenous infusion longevity",
+      "smart infusion pump event logs",
+      "syringe driver infusion failure",
+      "Random Forest predictive modeling",
+      "occlusion alarm settings"
+    ]
+  },
+  {
+    "paper_id": "2b1e40b71445",
+    "broad_tags": [
+      "Health Informatics",
+      "Machine Learning",
+      "Clinical Medicine"
+    ],
+    "specific_tags": [
+      "intravenous infusion longevity",
+      "smart infusion pump event logs",
+      "syringe driver infusion failure",
+      "Random Forest predictive modeling",
+      "occlusion alarm settings"
+    ]
+  },
+  {
+    "paper_id": "8b5af4aabd77",
+    "broad_tags": [
+      "Quantum Foundations & Physics",
+      "Theoretical Computer Science",
+      "Mathematical Logic"
+    ],
+    "specific_tags": [
+      "quantum paradoxes",
+      "weirdness theorem",
+      "negative probabilities",
+      "bounded algorithmic logic",
+      "computational interpretation of quantum mechanics",
+      "non-quantum entanglement model"
+    ]
+  },
+  {
+    "paper_id": "2ce0eb8acf35",
+    "broad_tags": [
+      "Machine Learning",
+      "Statistics"
+    ],
+    "specific_tags": [
+      "Skew Gaussian Processes",
+      "closed-form Bayesian inference",
+      "affine probit likelihood conjugacy",
+      "preference learning and ordinal regression",
+      "active learning",
+      "constrained Bayesian optimization"
+    ]
+  },
+  {
+    "paper_id": "c7dba3b1a872",
+    "broad_tags": [
+      "Machine Learning",
+      "Statistics"
+    ],
+    "specific_tags": [
+      "Skew Gaussian Processes",
+      "Bayesian nonparametric classification",
+      "unified skew-normal distribution",
+      "probit likelihood conjugacy",
+      "closed-form marginal likelihood",
+      "asymmetric function priors"
+    ]
+  }
+]

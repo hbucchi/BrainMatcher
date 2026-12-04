@@ -1,0 +1,1206 @@
+[
+  {
+    "paper_id": "c97be47ec79c",
+    "broad_tags": [
+      "Software Engineering",
+      "Artificial Intelligence"
+    ],
+    "specific_tags": [
+      "Fairness Hazard Analysis",
+      "Requirements Engineering",
+      "Socio-Technical Processes",
+      "Fairness-by-Design",
+      "Systemic Bias Mitigation",
+      "Multiple-Case Study"
+    ]
+  },
+  {
+    "paper_id": "42f26e03130a",
+    "broad_tags": [
+      "Software Engineering",
+      "Artificial Intelligence"
+    ],
+    "specific_tags": [
+      "Requirements Engineering",
+      "MO2RE Workshop",
+      "Trustworthy AI",
+      "AI for Requirements Engineering",
+      "ICSE Conference"
+    ]
+  },
+  {
+    "paper_id": "a9891f6c95f4",
+    "broad_tags": [
+      "Software Engineering",
+      "Artificial Intelligence"
+    ],
+    "specific_tags": [
+      "Code Clone Detection",
+      "Large Language Models",
+      "LLM Ensembling",
+      "SSCD Framework",
+      "BigCloneBench",
+      "CodeT5+ 110M",
+      "Score Normalization"
+    ]
+  },
+  {
+    "paper_id": "fd58e1461eda",
+    "broad_tags": [
+      "Computer Architecture",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "FPGA Accelerators",
+      "Deep Neural Network Inference",
+      "Register-Transfer Level Design",
+      "High-Level Synthesis",
+      "FINN Framework",
+      "Matrix Vector Unit",
+      "Dataflow Architectures"
+    ]
+  },
+  {
+    "paper_id": "88ae32a46063",
+    "broad_tags": [
+      "Machine Learning",
+      "Applied Mathematics"
+    ],
+    "specific_tags": [
+      "Winograd Convolution",
+      "Convolutional Neural Networks",
+      "Polynomial Point Selection",
+      "Floating-Point Numerical Accuracy",
+      "Fast Convolution Algorithms",
+      "Deep Neural Network Inference"
+    ]
+  },
+  {
+    "paper_id": "5e0693243c2f",
+    "broad_tags": [
+      "Statistics",
+      "Applied Mathematics"
+    ],
+    "specific_tags": [
+      "Nonparametric Density Estimation",
+      "Directional Statistics",
+      "Spherical Data Analysis",
+      "Circular Data Analysis",
+      "Rate-Optimal Estimators",
+      "Closed-Form Probability Estimation"
+    ]
+  },
+  {
+    "paper_id": "91da7510daf7",
+    "broad_tags": [
+      "Mathematics"
+    ],
+    "specific_tags": [
+      "Triebel-Lizorkin Spaces",
+      "Besov Spaces",
+      "Metric Measure Spaces",
+      "Embedding Theorems",
+      "Self-Adjoint Operators",
+      "Gaussian Heat Kernel Localization",
+      "Riemannian Manifolds"
+    ]
+  },
+  {
+    "paper_id": "82e0c66ebcb1",
+    "broad_tags": [
+      "Statistics",
+      "Applied Mathematics"
+    ],
+    "specific_tags": [
+      "Gaussian Random Fields",
+      "Product of Spheres",
+      "Karhunen-Loève Expansion",
+      "Hölder Continuity",
+      "Bayesian Spatial-Temporal Modeling",
+      "Covariance Function Approximation",
+      "Wind Speed and Cloud Cover Data"
+    ]
+  },
+  {
+    "paper_id": "aa69b867198c",
+    "broad_tags": [
+      "Cybersecurity",
+      "Software Engineering",
+      "Psychology"
+    ],
+    "specific_tags": [
+      "Secure Coding",
+      "Software Vulnerabilities",
+      "Cognitive Blindspots",
+      "Dual Processing Theory",
+      "Cognitive Reflection Test",
+      "Developer Mental Models",
+      "Preregistered Empirical Study"
+    ]
+  },
+  {
+    "paper_id": "02bfb6b2a1ed",
+    "broad_tags": [
+      "Cybersecurity",
+      "Software Engineering"
+    ],
+    "specific_tags": [
+      "Adaptive Authentication",
+      "Requirements Engineering",
+      "Contextual Goal Modeling",
+      "Extended Feature Modeling",
+      "Fuzzy Causal Networks",
+      "Context-Aware Security",
+      "Internet of Things Security"
+    ]
+  },
+  {
+    "paper_id": "ec2a1ddbc8af",
+    "broad_tags": [
+      "Computer Graphics",
+      "Artificial Intelligence"
+    ],
+    "specific_tags": [
+      "Physically Based Rendering",
+      "Latent Space Rendering",
+      "Image Diffusion Models",
+      "Light Transport Simulation",
+      "Variational Autoencoders",
+      "Differentiable Rendering",
+      "Physically Guided Content Generation"
+    ]
+  },
+  {
+    "paper_id": "06d8bb90ead1",
+    "broad_tags": [
+      "Computer Graphics",
+      "Computer Vision",
+      "Artificial Intelligence"
+    ],
+    "specific_tags": [
+      "3D Neural Stylization",
+      "3D Asset Creation",
+      "Neural Fields",
+      "Mesh Stylization",
+      "Scene Representation",
+      "Neural Style Transfer",
+      "Stylization Benchmarks"
+    ]
+  },
+  {
+    "paper_id": "faff07eb8c0f",
+    "broad_tags": [
+      "Computer Graphics",
+      "Machine Learning",
+      "Applied Mathematics"
+    ],
+    "specific_tags": [
+      "Monte Carlo Integration",
+      "Neural Sequence Transformation",
+      "Convergence Acceleration",
+      "Light Transport Simulation",
+      "Stochastic Sampling",
+      "Numerical Integration"
+    ]
+  },
+  {
+    "paper_id": "ceb585378aef",
+    "broad_tags": [
+      "Health Informatics",
+      "Artificial Intelligence",
+      "AI Ethics"
+    ],
+    "specific_tags": [
+      "Z-Inspection Methodology",
+      "Acute Ischaemic Stroke",
+      "Clinical Decision Support Systems",
+      "Trustworthy AI",
+      "Ethically Aligned Co-Design",
+      "Horizon Europe VALIDATE Project",
+      "Healthcare AI Requirements"
+    ]
+  },
+  {
+    "paper_id": "07eb41a14619",
+    "broad_tags": [
+      "Health Informatics",
+      "Machine Learning",
+      "Medicine"
+    ],
+    "specific_tags": [
+      "Adverse Stroke Outcome Prediction",
+      "Gradient-Boosted Models",
+      "Missing Data Analysis",
+      "Nonclinical Predictors",
+      "NHS SafeHaven Dataset",
+      "SHapley Additive exPlanations",
+      "Model Calibration"
+    ]
+  },
+  {
+    "paper_id": "61e19eca75a8",
+    "broad_tags": [
+      "Artificial Intelligence",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "Knowledge Graphs",
+      "Link Prediction",
+      "Knowledge Graph Embedding Models",
+      "Structural Alignment Hypothesis",
+      "Graph Structure Bias",
+      "Relational Representation Learning"
+    ]
+  },
+  {
+    "paper_id": "7620b8aad3d4",
+    "broad_tags": [
+      "Artificial Intelligence",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "TWIG-I Architecture",
+      "Embedding-Free Link Prediction",
+      "Knowledge Graphs",
+      "Cross-KG Transfer Learning",
+      "Topological Graph Features",
+      "Knowledge Graph Embeddings"
+    ]
+  },
+  {
+    "paper_id": "7aa89a3eb255",
+    "broad_tags": [
+      "Robotics",
+      "Computer Vision",
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "Human-Robot Teaming",
+      "Mutual Performance Monitoring",
+      "Visual Action Recognition",
+      "InHARD Dataset",
+      "Industrial Human Action Recognition",
+      "Team Coordination"
+    ]
+  },
+  {
+    "paper_id": "075ca3587ed7",
+    "broad_tags": [
+      "Natural Language Processing",
+      "Psychology"
+    ],
+    "specific_tags": [
+      "Word2Vec Embeddings",
+      "Emotion Context Analysis",
+      "Reddit Coronavirus Forum",
+      "Psychological Resilience",
+      "Social Media Text Mining",
+      "Affective Computing"
+    ]
+  },
+  {
+    "paper_id": "6e39887065a2",
+    "broad_tags": [
+      "Medicine",
+      "Biostatistics"
+    ],
+    "specific_tags": [
+      "Ischemic Stroke Risk Factors",
+      "Age Proportionality Testing",
+      "Stroke Risk Prediction Modeling",
+      "Framingham Heart Study",
+      "Diastolic Blood Pressure",
+      "Cardiovascular Risk Modeling"
+    ]
+  },
+  {
+    "paper_id": "7dff439bf6e5",
+    "broad_tags": [
+      "Artificial Intelligence",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "Box Embeddings",
+      "Knowledge Graph Question Answering",
+      "Query2box",
+      "Query2Geom",
+      "Attention Deviation Metric",
+      "Semantic-Geometric Alignment",
+      "Attention Mechanisms"
+    ]
+  },
+  {
+    "paper_id": "665c8b09b363",
+    "broad_tags": [
+      "Health Informatics",
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "Mobile Health Applications",
+      "Sociotechnical Design",
+      "COM-B Behaviour Model",
+      "Global South Healthcare",
+      "User Engagement Barriers",
+      "Care Professionals",
+      "Qualitative Interview Analysis"
+    ]
+  },
+  {
+    "paper_id": "06accaa88319",
+    "broad_tags": [
+      "Health Informatics",
+      "Semantic Web"
+    ],
+    "specific_tags": [
+      "WearPGHDProvO Ontology",
+      "PGHDProvO Extension",
+      "Patient-Generated Health Data",
+      "Wearable Devices",
+      "W3C PROV-O Provenance Ontology",
+      "Electronic Health Records"
+    ]
+  },
+  {
+    "paper_id": "a791b835fbb1",
+    "broad_tags": [
+      "Public Health",
+      "Health Informatics",
+      "Medicine"
+    ],
+    "specific_tags": [
+      "Patient Journey Record System",
+      "General Practitioner Visits",
+      "Multi-Morbid Older Adults",
+      "Avoidable Hospitalization",
+      "Biopsychosocial Telemonitoring",
+      "Chronic Disease Management"
+    ]
+  },
+  {
+    "paper_id": "bd09ef59b8b5",
+    "broad_tags": [
+      "Health Informatics",
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "Conversational Agents",
+      "Chronic Disease Management",
+      "Scoping Review",
+      "Health Intervention Personalization",
+      "Electronic Medical Records Integration",
+      "Patient Health Outcomes"
+    ]
+  },
+  {
+    "paper_id": "bea7b26fdc5a",
+    "broad_tags": [
+      "Health Informatics",
+      "Medicine"
+    ],
+    "specific_tags": [
+      "Clinical Prediction Rules",
+      "Ontology-Driven Evidence Modeling",
+      "Primary Care Diagnostics",
+      "TRANSFoRm Project",
+      "Evidence-Based Medicine",
+      "Diagnostic Error Reduction"
+    ]
+  },
+  {
+    "paper_id": "77cfebb0d479",
+    "broad_tags": [
+      "Information Systems",
+      "Health Informatics"
+    ],
+    "specific_tags": [
+      "Elaborated Action Design Research",
+      "Feasibility Study Process",
+      "Precision MS Project",
+      "Technology Adoption Assessment",
+      "Design Requirements",
+      "Data Collection Tools"
+    ]
+  },
+  {
+    "paper_id": "ebb5f332fe63",
+    "broad_tags": [
+      "Artificial Intelligence",
+      "Distributed Systems"
+    ],
+    "specific_tags": [
+      "Open Multi-Agent Systems",
+      "Social Dependence Reasoning",
+      "Self-Adaptive Collaboration",
+      "Constrained Resource Sharing",
+      "Overlapping Agent Groups",
+      "Public Transport Resource Allocation"
+    ]
+  },
+  {
+    "paper_id": "5c0cd874d428",
+    "broad_tags": [
+      "Machine Learning",
+      "Transportation Engineering"
+    ],
+    "specific_tags": [
+      "Travel Time Prediction",
+      "Variational Mode Decomposition",
+      "Multivariate LSTM",
+      "Quantile Regression",
+      "Intelligent Transportation Systems",
+      "Dublin Motorway Loop Detectors",
+      "Prediction Interval Estimation"
+    ]
+  },
+  {
+    "paper_id": "94fd9d4bff08",
+    "broad_tags": [
+      "Machine Learning",
+      "Health Informatics"
+    ],
+    "specific_tags": [
+      "Coronary Heart Disease Prediction",
+      "FGSCare Framework",
+      "Feature Selection",
+      "Grid Search Optimization",
+      "Medical Risk Factors",
+      "Model Interpretability"
+    ]
+  },
+  {
+    "paper_id": "954560e33c8f",
+    "broad_tags": [
+      "Networks & IoT"
+    ],
+    "specific_tags": [
+      "Wireless Sensor Networks",
+      "Unstable Path Routing",
+      "Opportunistic Data Forwarding",
+      "Urban Sensor Networks",
+      "Sink Congestion Mitigation",
+      "Fault Tolerance",
+      "Energy Consumption Reduction"
+    ]
+  },
+  {
+    "paper_id": "83fb241d4352",
+    "broad_tags": [
+      "Artificial Intelligence",
+      "Robotics",
+      "Transportation Engineering"
+    ],
+    "specific_tags": [
+      "Connected and Autonomous Vehicles",
+      "Multi-Agent Reinforcement Learning",
+      "Safe Lane Changing",
+      "Autonomous Motion Control",
+      "Inter-Vehicle Communication",
+      "RL Safety Methods"
+    ]
+  },
+  {
+    "paper_id": "f5ec28c45a7b",
+    "broad_tags": [
+      "Cybersecurity",
+      "Networks & IoT"
+    ],
+    "specific_tags": [
+      "Participatory Sensing",
+      "Privacy-Aware Incentivization",
+      "Anonymous Data Submission",
+      "Untraceable Reward Allocation",
+      "Peer-to-Peer Exchange Platform",
+      "Adaptive Reward Computation"
+    ]
+  },
+  {
+    "paper_id": "a88c183da5ab",
+    "broad_tags": [
+      "Networks & IoT",
+      "Urban Planning"
+    ],
+    "specific_tags": [
+      "CityWatch Framework",
+      "Urban-Scale Sensor Networks",
+      "Smart City Data Dissemination",
+      "Dublin Smart City Testbed",
+      "Fixed and Mobile Sensing",
+      "Stakeholder Co-Design"
+    ]
+  },
+  {
+    "paper_id": "07ed7bc81c85",
+    "broad_tags": [
+      "Software Engineering",
+      "Robotics",
+      "Transportation Engineering"
+    ],
+    "specific_tags": [
+      "Autonomous Vehicles",
+      "Mixed Traffic Control",
+      "Dynamic Software Product Lines",
+      "Car-Following Models",
+      "Distributed Model Predictive Control",
+      "Runtime Context Reconfiguration",
+      "Weather-Adaptive Driving"
+    ]
+  },
+  {
+    "paper_id": "9144dad1e09c",
+    "broad_tags": [
+      "Computer Vision",
+      "Human-Computer Interaction",
+      "Networks & IoT"
+    ],
+    "specific_tags": [
+      "Human Activity Recognition",
+      "Action Primitives",
+      "Activities of Daily Living",
+      "Ambient Assisted Living",
+      "Body and Arm Motion Primitives",
+      "Object Usage Primitives",
+      "Wearable Sensing"
+    ]
+  },
+  {
+    "paper_id": "623529767d15",
+    "broad_tags": [
+      "Human-Computer Interaction",
+      "Psychology",
+      "Management & Organizational Behavior"
+    ],
+    "specific_tags": [
+      "AI Managers",
+      "Algorithmic Gender Bias",
+      "Anthropomorphism in AI",
+      "Randomized Controlled Trials",
+      "Workplace Leadership Perception",
+      "Award Allocation Decisions"
+    ]
+  },
+  {
+    "paper_id": "45864c5cae15",
+    "broad_tags": [
+      "Health Informatics",
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "Conversational Agents",
+      "Healthcare and Well-Being",
+      "Thematic Analysis",
+      "ACM CHI 2020 Workshop",
+      "Domain Information Integration",
+      "Health Coaching",
+      "Older Adult Care"
+    ]
+  },
+  {
+    "paper_id": "44a60e03b952",
+    "broad_tags": [
+      "Health Informatics",
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "Conversational Agents",
+      "Healthcare and Well-Being",
+      "Thematic Analysis",
+      "ACM CHI 2020 Workshop",
+      "Domain Information Integration",
+      "User-System Interaction",
+      "Health Coaching"
+    ]
+  },
+  {
+    "paper_id": "4b8464e3cb7e",
+    "broad_tags": [
+      "Artificial Intelligence",
+      "Semantic Web",
+      "EU Law"
+    ],
+    "specific_tags": [
+      "Data Quality Vocabulary",
+      "EU AI Act",
+      "ISO/IEC DIS 25059",
+      "AI Quality Documentation",
+      "Semantic Web Standards",
+      "AI Quality Taxonomies",
+      "Data Space Interoperability"
+    ]
+  },
+  {
+    "paper_id": "039f49bcd5ac",
+    "broad_tags": [
+      "Data Protection & Privacy Law",
+      "EU Law"
+    ],
+    "specific_tags": [
+      "General Data Protection Regulation",
+      "EU AI Act",
+      "Data Protection Impact Assessment",
+      "Fundamental Rights Impact Assessment",
+      "National Data Protection Authorities",
+      "High-Risk AI Systems",
+      "Regulatory Harmonisation"
+    ]
+  },
+  {
+    "paper_id": "960127bb1755",
+    "broad_tags": [
+      "EU Law",
+      "Political Science",
+      "Natural Language Processing"
+    ],
+    "specific_tags": [
+      "EU AI Governance",
+      "EU AI Act",
+      "HLEG Ethics Guidelines",
+      "BERTopic Topic Modeling",
+      "Qualitative Thematic Analysis",
+      "Trustworthy AI Policy"
+    ]
+  },
+  {
+    "paper_id": "6d2bcadc6d36",
+    "broad_tags": [
+      "Artificial Intelligence",
+      "EU Law",
+      "Semantic Web"
+    ],
+    "specific_tags": [
+      "EU AI Act Compliance",
+      "AI Risk Ontology",
+      "Vocabulary of AI Risks",
+      "AI Use Policy Profile",
+      "AI Catalogue Vocabulary",
+      "SPARQL Technical Documentation Queries",
+      "FAIR Data Principles"
+    ]
+  },
+  {
+    "paper_id": "25aee50d5954",
+    "broad_tags": [
+      "EU Law",
+      "Artificial Intelligence"
+    ],
+    "specific_tags": [
+      "EU AI Act",
+      "Harmonized Standards",
+      "Knowledge Graph Mapping",
+      "Regulatory Compliance",
+      "High-Risk AI Systems",
+      "Trustworthy AI Standards",
+      "SME Compliance"
+    ]
+  },
+  {
+    "paper_id": "d66f02637fc3",
+    "broad_tags": [
+      "Artificial Intelligence",
+      "EU Law",
+      "Semantic Web"
+    ],
+    "specific_tags": [
+      "AI Cards Framework",
+      "EU AI Act",
+      "AI Risk Management Documentation",
+      "High-Risk AI Systems",
+      "Machine-Readable Specifications",
+      "Semantic Web Interoperability",
+      "AI Value Chain"
+    ]
+  },
+  {
+    "paper_id": "289ea9269d0a",
+    "broad_tags": [
+      "EU Law",
+      "Artificial Intelligence"
+    ],
+    "specific_tags": [
+      "EU AI Act",
+      "Assessment List for Trustworthy AI",
+      "ISO/IEC 42001",
+      "Upper-Level Ontology",
+      "RDF Resource Graph",
+      "AI Governance Standards",
+      "Semantic Interoperability"
+    ]
+  },
+  {
+    "paper_id": "f4ade166e2ca",
+    "broad_tags": [
+      "Distributed Systems",
+      "Artificial Intelligence",
+      "Software Engineering"
+    ],
+    "specific_tags": [
+      "ATLAS Go Framework",
+      "Ride-Hailing and Food Delivery",
+      "Digital Twin Simulation",
+      "Monolith-to-Microservices Adaptation",
+      "Binary Integer Programming",
+      "LSTM Demand Forecasting",
+      "Reinforcement Learning Dispatch"
+    ]
+  },
+  {
+    "paper_id": "8aa2842ec5c3",
+    "broad_tags": [
+      "Distributed Systems",
+      "Software Engineering",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "ATLAS Architecture System",
+      "Adaptive Cloud Systems",
+      "Monolith-Microservices Switching",
+      "LSTM Traffic Forecasting",
+      "Isolation Forest Anomaly Detection",
+      "Binary Optimization",
+      "Self-Healing Protocols"
+    ]
+  },
+  {
+    "paper_id": "dc94f41b3b66",
+    "broad_tags": [
+      "Cybersecurity",
+      "Physics"
+    ],
+    "specific_tags": [
+      "Quantum Key Distribution",
+      "ModPhase-8 Architecture",
+      "Eight-State Time-Bin Modulation",
+      "Adaptive Homodyne-Heterodyne Detection",
+      "Phase-Encoded Quantum Signals",
+      "Eavesdropper State Discrimination"
+    ]
+  },
+  {
+    "paper_id": "8adf2cccdcab",
+    "broad_tags": [
+      "Distributed Systems",
+      "Software Engineering",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "ATLAS Architecture System",
+      "E-Commerce Traffic Surges",
+      "Adaptive Web Architecture",
+      "Monolithic-Microservices Transformation",
+      "Operational Telemetry Analysis",
+      "Predictive Failure Detection"
+    ]
+  },
+  {
+    "paper_id": "d5d47960f5fd",
+    "broad_tags": [
+      "Chemistry",
+      "Pharmacology",
+      "Education"
+    ],
+    "specific_tags": [
+      "Drug-Drug Interactions",
+      "Alcohol-Medication Interactions",
+      "Active Ingredient Duplication",
+      "Drug Metabolism Chemistry",
+      "Balanced Chemical Equations",
+      "Science Education"
+    ]
+  },
+  {
+    "paper_id": "9c96f7a69f2f",
+    "broad_tags": [
+      "Education",
+      "Fashion & Textile Design"
+    ],
+    "specific_tags": [
+      "Garment Pattern Drafting",
+      "Formula-Based Pattern Making",
+      "Body Measurement Techniques",
+      "Tailoring Instruction",
+      "Stitching Error Correction",
+      "Early Childhood Clothing Patterns"
+    ]
+  },
+  {
+    "paper_id": "1b8c2ca3a097",
+    "broad_tags": [
+      "Electrical Engineering",
+      "Occupational Health & Safety"
+    ],
+    "specific_tags": [
+      "FluxGuard Wristband",
+      "High-Voltage Substation Safety",
+      "Magnetic Flux Sensing",
+      "Haptic Warning Navigation",
+      "Hall-Effect Magnetometer",
+      "Tunnelling-Magnetoresistive Bridge",
+      "Ultrasonic Corona Detection"
+    ]
+  },
+  {
+    "paper_id": "3b304a59e70e",
+    "broad_tags": [
+      "Networks & IoT",
+      "Cybersecurity",
+      "Artificial Intelligence"
+    ],
+    "specific_tags": [
+      "AI-Native 6G Networks",
+      "O-RAN Orchestration",
+      "RIC Control-Loop Scheduling",
+      "Joint Radio-Compute Slicing",
+      "Robust Federated Learning",
+      "Confidential Edge Inference",
+      "Post-Quantum Cryptography"
+    ]
+  },
+  {
+    "paper_id": "4f1e2bf5b535",
+    "broad_tags": [
+      "Bioinformatics",
+      "Machine Learning",
+      "Medicine"
+    ],
+    "specific_tags": [
+      "Cancer Subtype Classification",
+      "RNA Sequencing",
+      "Explainable AI",
+      "Deep Learning",
+      "BARRA:CuRDa Database",
+      "Gene Expression Biomarkers"
+    ]
+  },
+  {
+    "paper_id": "409750127f18",
+    "broad_tags": [
+      "Data Visualization",
+      "Applied Mathematics"
+    ],
+    "specific_tags": [
+      "Multidimensional Projections",
+      "High-Dimensional Data Visualization",
+      "Dimensionality Reduction",
+      "Laplacian Matrices",
+      "Kullback-Leibler Divergence",
+      "Euclidean and Cosine Distance"
+    ]
+  },
+  {
+    "paper_id": "09611c185770",
+    "broad_tags": [
+      "Law",
+      "Indigenous Studies"
+    ],
+    "specific_tags": [
+      "Australian Burial Disputes",
+      "Private Law Doctrine",
+      "Indigenous Legal Rights",
+      "Colonialism and Law",
+      "Necroresistance",
+      "Decolonial Legal Scholarship"
+    ]
+  },
+  {
+    "paper_id": "272e4a943413",
+    "broad_tags": [
+      "Sociology",
+      "Cultural Studies"
+    ],
+    "specific_tags": [
+      "Blue Death Studies",
+      "Water-Corpse Interface",
+      "Alkaline Hydrolysis",
+      "Sea Drownings",
+      "Cryopreservation",
+      "Body Retrievability"
+    ]
+  },
+  {
+    "paper_id": "e28029c08b6f",
+    "broad_tags": [
+      "Human Rights Law",
+      "Criminal Law & Criminology"
+    ],
+    "specific_tags": [
+      "Remote Court Hearings",
+      "Children's Human Rights",
+      "Youth Criminal Justice",
+      "Court Digitalisation",
+      "Digital Divide",
+      "Equality Impact Assessments",
+      "European Justice Systems"
+    ]
+  },
+  {
+    "paper_id": "35baff121d3c",
+    "broad_tags": [
+      "Human Rights Law",
+      "Technology Law"
+    ],
+    "specific_tags": [
+      "Children's Human Rights",
+      "AI Regulation",
+      "Best Interests of the Child",
+      "Child Participation",
+      "Privacy and Freedom of Expression",
+      "Evolving Capacities"
+    ]
+  },
+  {
+    "paper_id": "eb6680dd0d04",
+    "broad_tags": [
+      "Human Rights Law",
+      "International Law",
+      "Corporate Law"
+    ],
+    "specific_tags": [
+      "Business and Human Rights",
+      "Transnational Corporations",
+      "Protect, Respect and Remedy Framework",
+      "UN Human Rights Council",
+      "John Ruggie Report",
+      "Corporate Human Rights Accountability"
+    ]
+  },
+  {
+    "paper_id": "56413dd29ebf",
+    "broad_tags": [
+      "Corporate Law",
+      "Labor & Employment Law"
+    ],
+    "specific_tags": [
+      "Irish Company Law",
+      "UK Company Law",
+      "Corporate Social Responsibility",
+      "Employee Stakeholder Interests",
+      "Directors' Duties",
+      "Legal Enforceability"
+    ]
+  },
+  {
+    "paper_id": "7faa4417de5b",
+    "broad_tags": [
+      "Geotechnical Engineering",
+      "Continuum Mechanics"
+    ],
+    "specific_tags": [
+      "Elliptical Underground Excavation",
+      "Couple-Stress Rock Mass",
+      "Rigid Tunnel Lining",
+      "Rock Mass Creep",
+      "Stress-Strain Stability Analysis",
+      "Loss-of-Stability Zones"
+    ]
+  },
+  {
+    "paper_id": "19edf4f5a412",
+    "broad_tags": [
+      "High-Performance Computing",
+      "Computer Architecture"
+    ],
+    "specific_tags": [
+      "Energy-Efficient Parallel Computing",
+      "Heterogeneous HPC Platforms",
+      "Application-Level Energy Optimization",
+      "Bi-Objective Energy-Performance Optimization",
+      "Component-Level Energy Measurement",
+      "Multicore CPU and GPU Architectures"
+    ]
+  },
+  {
+    "paper_id": "0387fb7b6173",
+    "broad_tags": [
+      "High-Performance Computing",
+      "Statistics"
+    ],
+    "specific_tags": [
+      "Application Energy Profiles",
+      "Multicore Computing Platforms",
+      "Energy Profile Goodness Measurement",
+      "Workload Distribution Optimization",
+      "Ground-Truth Energy Modeling",
+      "Non-Linear Energy Consumption Trends"
+    ]
+  },
+  {
+    "paper_id": "e66d58355579",
+    "broad_tags": [
+      "High-Performance Computing"
+    ],
+    "specific_tags": [
+      "Dynamic Energy Optimization",
+      "Data Partitioning Algorithm",
+      "Heterogeneous HPC Platforms",
+      "Load-Imbalancing Workload Distribution",
+      "Discrete Dynamic Energy Profiles",
+      "CPU-GPU-Xeon Phi Execution"
+    ]
+  },
+  {
+    "paper_id": "7669b3532867",
+    "broad_tags": [
+      "High-Performance Computing",
+      "Computer Architecture"
+    ],
+    "specific_tags": [
+      "Computing Energy Measurement",
+      "External Power Meters",
+      "On-Chip Power Sensors",
+      "Performance Monitoring Counters",
+      "Energy Predictive Models",
+      "Matrix Multiplication and 2D FFT Benchmarks",
+      "Multicore CPUs and GPUs"
+    ]
+  },
+  {
+    "paper_id": "d3facb162581",
+    "broad_tags": [
+      "Cybersecurity",
+      "Networks & IoT",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "Network Intrusion Detection Systems",
+      "Internet of Things Security",
+      "Multi-Access Edge Computing",
+      "Resource-Constrained IoT Devices",
+      "ML-Based Intrusion Detection",
+      "IoT Security Datasets"
+    ]
+  },
+  {
+    "paper_id": "6596dc2af7fa",
+    "broad_tags": [
+      "Cybersecurity",
+      "Networks & IoT"
+    ],
+    "specific_tags": [
+      "IoT Digital Forensics",
+      "Blockchain Forensic Logging",
+      "Tamper-Proof Evidence Admissibility",
+      "Evidence Contamination Prevention",
+      "Heterogeneous IoT Environments"
+    ]
+  },
+  {
+    "paper_id": "90b9084b16fd",
+    "broad_tags": [
+      "Cybersecurity",
+      "Networks & IoT"
+    ],
+    "specific_tags": [
+      "Multi-Access Edge Computing",
+      "5G Network Security",
+      "Security Vulnerabilities and Countermeasures",
+      "Automated Driving Networks",
+      "Augmented Reality Edge Services",
+      "Machine-Type Communication"
+    ]
+  },
+  {
+    "paper_id": "8c136a843680",
+    "broad_tags": [
+      "Cybersecurity",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "Android Malware Classification",
+      "Modified ResNeXt",
+      "Convolutional Neural Networks",
+      "Malware Fingerprint Visualization",
+      "Malware Family Categorization",
+      "Deep Learning Regularization"
+    ]
+  },
+  {
+    "paper_id": "d6a097496d87",
+    "broad_tags": [
+      "Networks & IoT",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "Network Traffic Prediction",
+      "Network Traffic Monitoring and Analysis",
+      "Statistical Traffic Models",
+      "ML-Based Traffic Forecasting",
+      "IoT and 6G Network Load",
+      "Big Data Networking"
+    ]
+  },
+  {
+    "paper_id": "86c3827c542c",
+    "broad_tags": [
+      "Cybersecurity",
+      "Software Engineering"
+    ],
+    "specific_tags": [
+      "Web Application Penetration Testing",
+      "Automated Vulnerability Assessment Tools",
+      "Empirical Tool Comparison",
+      "Benchmarking Framework",
+      "Web Security Vulnerabilities"
+    ]
+  },
+  {
+    "paper_id": "8fdbf9ded42a",
+    "broad_tags": [
+      "Public Health",
+      "International Law"
+    ],
+    "specific_tags": [
+      "Gambling Regulation",
+      "Framework Convention on Tobacco Control",
+      "Tobacco Control Norms",
+      "Lancet Public Health Commission on Gambling",
+      "Commercial Lifestyle Risk Governance",
+      "Marketing and Sponsorship Restrictions"
+    ]
+  },
+  {
+    "paper_id": "39a0e798b852",
+    "broad_tags": [
+      "Public Health",
+      "Media & Communication Studies"
+    ],
+    "specific_tags": [
+      "Gambling Advertising",
+      "Meta Ad Library",
+      "EU Digital Services Act",
+      "Gender Targeting Disparities",
+      "Irish Remote Betting Licensees",
+      "Social Media Ad Reach",
+      "Demographic Impression Analysis"
+    ]
+  },
+  {
+    "paper_id": "9c968d2a467f",
+    "broad_tags": [
+      "EU Law",
+      "Consumer Protection Law"
+    ],
+    "specific_tags": [
+      "Video Game Loot Boxes",
+      "EU Unfair Commercial Practices Directive",
+      "Quasi-Gambling Regulation",
+      "In-Game Purchasing Systems",
+      "Gambling Law vs Consumer Protection",
+      "Player Protection Paradigm"
+    ]
+  },
+  {
+    "paper_id": "7c4d8087e2a3",
+    "broad_tags": [
+      "Food Science",
+      "Agricultural Science"
+    ],
+    "specific_tags": [
+      "Pasture-Based Dairy Systems",
+      "Bovine Milk and Cheese Flavour",
+      "Beta-Carotene Biomarker",
+      "Omega-3 Fatty Acids",
+      "Polyunsaturated Fatty Acid Oxidation",
+      "Sensory Evaluation",
+      "Cheese Ripening and Pasteurization"
+    ]
+  }
+]

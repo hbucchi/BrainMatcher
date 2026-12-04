@@ -247,19 +247,27 @@
               <div class="paper-meta">
                 ${[pp.y, pp.v].filter(Boolean).map(esc).join(" · ") || "Published Work"}
               </div>
-              ${pp.a ? `<p class="paper-abstract">${esc(pp.a)}</p>` : `<p class="paper-abstract" style="font-style:italic;">Abstract not publicly indexed in Crossref for this DOI.</p>`}
-              <div class="paper-tag-row">
-                <span class="paper-tag-label">3 Broad Tags</span>
+              ${pp.a ? `<p class="paper-abstract">${esc(pp.a)}</p>` : `<p class="paper-abstract" style="font-style:italic;">Abstract not publicly indexed — no tags assumed.</p>`}
+              ${
+                pp.b && pp.b.length > 0
+                  ? `<div class="paper-tag-row">
+                <span class="paper-tag-label">Broad Tags</span>
                 <div class="tags-section">
-                  ${(pp.b || []).map((t) => `<button type="button" class="tag-broad" data-drawer-broad="${esc(t)}">${esc(t)}</button>`).join("")}
+                  ${pp.b.map((t) => `<button type="button" class="tag-broad" data-drawer-broad="${esc(t)}">${esc(t)}</button>`).join("")}
                 </div>
-              </div>
-              <div class="paper-tag-row">
-                <span class="paper-tag-label">7 Specific Tags</span>
+              </div>`
+                  : ""
+              }
+              ${
+                pp.s && pp.s.length > 0
+                  ? `<div class="paper-tag-row">
+                <span class="paper-tag-label">Specific Tags</span>
                 <div class="tags-section">
-                  ${(pp.s || []).map((t) => `<button type="button" class="tag-specific" data-drawer-spec="${esc(t)}">${esc(t)}</button>`).join("")}
+                  ${pp.s.map((t) => `<button type="button" class="tag-specific" data-drawer-spec="${esc(t)}">${esc(t)}</button>`).join("")}
                 </div>
-              </div>
+              </div>`
+                  : ""
+              }
             </div>
           `
             )

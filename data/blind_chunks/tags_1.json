@@ -1,0 +1,905 @@
+[
+  {
+    "paper_id": "b01ac5f8a75d",
+    "broad_tags": ["EU Law", "Constitutional Law", "Political Science"],
+    "specific_tags": [
+      "Brexit",
+      "Parliamentary Sovereignty",
+      "Digital Sovereignism",
+      "Euroscepticism",
+      "UK-EU Relations",
+      "EU Supremacy"
+    ]
+  },
+  {
+    "paper_id": "e55cfd609aea",
+    "broad_tags": ["Data Protection & Privacy Law", "EU Law", "Socio-Legal Studies"],
+    "specific_tags": [
+      "COVID-19 Digital Technologies",
+      "Privacy Attitudes",
+      "Personal Data Sharing",
+      "Institutional Mistrust",
+      "EU Fundamental Rights",
+      "Formal Legality vs. Legal Reality",
+      "Irish Data Protection"
+    ]
+  },
+  {
+    "paper_id": "97aab065c043",
+    "broad_tags": ["Constitutional Law", "Law & Technology"],
+    "specific_tags": [
+      "Digital Constitutionalism",
+      "Constitutionalisation of the Digital Environment",
+      "Digital Technology Regulation",
+      "Constitutional Theory",
+      "Normative Countermeasures"
+    ]
+  },
+  {
+    "paper_id": "6f00742cf11c",
+    "broad_tags": ["Data Protection & Privacy Law", "EU Law"],
+    "specific_tags": [
+      "Post-Brexit Data Protection",
+      "EU-UK Trade and Cooperation Agreement",
+      "EU Adequacy Decisions",
+      "Cross-Border Data Transfers",
+      "CJEU Case Law",
+      "Data Retention",
+      "UK National Security Law"
+    ]
+  },
+  {
+    "paper_id": "e9a84af7cf33",
+    "broad_tags": ["International Law", "Constitutional Law", "Law & Technology"],
+    "specific_tags": [
+      "Digital Constitutionalisation",
+      "Digital Ecosystem Governance",
+      "Multilevel Constitutionalism",
+      "International Law Theory",
+      "Private Actor Regulation",
+      "Fragmented Constitutional Norms"
+    ]
+  },
+  {
+    "paper_id": "bee84a8f322a",
+    "broad_tags": ["Political Science"],
+    "specific_tags": [
+      "2018 Irish Abortion Referendum",
+      "Voter Mobilisation",
+      "Referendum Campaign Effects",
+      "Voter Turnout",
+      "Electoral Composition Effects",
+      "Irish Politics"
+    ]
+  },
+  {
+    "paper_id": "458c0ab78213",
+    "broad_tags": ["Political Science"],
+    "specific_tags": [
+      "2024 European Parliament Elections",
+      "Irish Elections",
+      "Immigration Politics",
+      "Populist Ethnonationalist Parties",
+      "Ukrainian Refugees in Ireland",
+      "Asylum Policy"
+    ]
+  },
+  {
+    "paper_id": "3b8713d0c09c",
+    "broad_tags": ["Political Science"],
+    "specific_tags": [
+      "Deliberative Democracy",
+      "Citizens' Assemblies",
+      "Opinion Change",
+      "Quasi-Experimental Design",
+      "Information vs. Deliberation Effects",
+      "Irish Citizens' Assembly"
+    ]
+  },
+  {
+    "paper_id": "ff184eb2a2cb",
+    "broad_tags": ["Environmental Law", "EU Law", "Political Science"],
+    "specific_tags": [
+      "EU Climate Governance",
+      "European Green Deal",
+      "Climate Justice",
+      "Sustainability Transitions",
+      "EU Institutional Dynamics",
+      "Urgency vs. Fairness in Climate Policy"
+    ]
+  },
+  {
+    "paper_id": "1ffa93edecad",
+    "broad_tags": ["Environmental Studies", "Political Science", "Education"],
+    "specific_tags": [
+      "Youth Environmental Action",
+      "Participatory Evaluation",
+      "Citizens' Assembly on Biodiversity Loss",
+      "Co-Creation of Educational Resources",
+      "Democratic Innovations",
+      "Child and Youth Participation"
+    ]
+  },
+  {
+    "paper_id": "48b1a75fc750",
+    "broad_tags": ["Political Science", "Environmental Policy"],
+    "specific_tags": [
+      "EU Climate Policy",
+      "European Green Deal",
+      "Climate Neutrality 2050",
+      "Just Transition",
+      "New Institutionalism",
+      "Politicization of Climate Governance",
+      "Emissions Trading"
+    ]
+  },
+  {
+    "paper_id": "68d71a46e046",
+    "broad_tags": ["Political Science", "Environmental Policy"],
+    "specific_tags": [
+      "European Green Deal",
+      "EU Climate Governance",
+      "Governance Turbulence",
+      "Climate Neutrality 2050",
+      "Multilevel Policymaking"
+    ]
+  },
+  {
+    "paper_id": "8b52513c8d15",
+    "broad_tags": ["Political Science", "Environmental Policy"],
+    "specific_tags": [
+      "Deliberative Mini-Publics",
+      "Climate Citizens' Assemblies",
+      "Irish and French Climate Assemblies",
+      "European Green Deal",
+      "Governance Turbulence",
+      "Climate Transition Governance"
+    ]
+  },
+  {
+    "paper_id": "0ab293b8d249",
+    "broad_tags": ["Public Administration & Policy", "Environmental Policy"],
+    "specific_tags": [
+      "Policy Implementation Networks",
+      "Ireland Climate Action Plan 2019",
+      "Multilevel Climate Governance",
+      "Network Administrative Organisation",
+      "Social Network Analysis",
+      "Cross-Sectoral Collaboration"
+    ]
+  },
+  {
+    "paper_id": "b244c1182aa5",
+    "broad_tags": ["Environmental Policy", "Environmental Law"],
+    "specific_tags": [
+      "EU 2030 Climate and Energy Policy Framework",
+      "Paris Agreement Ratchet Mechanism",
+      "Nationally Determined Contributions",
+      "UK Climate Change Act Carbon Budgets",
+      "Carbon Emissions Reduction",
+      "Policy Adaptability vs. Certainty"
+    ]
+  },
+  {
+    "paper_id": "505a6b6d7c90",
+    "broad_tags": ["Political Science", "Gender Studies"],
+    "specific_tags": [
+      "Egyptian Muslim Brotherhood",
+      "Muslim Sisterhood",
+      "Post-2013 Egypt",
+      "Gender Reforms in Islamist Movements",
+      "Intra-Movement Pluralism",
+      "Women in Political Islam"
+    ]
+  },
+  {
+    "paper_id": "b9027b83e99a",
+    "broad_tags": ["Political Science"],
+    "specific_tags": [
+      "Egyptian Muslim Brotherhood",
+      "Post-2013 Military Coup",
+      "State Repression",
+      "Nonviolent vs. Violent Resistance",
+      "Political Radicalization",
+      "Islamist Movements"
+    ]
+  },
+  {
+    "paper_id": "72c45f103c99",
+    "broad_tags": ["Environmental Law"],
+    "specific_tags": [
+      "Climate Change Litigation",
+      "Carbon Sinks",
+      "Land-Use Sector Emissions",
+      "Finnish and German Climate Lawsuits",
+      "ICJ Climate Advisory Opinion",
+      "Statutory Climate Obligations"
+    ]
+  },
+  {
+    "paper_id": "5693e1634b57",
+    "broad_tags": ["Environmental Law", "EU Law"],
+    "specific_tags": [
+      "Coyne v. An Bord Pleanála",
+      "EU EIA Directive",
+      "Indirect Climate Impacts",
+      "Data Centre Emissions",
+      "Irish Planning Law",
+      "Environmental Impact Assessment"
+    ]
+  },
+  {
+    "paper_id": "7450e4ffbd29",
+    "broad_tags": ["International Relations", "Security Studies"],
+    "specific_tags": [
+      "US Force Projection",
+      "Bagram Air Base",
+      "Taliban Diplomacy",
+      "Multipolar Geopolitics",
+      "Great-Power Competition",
+      "Afghanistan Foreign Policy"
+    ]
+  },
+  {
+    "paper_id": "c57035c90719",
+    "broad_tags": ["International Relations"],
+    "specific_tags": [
+      "China Foreign Policy",
+      "UN General Assembly Emergency Sessions",
+      "Ukraine War Diplomacy",
+      "Securitisation Theory",
+      "Desecuritisation",
+      "China-Russia Strategic Partnership",
+      "Global South Diplomacy"
+    ]
+  },
+  {
+    "paper_id": "d016b88ac139",
+    "broad_tags": ["Human Geography", "Environmental Studies"],
+    "specific_tags": [
+      "Sustainability Transitions",
+      "Futures Thinking",
+      "Fairer Futuring",
+      "Power and Participation",
+      "Nature-Society Relations",
+      "Critical Geography"
+    ]
+  },
+  {
+    "paper_id": "e1fdf790c018",
+    "broad_tags": ["Sociology", "Gender Studies", "Social Policy"],
+    "specific_tags": [
+      "Gender-Based Violence",
+      "Migrant Women in Ireland",
+      "Housing Insecurity",
+      "Racial Neoliberalism",
+      "Irish National Strategy on DSGBV",
+      "Structural Barriers to Support Services"
+    ]
+  },
+  {
+    "paper_id": "54c27e634735",
+    "broad_tags": ["Food Science", "Analytical Chemistry"],
+    "specific_tags": [
+      "Immunoassay Design",
+      "Food Safety Analysis",
+      "Antibody Recognition Elements",
+      "Foodborne Pathogen Detection",
+      "Matrix Effects",
+      "Sample Preparation"
+    ]
+  },
+  {
+    "paper_id": "c7c446c600a4",
+    "broad_tags": ["Analytical Chemistry", "Biomedical Engineering", "Environmental Science"],
+    "specific_tags": [
+      "Lab-On-A-Disc Microfluidics",
+      "Algal Toxin Detection",
+      "Microcystin-LR",
+      "Saxitoxin and Domoic Acid",
+      "Recombinant Antibody Immunofluorescence",
+      "LED-Photodiode Optical Sensing",
+      "Point-of-Need Water Monitoring"
+    ]
+  },
+  {
+    "paper_id": "21434e6f0298",
+    "broad_tags": ["Biochemistry", "Chemistry"],
+    "specific_tags": [
+      "Protein Engineering",
+      "Artificial Chemical Nucleases",
+      "Copper(II)-bis-1,10-Phenanthroline Complex"
+    ]
+  },
+  {
+    "paper_id": "fce2217670ff",
+    "broad_tags": ["Political Science", "Political Economy"],
+    "specific_tags": [
+      "Political Finance",
+      "Corporate Political Donations",
+      "UK Conservative Party",
+      "Economic Nationalism",
+      "Party Identification",
+      "Policy Space Shifts"
+    ]
+  },
+  {
+    "paper_id": "6ff644caf7bb",
+    "broad_tags": ["Political Science"],
+    "specific_tags": [
+      "Semi-Presidentialism",
+      "Political Cohabitation",
+      "Premier-Presidential Systems",
+      "Executive-Legislative Relations",
+      "Comparative Constitutional Institutions"
+    ]
+  },
+  {
+    "paper_id": "f2e4f9910389",
+    "broad_tags": ["Political Science", "Political Economy"],
+    "specific_tags": [
+      "Public Funding of Political Parties",
+      "Political Corruption",
+      "Post-Communist Democracies",
+      "State Party Subsidies",
+      "Informal Business Payments"
+    ]
+  },
+  {
+    "paper_id": "5c78da8f7a8a",
+    "broad_tags": ["Political Economy", "Political Science"],
+    "specific_tags": [
+      "Corporate Political Access",
+      "UK Executive Branch",
+      "Ministerial Meetings",
+      "State Non-Executive Directorships",
+      "Corporate Lobbying",
+      "Firm Financial Performance"
+    ]
+  },
+  {
+    "paper_id": "a94470371427",
+    "broad_tags": ["Political Economy", "Political Science"],
+    "specific_tags": [
+      "Party-Firm Relations",
+      "Corporate Lobbying",
+      "Political Exclusivity",
+      "Party Competition",
+      "Polish Political Economy"
+    ]
+  },
+  {
+    "paper_id": "450ad0e32929",
+    "broad_tags": ["Economics", "Political Economy"],
+    "specific_tags": [
+      "Eurozone Debt Crisis",
+      "Fiscal Austerity",
+      "Sovereign Bond Yields",
+      "Policy Credibility",
+      "Event Study Analysis",
+      "Fiscal Policy"
+    ]
+  },
+  {
+    "paper_id": "e943cae7cb05",
+    "broad_tags": ["Political Science", "EU Law"],
+    "specific_tags": [
+      "Brexit",
+      "Northern Ireland Protocol",
+      "Northern Ireland Peace Process",
+      "Belfast/Good Friday Agreement",
+      "EU-UK Trade and Cooperation Agreement",
+      "UK Constitutional Politics"
+    ]
+  },
+  {
+    "paper_id": "3edd55822f36",
+    "broad_tags": ["Political Science"],
+    "specific_tags": [
+      "Sinn Féin",
+      "Northern Ireland Peace Process",
+      "Irish Republicanism",
+      "Radical Party Moderation",
+      "Civic Republicanism",
+      "Comparative Party Politics"
+    ]
+  },
+  {
+    "paper_id": "539467120b00",
+    "broad_tags": ["Political Science", "International Relations"],
+    "specific_tags": [
+      "Irish Nationalism",
+      "Israel-Palestinian Conflict",
+      "Sinn Féin",
+      "Northern Ireland Conflict",
+      "Irish Foreign Policy",
+      "Conflict Comparison"
+    ]
+  },
+  {
+    "paper_id": "289f98492a8b",
+    "broad_tags": ["International Relations"],
+    "specific_tags": [
+      "Post-9/11 US Foreign Policy",
+      "US Unilateralism",
+      "International Governance",
+      "United Nations",
+      "Iraq War",
+      "International Criminal Court"
+    ]
+  },
+  {
+    "paper_id": "d5ef463d5512",
+    "broad_tags": ["Political Science", "International Relations"],
+    "specific_tags": [
+      "World Government",
+      "Global Governance",
+      "International Survey Experiment",
+      "Public Opinion on Global Institutions",
+      "Democratic Global Governance",
+      "Climate Change Governance"
+    ]
+  },
+  {
+    "paper_id": "3ae35666b815",
+    "broad_tags": ["International Relations"],
+    "specific_tags": [
+      "India-Nepal Border Dispute",
+      "Limpiyadhura-Kalapani-Lipu Lekh",
+      "China-Nepal Relations",
+      "India-China Line of Actual Control",
+      "South Asian Geopolitics"
+    ]
+  },
+  {
+    "paper_id": "50e6d7222eb6",
+    "broad_tags": ["Development Economics", "Finance"],
+    "specific_tags": [
+      "Financial Inclusion",
+      "Microfinance in India",
+      "High-Interest Micro-Credit",
+      "Group-Based Lending",
+      "Global Findex Database",
+      "BRICS Financial Development"
+    ]
+  },
+  {
+    "paper_id": "83cf1327ec7f",
+    "broad_tags": ["Public Administration & Policy", "Development Studies"],
+    "specific_tags": [
+      "Collaborative Governance",
+      "UN Sustainable Development Goals",
+      "Cross-Sector Partnerships",
+      "Smallholder Farmers",
+      "Agricultural Global Value Chains",
+      "Southeast Asia Development"
+    ]
+  },
+  {
+    "paper_id": "dddfc11a22b4",
+    "broad_tags": ["EU Law", "Constitutional Law", "Political Economy"],
+    "specific_tags": [
+      "Economic and Monetary Union",
+      "Next Generation EU",
+      "EU COVID-19 Economic Response",
+      "EU Economic Governance",
+      "EU Fiscal Power",
+      "EU Constitutional Law"
+    ]
+  },
+  {
+    "paper_id": "f3c0de6917b0",
+    "broad_tags": ["EU Law", "Political Economy"],
+    "specific_tags": [
+      "EU Fiscal Response",
+      "NextGenerationEU",
+      "EU Common Debt",
+      "Russia-Ukraine War",
+      "EU Financial Support for Ukraine"
+    ]
+  },
+  {
+    "paper_id": "57729fdb9675",
+    "broad_tags": ["EU Law", "Constitutional Law"],
+    "specific_tags": [
+      "EU Constitutional Law",
+      "Russia-Ukraine War",
+      "Common Foreign and Security Policy",
+      "Common Security and Defence Policy",
+      "EU Wartime Governance",
+      "EU Enlargement and Reform"
+    ]
+  },
+  {
+    "paper_id": "8cd066dfa268",
+    "broad_tags": ["EU Law", "Political Economy"],
+    "specific_tags": [
+      "EU Fiscal Capacity",
+      "Economic and Monetary Union",
+      "Next Generation EU",
+      "Fiscal Federalism",
+      "Eurozone Governance",
+      "EU Own Resources"
+    ]
+  },
+  {
+    "paper_id": "4ad2da15a165",
+    "broad_tags": ["EU Law", "International Relations"],
+    "specific_tags": [
+      "European Defence Community",
+      "EU Defence Integration",
+      "Transatlantic Relations",
+      "European Security",
+      "EU Constitutional Law"
+    ]
+  },
+  {
+    "paper_id": "ef7a36fbba4c",
+    "broad_tags": ["Public Administration & Policy", "Political Science"],
+    "specific_tags": [
+      "Regulation of Lobbying Act 2015",
+      "Irish Lobbying Regulation",
+      "Public Transparency and Accountability",
+      "Policy Entrepreneurship",
+      "Policy Learning"
+    ]
+  },
+  {
+    "paper_id": "ae8bcb3e80e7",
+    "broad_tags": ["Public Administration & Policy", "Political Science"],
+    "specific_tags": [
+      "Open Government",
+      "Irish Governance Reform",
+      "Freedom of Information Legislation",
+      "Lobbying Regulation",
+      "Ombudsman",
+      "Administrative Secrecy"
+    ]
+  },
+  {
+    "paper_id": "152c2da421ef",
+    "broad_tags": ["Public Administration & Policy", "Political Science"],
+    "specific_tags": [
+      "Lobbying Regulation",
+      "Irish Public Policy",
+      "Government Transparency",
+      "International Regulatory Best Practices",
+      "2008 Irish Economic Crisis"
+    ]
+  },
+  {
+    "paper_id": "e2393a126cd2",
+    "broad_tags": ["Gender Studies"],
+    "specific_tags": [
+      "Intersex Studies",
+      "Global and Local Intersex Issues"
+    ]
+  },
+  {
+    "paper_id": "089cd2dc94d2",
+    "broad_tags": ["International Relations", "Security Studies"],
+    "specific_tags": [
+      "EU Security Identity",
+      "EU Actorness",
+      "Performative Security Practices",
+      "European Foreign Policy",
+      "European Integration"
+    ]
+  },
+  {
+    "paper_id": "6e88dede77bf",
+    "broad_tags": ["Environmental Policy", "Sociology", "Agricultural Studies"],
+    "specific_tags": [
+      "Climate Change Adaptation",
+      "Irish Agriculture",
+      "Just Transition",
+      "Rural-Urban Injustice Narratives",
+      "Farmer Attitudes to Climate Policy",
+      "Narrative Analysis"
+    ]
+  },
+  {
+    "paper_id": "4362b952d5a5",
+    "broad_tags": ["International Relations", "Political Science"],
+    "specific_tags": [
+      "Irish Neutrality",
+      "Critical Social Constructivism",
+      "International Relations Theory",
+      "Public Opinion on Foreign Policy",
+      "National Identity"
+    ]
+  },
+  {
+    "paper_id": "1fe52d9f5b82",
+    "broad_tags": ["International Relations", "Political Science"],
+    "specific_tags": [
+      "Irish Peace Policy",
+      "Foreign Policy Norms",
+      "Irish Neutrality",
+      "UN Peacekeeping",
+      "Elite Socialisation Theory",
+      "Norm Reversal and Elite Corruption"
+    ]
+  },
+  {
+    "paper_id": "07f8713709b1",
+    "broad_tags": ["International Trade Law", "EU Law", "Political Economy"],
+    "specific_tags": [
+      "EU Trade Policy",
+      "Free Trade Agreements",
+      "Digital Trade",
+      "Plurilateral Trade Agreements",
+      "Regulatory Cooperation",
+      "US Protectionism",
+      "Sustainable Trade"
+    ]
+  },
+  {
+    "paper_id": "5a311045e2ea",
+    "broad_tags": ["Political Science", "Criminology", "Public Administration & Policy"],
+    "specific_tags": [
+      "Sexual Corruption",
+      "Public Sector Corruption",
+      "Republic of Ireland and Northern Ireland",
+      "Abuse of Public Power",
+      "Anti-Corruption Survey Research"
+    ]
+  },
+  {
+    "paper_id": "896038c26bd0",
+    "broad_tags": ["Political Science"],
+    "specific_tags": [
+      "Political Corruption",
+      "Civil Liberties Erosion",
+      "Panel Vector Autoregression",
+      "Varieties of Democracy Indicators",
+      "Bayesian Corruption Index",
+      "Institutional Restraints"
+    ]
+  },
+  {
+    "paper_id": "200643dd8278",
+    "broad_tags": ["Environmental Policy", "Environmental Science"],
+    "specific_tags": [
+      "Electronic Waste Governance",
+      "EU WEEE Directive",
+      "EU RoHS Directive",
+      "Extended Producer Responsibility",
+      "Eco-Design",
+      "Circular Economy",
+      "Systematic Literature Review"
+    ]
+  },
+  {
+    "paper_id": "1c0893551ea5",
+    "broad_tags": ["Political Science", "Gender Studies"],
+    "specific_tags": [
+      "Sexualised Corruption",
+      "Petty Corruption",
+      "EU Sub-National Governance",
+      "Global Corruption Barometer",
+      "Gender Equality",
+      "High-Income Democracies"
+    ]
+  },
+  {
+    "paper_id": "d27fbd7117ac",
+    "broad_tags": ["Development Economics", "Disaster Studies", "Political Economy"],
+    "specific_tags": [
+      "Construction Sector Corruption",
+      "Post-Disaster Homelessness",
+      "Natural Hazard Disasters",
+      "Emergency Events Database",
+      "World Bank Enterprise Surveys",
+      "Instrumental Variables Analysis"
+    ]
+  },
+  {
+    "paper_id": "37c3301d62a1",
+    "broad_tags": ["Development Economics", "Political Science"],
+    "specific_tags": [
+      "Utilities Sector Corruption",
+      "Water Service Quality",
+      "Clean Water Access in Africa",
+      "Afrobarometer Survey",
+      "Piped Water Infrastructure",
+      "Bribery"
+    ]
+  },
+  {
+    "paper_id": "98049a76fe8d",
+    "broad_tags": ["Economics", "Political Economy"],
+    "specific_tags": [
+      "Corruption and Regulation",
+      "Regulatory Burden",
+      "Business Compliance Costs",
+      "Firm-Level Survey Data",
+      "Within-Country Regulatory Variation"
+    ]
+  },
+  {
+    "paper_id": "3134e3233f8e",
+    "broad_tags": ["Development Economics", "Political Science"],
+    "specific_tags": [
+      "Water and Sanitation Corruption",
+      "Household Water Access in Africa",
+      "Afrobarometer Survey",
+      "Public Utilities Governance",
+      "Bribery and Resource Allocation"
+    ]
+  },
+  {
+    "paper_id": "c9da38cdf912",
+    "broad_tags": ["Public Administration & Policy", "Political Science"],
+    "specific_tags": [
+      "Northern Ireland Peace Process",
+      "Metagovernance",
+      "British and Irish Civil Servants",
+      "Belfast/Good Friday Agreement",
+      "Anglo-Irish Agreement",
+      "Peacebuilding Governance"
+    ]
+  },
+  {
+    "paper_id": "e08b1421e7e3",
+    "broad_tags": ["Political Science", "History"],
+    "specific_tags": [
+      "1993 Downing Street Declaration",
+      "Northern Ireland Peace Process",
+      "European Integration",
+      "Westminster Euroscepticism",
+      "Maastricht Treaty",
+      "Anglo-Irish Diplomacy"
+    ]
+  },
+  {
+    "paper_id": "f9e1283962ef",
+    "broad_tags": ["Political Science"],
+    "specific_tags": [
+      "Support for Democracy",
+      "Violent vs. Nonviolent Conflict",
+      "Political Socialization",
+      "Intrastate Conflict Legacies",
+      "Cross-National Survey Analysis"
+    ]
+  },
+  {
+    "paper_id": "12cfddbc0245",
+    "broad_tags": ["Political Science"],
+    "specific_tags": [
+      "Authoritarian Elites",
+      "Democratization",
+      "Democratic Cabinet Formation",
+      "Elite Continuity",
+      "Autocratic Revolving Doors"
+    ]
+  },
+  {
+    "paper_id": "a07448af497b",
+    "broad_tags": ["Political Science", "Human Rights Law"],
+    "specific_tags": [
+      "Democratic Lock-In",
+      "Returning Autocratic Elites",
+      "Human Rights Treaty Commitment",
+      "Democratic Consolidation",
+      "Instrumental Variable Analysis"
+    ]
+  },
+  {
+    "paper_id": "87c90e223d5b",
+    "broad_tags": ["Political Science"],
+    "specific_tags": [
+      "Electoral Turnout",
+      "Democratic Transitions",
+      "New Democracies",
+      "Political Life-Cycle Effects",
+      "Post-Transition Elections"
+    ]
+  },
+  {
+    "paper_id": "4f775b6c1b16",
+    "broad_tags": ["Political Science"],
+    "specific_tags": [
+      "Political Leader Survival",
+      "Nonviolent vs. Violent Dissent",
+      "Mass Protest Mobilization",
+      "Elite Defections",
+      "Civil Resistance"
+    ]
+  },
+  {
+    "paper_id": "e72864ee1e12",
+    "broad_tags": ["Political Science", "International Relations"],
+    "specific_tags": [
+      "Authoritarian Repression",
+      "Transnational Policy Diffusion",
+      "Authoritarian Interdependence",
+      "Political Survival",
+      "Autocratic Regimes"
+    ]
+  },
+  {
+    "paper_id": "8ff5572cc9d7",
+    "broad_tags": ["Political Science"],
+    "specific_tags": [
+      "Coups d'État",
+      "Authoritarian Regimes",
+      "Coup-Proofing Strategies",
+      "Authoritarian Institutionalisation",
+      "Elite Purges",
+      "Selection Bias Modeling"
+    ]
+  },
+  {
+    "paper_id": "614cab8336d9",
+    "broad_tags": ["Constitutional Law", "Administrative Law"],
+    "specific_tags": [
+      "Zalewski v. Workplace Relations Commission",
+      "Irish Constitutional Law",
+      "Article 34.1 and Article 37.1",
+      "Judicial Power",
+      "Non-Judicial Adjudication",
+      "Irish Public Law"
+    ]
+  },
+  {
+    "paper_id": "7b0ce1c260d3",
+    "broad_tags": ["Constitutional Law", "Legal Philosophy", "Political Theory"],
+    "specific_tags": [
+      "Judicial Review",
+      "Political Legitimacy vs. Justice",
+      "Rawlsian Political Theory",
+      "Republican Constitutionalism",
+      "Jeremy Waldron",
+      "Constitutional Theory"
+    ]
+  },
+  {
+    "paper_id": "7b6027c0c533",
+    "broad_tags": ["Legal Philosophy", "Gender Studies"],
+    "specific_tags": [
+      "Feminist Judgments Projects",
+      "Ronald Dworkin's Hercules",
+      "Judicial Adjudication",
+      "Stokes v. CBS Clonmel",
+      "Indirect Discrimination",
+      "Feminist Legal Theory"
+    ]
+  },
+  {
+    "paper_id": "85ecee60e919",
+    "broad_tags": ["Corporate Law", "EU Law"],
+    "specific_tags": [
+      "Creditor Duty",
+      "EU Preventive Restructuring Directive",
+      "Corporate Insolvency Law",
+      "Directors' Duties",
+      "Sequana Case",
+      "Comparative Common Law and EU Law"
+    ]
+  },
+  {
+    "paper_id": "039bac74ae1c",
+    "broad_tags": ["Corporate Law"],
+    "specific_tags": [
+      "McCool v. Honeywell",
+      "Irish Company Law",
+      "Rule in Battle",
+      "Assignment of Bare Cause of Action",
+      "Corporate Representation in Court",
+      "Public Policy in Company Law"
+    ]
+  },
+  {
+    "paper_id": "d0078016781c",
+    "broad_tags": ["Corporate Law", "EU Law", "Environmental Law"],
+    "specific_tags": [
+      "EU Sustainable Finance",
+      "Corporate Sustainability Reporting Directive",
+      "Non-Financial Reporting Directive",
+      "Sustainable Finance Disclosure Regulation",
+      "EU Taxonomy Regulation",
+      "ESG Disclosure"
+    ]
+  }
+]

@@ -1,0 +1,888 @@
+[
+  {
+    "paper_id": "7bef4fd9076b",
+    "broad_tags": ["Food Science", "Agricultural Science"],
+    "specific_tags": [
+      "bovine milk protein genotypes",
+      "casein genetic variants",
+      "beta-lactoglobulin variants",
+      "rennet coagulation",
+      "acid gel formation",
+      "milk heat stability",
+      "emulsion and foaming properties"
+    ]
+  },
+  {
+    "paper_id": "394994922541",
+    "broad_tags": ["Analytical Chemistry", "Food Science"],
+    "specific_tags": [
+      "osteopontin quantification",
+      "UHPLC-MS/MS",
+      "signature peptide quantification",
+      "infant formula",
+      "bovine dairy powders",
+      "whey protein concentrate",
+      "tryptic digestion method validation"
+    ]
+  },
+  {
+    "paper_id": "7b5765b0e113",
+    "broad_tags": ["Human Rights Law", "Environmental Law"],
+    "specific_tags": [
+      "right to a healthy environment",
+      "youth climate litigation",
+      "children's rights",
+      "relational approach to nature",
+      "anthropocentrism in law",
+      "climate justice",
+      "children's geographies"
+    ]
+  },
+  {
+    "paper_id": "3c2a5c5a9e35",
+    "broad_tags": ["Environmental Law", "Human Rights Law"],
+    "specific_tags": [
+      "water rights and governance",
+      "ECOCARE project",
+      "participatory environmental rights",
+      "empathy and care as legal methodology",
+      "access to environmental justice",
+      "UN Ocean Decade",
+      "co-creation and storytelling"
+    ]
+  },
+  {
+    "paper_id": "f9eee83bc242",
+    "broad_tags": ["Information Retrieval", "Natural Language Processing"],
+    "specific_tags": [
+      "research paper recommender systems",
+      "interdisciplinary knowledge transfer",
+      "recommendation novelty and diversity",
+      "filter bubble mitigation",
+      "paper embedding methods",
+      "network analysis",
+      "scholarly citation silos"
+    ]
+  },
+  {
+    "paper_id": "b6d16be7295d",
+    "broad_tags": ["Information Retrieval", "Artificial Intelligence"],
+    "specific_tags": [
+      "news recommender systems",
+      "explainable recommendation",
+      "topic-aware recommendation",
+      "topic coherence metrics",
+      "MIND dataset",
+      "interpretable explanations"
+    ]
+  },
+  {
+    "paper_id": "31c9d2103c21",
+    "broad_tags": ["Digital Humanities", "Literary Studies"],
+    "specific_tags": [
+      "literary interviews",
+      "The Paris Review",
+      "topic modelling",
+      "distant reading",
+      "digital literary studies",
+      "writing practices and aesthetics"
+    ]
+  },
+  {
+    "paper_id": "f2fe3426ddf2",
+    "broad_tags": ["Information Retrieval"],
+    "specific_tags": [
+      "query performance prediction",
+      "Weighted Relative Information Gain",
+      "automatic query variant generation",
+      "neural information retrieval",
+      "retrieval status value distributions",
+      "model-agnostic QPP"
+    ]
+  },
+  {
+    "paper_id": "993454e9fb19",
+    "broad_tags": ["Medical Imaging", "Computer Vision"],
+    "specific_tags": [
+      "bone and bone marrow segmentation",
+      "contrast-enhanced whole-body CT",
+      "low-dose CT protocols",
+      "U-Net architecture",
+      "training data windowing",
+      "sigmoid activation threshold selection"
+    ]
+  },
+  {
+    "paper_id": "9b25359e784d",
+    "broad_tags": ["Scientometrics", "Information Science"],
+    "specific_tags": [
+      "scientometric analysis",
+      "COVID-19 research collaboration",
+      "SARS-CoV-2 literature",
+      "multidisciplinary research teams",
+      "team size and diversity",
+      "cross-disciplinary barriers"
+    ]
+  },
+  {
+    "paper_id": "866efeb0b3f1",
+    "broad_tags": ["Plant Science", "Agricultural Science"],
+    "specific_tags": [
+      "root phenomics",
+      "crop water stress resilience",
+      "drought and waterlogging tolerance",
+      "root architectural and anatomical phenes",
+      "non-destructive longitudinal phenotyping",
+      "AI-assisted root trait discovery",
+      "spatiotemporal root plasticity"
+    ]
+  },
+  {
+    "paper_id": "b93e432730b4",
+    "broad_tags": ["Civil & Architectural Engineering", "Machine Learning"],
+    "specific_tags": [
+      "early-stage building energy design",
+      "conditional variational autoencoder",
+      "synthetic data augmentation",
+      "multi-objective optimization",
+      "support vector machine",
+      "feedforward neural network",
+      "multi-class design classification"
+    ]
+  },
+  {
+    "paper_id": "0365dde42bf2",
+    "broad_tags": ["Computer Vision", "Plant Science"],
+    "specific_tags": [
+      "Botanical Spectrum Analyser",
+      "plant image segmentation",
+      "hyperspectral phenotyping",
+      "VNIR and SWIR imagery",
+      "RGB plant imaging",
+      "modified U-Net",
+      "deep learning GUI"
+    ]
+  },
+  {
+    "paper_id": "573fae8fd467",
+    "broad_tags": ["Robotics", "Civil Engineering"],
+    "specific_tags": [
+      "cooperative UAV swarms",
+      "civil infrastructure inspection",
+      "offshore wind turbine inspection",
+      "bridge structural assessment",
+      "remote sensing and monitoring",
+      "drone swarm communication and resilience",
+      "harsh marine environments"
+    ]
+  },
+  {
+    "paper_id": "aeac030a3489",
+    "broad_tags": ["Machine Learning", "Artificial Intelligence"],
+    "specific_tags": [
+      "multimodal inference",
+      "missing modality handling",
+      "Cross-Modal Association Models",
+      "post-training feature reconstruction",
+      "modality embedding generation",
+      "reconstruction fidelity"
+    ]
+  },
+  {
+    "paper_id": "5311f27d8fae",
+    "broad_tags": ["Distributed Systems", "Networks & IoT", "Machine Learning"],
+    "specific_tags": [
+      "extreme edge computing",
+      "dependent task offloading",
+      "task partitioning",
+      "deep reinforcement learning",
+      "workload orchestration",
+      "sustainable green computing",
+      "mobile resource-constrained devices"
+    ]
+  },
+  {
+    "paper_id": "926a54a06336",
+    "broad_tags": ["Distributed Systems", "Networks & IoT"],
+    "specific_tags": [
+      "adaptive edge computing",
+      "self-organisation",
+      "adaptive behaviour taxonomy",
+      "quality of service and experience",
+      "low-latency mobile computing",
+      "context-aware smart systems"
+    ]
+  },
+  {
+    "paper_id": "101f8387a3f9",
+    "broad_tags": ["Machine Learning", "Distributed Systems"],
+    "specific_tags": [
+      "federated learning",
+      "device heterogeneity",
+      "submodel generation",
+      "model compression and sparsity",
+      "resource-constrained devices",
+      "privacy-preserving distributed training"
+    ]
+  },
+  {
+    "paper_id": "92980c465765",
+    "broad_tags": ["Artificial Intelligence"],
+    "specific_tags": [
+      "normative multi-agent systems",
+      "run-time norm synthesis",
+      "dynamic objectives alignment",
+      "DONSR model",
+      "ontology-based forward and backward reasoning",
+      "case-based reasoning",
+      "simulated traffic scenarios"
+    ]
+  },
+  {
+    "paper_id": "2bb7f7c4ff4e",
+    "broad_tags": ["Physics", "Statistics"],
+    "specific_tags": [
+      "W-boson mass estimation",
+      "particle physics world averages",
+      "Particle Data Group",
+      "fixed-effect vs random-effect meta-analysis",
+      "experimental uncertainty estimation",
+      "inter-experiment variance"
+    ]
+  },
+  {
+    "paper_id": "ed15191868fc",
+    "broad_tags": ["Mathematics", "Probability & Statistics"],
+    "specific_tags": [
+      "b-ary significant digit distributions",
+      "continued fraction coefficients",
+      "Gauss-Kuz'min law",
+      "Benford's law",
+      "Pareto random variables",
+      "scale-invariant phenomena",
+      "asymptotic distribution convergence"
+    ]
+  },
+  {
+    "paper_id": "557fbf221a59",
+    "broad_tags": ["Geospatial Science", "Machine Learning", "Urban Planning"],
+    "specific_tags": [
+      "building vacancy detection",
+      "GeoAI",
+      "proxy geospatial datasets",
+      "Ireland urban and rural planning",
+      "temporal holdout evaluation",
+      "data governance and interoperability"
+    ]
+  },
+  {
+    "paper_id": "d3fc130f7c67",
+    "broad_tags": ["Remote Sensing", "Computer Vision", "Agricultural Science"],
+    "specific_tags": [
+      "agricultural plastic greenhouses",
+      "aerial RGB imagery",
+      "YOLOv11 segmentation",
+      "U-Net with MobileNetV2 backbone",
+      "greenhouse damage classification",
+      "Tehran County agriculture",
+      "Google Earth imagery"
+    ]
+  },
+  {
+    "paper_id": "49d861bb2ed0",
+    "broad_tags": ["Remote Sensing", "Computer Vision"],
+    "specific_tags": [
+      "geospatial foundation models",
+      "Earth observation image segmentation",
+      "segmentation architecture benchmarking",
+      "convolutional segmentation models",
+      "SegFormer and Dense Prediction Transformer",
+      "cross-sensor and cross-resolution generalization"
+    ]
+  },
+  {
+    "paper_id": "48216ca4f439",
+    "broad_tags": ["Urban Planning", "Geospatial Science", "Machine Learning"],
+    "specific_tags": [
+      "urban expansion prediction",
+      "Urmia urban growth",
+      "GIS land use mapping",
+      "multi-criteria decision-making",
+      "multi-layer perceptron",
+      "Support Vector Machine",
+      "Analytic Network Process"
+    ]
+  },
+  {
+    "paper_id": "eb7bc70bc656",
+    "broad_tags": ["Semantic Web", "Biomedical Informatics"],
+    "specific_tags": [
+      "biomedical ontology quality assurance",
+      "Shapes Constraint Language (SHACL)",
+      "lexical auditing techniques",
+      "data graph validation",
+      "W3C semantic web standards",
+      "class naming and shape generation"
+    ]
+  },
+  {
+    "paper_id": "b48299c2be91",
+    "broad_tags": ["Public Health", "Geospatial Science", "Urban Planning"],
+    "specific_tags": [
+      "healthcare spatial accessibility",
+      "Isfahan Metropolitan Area",
+      "two-step floating catchment area (2SFCA)",
+      "population-weighted fuzzy AHP",
+      "urban healthcare facility distribution",
+      "health infrastructure planning"
+    ]
+  },
+  {
+    "paper_id": "84670e76cba5",
+    "broad_tags": ["Remote Sensing", "Environmental Science", "Urban Studies"],
+    "specific_tags": [
+      "Middle Eastern megacities",
+      "urban environmental degradation",
+      "Comprehensive Environmental Index",
+      "Google Earth Engine",
+      "multi-source remote sensing time series",
+      "spatiotemporal urban sustainability"
+    ]
+  },
+  {
+    "paper_id": "b0a468293b05",
+    "broad_tags": ["Transportation Engineering", "Geospatial Science"],
+    "specific_tags": [
+      "OpenStreetMap feature extraction",
+      "bus speed and reliability",
+      "Dublin public transit",
+      "roundabout and turn detection algorithms",
+      "elastic net linear regression",
+      "urban road network features"
+    ]
+  },
+  {
+    "paper_id": "8422301277d7",
+    "broad_tags": ["Geospatial Science", "Computer Graphics", "Disaster Risk Management"],
+    "specific_tags": [
+      "3D flood risk visualization",
+      "LiDAR point cloud",
+      "graphics shader floodwater rendering",
+      "hyperlocal flood risk communication",
+      "browser and low-cost VR viewer",
+      "dynamic flood scenario portrayal"
+    ]
+  },
+  {
+    "paper_id": "9e9d0c48e6d7",
+    "broad_tags": ["Computer Vision", "Geospatial Science", "Disaster Risk Management"],
+    "specific_tags": [
+      "urban flood vulnerability assessment",
+      "street view imagery",
+      "Mapillary and Google Street View",
+      "basement indicator detection",
+      "basement railings detection",
+      "3D geometry reconstruction from images"
+    ]
+  },
+  {
+    "paper_id": "40c4f3a8ece1",
+    "broad_tags": ["Database Systems", "Geospatial Science"],
+    "specific_tags": [
+      "LiDAR point cloud data management",
+      "parallel database architectures",
+      "shared-memory and shared-nothing systems",
+      "relational and wide-column data models",
+      "NewSQL databases",
+      "database scalability and performance"
+    ]
+  },
+  {
+    "paper_id": "293358e32b00",
+    "broad_tags": ["Geospatial Science", "High-Performance Computing"],
+    "specific_tags": [
+      "urban aerial laser scanning",
+      "LiDAR flight path optimization",
+      "genetic algorithm",
+      "beam tracing algorithm",
+      "dual parallel computing framework",
+      "vertical facade 3D data capture"
+    ]
+  },
+  {
+    "paper_id": "e3b860e90429",
+    "broad_tags": ["Peace & Conflict Studies", "Gender Studies", "Criminology"],
+    "specific_tags": [
+      "conflict-related coercive control",
+      "paramilitary social control",
+      "armed-actor intimate partner violence",
+      "Northern Ireland",
+      "group-based gendered control",
+      "armed group governance"
+    ]
+  },
+  {
+    "paper_id": "45d2e93c9b38",
+    "broad_tags": ["Peace & Conflict Studies", "Gender Studies"],
+    "specific_tags": [
+      "gender equality in armed conflict",
+      "UN Sustainable Development Goal 5",
+      "conflict-related gender-based violence",
+      "women's access to justice",
+      "forced displacement",
+      "global gender policy frameworks"
+    ]
+  },
+  {
+    "paper_id": "fa9f8b133bd0",
+    "broad_tags": ["International Law", "Peace & Conflict Studies", "Gender Studies"],
+    "specific_tags": [
+      "Women, Peace and Security agenda",
+      "UN Security Council resolutions",
+      "feminist doctrinal textual analysis",
+      "participation and protection pillars",
+      "cross-pillar normative congruence",
+      "women's agency and victimhood"
+    ]
+  },
+  {
+    "paper_id": "a71e35d9fd2c",
+    "broad_tags": ["Peace & Conflict Studies", "Gender Studies"],
+    "specific_tags": [
+      "conflict-related violence against women",
+      "Northern Ireland Troubles",
+      "typology of gendered harms",
+      "state and nonstate actor violence",
+      "critical harm theory",
+      "strategic harm in armed conflict"
+    ]
+  },
+  {
+    "paper_id": "320399c3eba5",
+    "broad_tags": ["Peace & Conflict Studies", "Gender Studies"],
+    "specific_tags": [
+      "conflict-related violence against women and girls",
+      "postconflict gender-based violence",
+      "adapted socioecological model",
+      "multidimensional violence drivers",
+      "violence prevention programming"
+    ]
+  },
+  {
+    "paper_id": "8028511ea427",
+    "broad_tags": ["Peace & Conflict Studies", "Gender Studies", "Human Rights Law"],
+    "specific_tags": [
+      "conflict-related sexual violence",
+      "children born of war",
+      "National Action Plans on WPS",
+      "reproductive and maternal harms",
+      "Gender Interests Analysis framework",
+      "Typology of Impacts and Losses",
+      "Indonesia, Nepal, Philippines, and Timor-Leste"
+    ]
+  },
+  {
+    "paper_id": "4a70c8fb48c0",
+    "broad_tags": ["Distributed Systems", "Networks & IoT"],
+    "specific_tags": [
+      "edge-enabled metaverse",
+      "mobile edge computing",
+      "fog-edge hybrid architecture",
+      "avatar physics emulation",
+      "collision detection offloading",
+      "3D graphics rendering latency",
+      "distributed social metaverse"
+    ]
+  },
+  {
+    "paper_id": "e3ee0dfa525f",
+    "broad_tags": ["Civil Engineering"],
+    "specific_tags": [
+      "Queensferry Crossing cable-stayed bridge",
+      "structural health monitoring",
+      "wind-induced lateral deck displacement",
+      "GNSS and anemometer data",
+      "aerodynamic bridge deck design",
+      "Forth Road Bridge comparison"
+    ]
+  },
+  {
+    "paper_id": "41f656c7d9a7",
+    "broad_tags": ["Machine Learning", "Networks & IoT", "Distributed Systems"],
+    "specific_tags": [
+      "multi-agent deep reinforcement learning",
+      "MASITO framework",
+      "AI-driven IoT inference",
+      "edge task scheduling and offloading",
+      "local vs edge inference models",
+      "time and energy constraints",
+      "inference accuracy maximization"
+    ]
+  },
+  {
+    "paper_id": "c7caccb259b0",
+    "broad_tags": ["Migration & Asylum Law", "Human Rights Law", "AI & Technology Law"],
+    "specific_tags": [
+      "digital visas",
+      "discriminatory border controls",
+      "equality by design",
+      "algorithmic debiasing limitations",
+      "distributive systems impact",
+      "equality law"
+    ]
+  },
+  {
+    "paper_id": "a11e97148a21",
+    "broad_tags": ["Migration & Asylum Law", "AI & Technology Law", "Human Rights Law"],
+    "specific_tags": [
+      "algorithmic fairness",
+      "asylum and border governance",
+      "AFAR project",
+      "automated decision-making in asylum",
+      "digital evidence and biometric tools",
+      "European refugee protection"
+    ]
+  },
+  {
+    "paper_id": "9d9bd74fee19",
+    "broad_tags": ["Migration & Asylum Law", "EU Law", "Criminal Law"],
+    "specific_tags": [
+      "criminalisation of asylum seeking",
+      "criminalisation of humanitarian assistance",
+      "CJEU case law",
+      "irregular migration and smuggling",
+      "constitutional and international legal limits"
+    ]
+  },
+  {
+    "paper_id": "aed7a57acf12",
+    "broad_tags": ["Migration & Asylum Law", "Criminal Law", "Labour Law"],
+    "specific_tags": [
+      "criminalization of irregular migration",
+      "liberal principles of criminalization",
+      "harm principle",
+      "malum prohibitum offences",
+      "migrant worker rights",
+      "labour market regularization"
+    ]
+  },
+  {
+    "paper_id": "9478da5e6fd5",
+    "broad_tags": ["International Law", "Human Rights Law", "Migration & Asylum Law"],
+    "specific_tags": [
+      "racialized migration controls",
+      "differentiated refugee treatment",
+      "Ukraine refugee response",
+      "prohibition of racial discrimination",
+      "nationality discrimination",
+      "ICERD",
+      "international human rights law"
+    ]
+  },
+  {
+    "paper_id": "b03a5c440eac",
+    "broad_tags": ["Criminal Law", "Socio-Legal Studies"],
+    "specific_tags": [
+      "routes to verdict documents",
+      "jury decision-making aids",
+      "Irish criminal jury trials",
+      "judicial and barrister attitudes",
+      "longitudinal judicial interviews"
+    ]
+  },
+  {
+    "paper_id": "595db38a62b9",
+    "broad_tags": ["Socio-Legal Studies", "Criminal Law"],
+    "specific_tags": [
+      "judicial emotional labour",
+      "judge-jury relations",
+      "Irish criminal trials",
+      "judicial impartiality and empathy",
+      "emotion management in courtrooms",
+      "emotional toll of jury service"
+    ]
+  },
+  {
+    "paper_id": "f87db362f70b",
+    "broad_tags": ["Constitutional Law", "EU Law"],
+    "specific_tags": [
+      "Poland's Constitutional Tribunal",
+      "judicial independence restoration",
+      "suspension of tribunal leadership",
+      "captured judiciary",
+      "Polish and European rule of law"
+    ]
+  },
+  {
+    "paper_id": "2914ec893e02",
+    "broad_tags": ["Constitutional Law", "EU Law"],
+    "specific_tags": [
+      "Poland's Constitutional Tribunal",
+      "rule of law restoration",
+      "unlawfully composed court",
+      "suspension of tribunal judges",
+      "constitutional crisis in Poland"
+    ]
+  },
+  {
+    "paper_id": "854d34407f66",
+    "broad_tags": ["EU Law", "Constitutional Law"],
+    "specific_tags": [
+      "European Commission Annual Rule of Law Report",
+      "EU rule of law backsliding",
+      "Commission monitoring critique",
+      "EU constitutional governance"
+    ]
+  },
+  {
+    "paper_id": "1540b0b44495",
+    "broad_tags": ["EU Law", "Constitutional Law"],
+    "specific_tags": [
+      "European Law Institute",
+      "Poland's compromised supreme courts",
+      "European judicial networks",
+      "CECC and NPSJC",
+      "CJEU and ECtHR rulings compliance",
+      "rule of law normalization"
+    ]
+  },
+  {
+    "paper_id": "3a43aeca4154",
+    "broad_tags": ["EU Law", "Constitutional Law"],
+    "specific_tags": [
+      "irregularly appointed neo-judges",
+      "CJEU Case C-521/21",
+      "Polish judicial system",
+      "case-by-case recusal",
+      "right to effective judicial protection",
+      "courts of last resort"
+    ]
+  },
+  {
+    "paper_id": "cfc64abaa9e1",
+    "broad_tags": ["Constitutional Law", "International Law"],
+    "specific_tags": [
+      "Venice Commission",
+      "European constitutionalism standards",
+      "member selection flaws",
+      "autocratic contamination",
+      "institutional membership enforcement"
+    ]
+  },
+  {
+    "paper_id": "f2a9824fa420",
+    "broad_tags": ["EU Law", "Constitutional Law"],
+    "specific_tags": [
+      "Commission v. Poland",
+      "CJEU ruling",
+      "Poland's Constitutional Tribunal",
+      "independent and impartial tribunal established by law",
+      "EU rule of law enforcement"
+    ]
+  },
+  {
+    "paper_id": "42d6e8a340ed",
+    "broad_tags": ["Infectious Diseases", "Genomics", "Public Health"],
+    "specific_tags": [
+      "SARS-CoV-2 whole-genome sequencing",
+      "nosocomial COVID-19 outbreaks",
+      "phylogenetic transmission analysis",
+      "healthcare worker-to-patient transmission",
+      "infection prevention and control",
+      "hospital-acquired COVID-19 mortality"
+    ]
+  },
+  {
+    "paper_id": "684832a32513",
+    "broad_tags": ["Employment & Labour Law", "Contract Law"],
+    "specific_tags": [
+      "Edwards v Chesterfield Royal Hospital",
+      "UK Supreme Court",
+      "contractual disciplinary procedure",
+      "unfair dismissal statutory regime",
+      "Industrial Relations Act 1971",
+      "common law damages limitation",
+      "parliamentary intention"
+    ]
+  },
+  {
+    "paper_id": "87e45df858d5",
+    "broad_tags": ["Medical Imaging", "Computer Vision"],
+    "specific_tags": [
+      "oral histopathology classification",
+      "oral squamous cell carcinoma",
+      "oral leukoplakia with dysplasia",
+      "NDB-UFES dataset",
+      "CNN transfer learning",
+      "EfficientNet-B3 and DenseNet-121",
+      "ResNet-50 and Xception benchmarking"
+    ]
+  },
+  {
+    "paper_id": "bd91ec12e954",
+    "broad_tags": ["Medical Imaging", "Artificial Intelligence", "Computer Vision"],
+    "specific_tags": [
+      "ultrasound image analysis",
+      "explanation-by-design",
+      "FRAME framework",
+      "spatial evidence field",
+      "radiologist-audited explainability",
+      "U-Net encoder-decoder",
+      "BUSI breast ultrasound and microultrasound prostate"
+    ]
+  },
+  {
+    "paper_id": "269de03ce716",
+    "broad_tags": ["Health Informatics", "Natural Language Processing", "Oncology"],
+    "specific_tags": [
+      "automated TNM cancer staging",
+      "unstructured pathology reports",
+      "Bio_ClinicalBERT",
+      "hierarchical multi-task learning",
+      "The Cancer Genome Atlas (TCGA)",
+      "AU-ROC-optimised focal loss",
+      "availability-aware masking"
+    ]
+  },
+  {
+    "paper_id": "b73c9b38835c",
+    "broad_tags": ["Cybersecurity", "Machine Learning"],
+    "specific_tags": [
+      "network intrusion detection system",
+      "fast learning network",
+      "Mamdani fuzzy adaptive strategy",
+      "metaheuristic optimization",
+      "equilibrium optimizer and growth optimizer",
+      "sine cosine and arithmetic optimization algorithms"
+    ]
+  },
+  {
+    "paper_id": "e4d4f7e30c49",
+    "broad_tags": ["Data Science", "Machine Learning", "Information Economics"],
+    "specific_tags": [
+      "quantitative data valuation",
+      "PRISMA systematic review",
+      "data valuation taxonomy",
+      "federated and supervised learning data worth",
+      "data management and quality"
+    ]
+  },
+  {
+    "paper_id": "1f9c0e1553a1",
+    "broad_tags": ["Health Informatics", "Bioethics", "Information Systems"],
+    "specific_tags": [
+      "blockchain-enabled organ transportation",
+      "tissue and organ logistics",
+      "Ethical Compliance Checklist",
+      "biomedical ethics principles",
+      "multi-stakeholder health data sharing",
+      "traceability and privacy"
+    ]
+  },
+  {
+    "paper_id": "ecff7a35a9c9",
+    "broad_tags": ["Natural Language Processing", "Artificial Intelligence"],
+    "specific_tags": [
+      "social media emotion detection",
+      "Twitter/X sentiment analysis",
+      "explainable NLP",
+      "bidirectional LSTM",
+      "recurrent neural networks",
+      "hashtags and emojis analysis"
+    ]
+  },
+  {
+    "paper_id": "44f4365c7189",
+    "broad_tags": ["Medical Imaging", "Computer Vision"],
+    "specific_tags": [
+      "breast tumor segmentation",
+      "EfficientUNetViT",
+      "pretrained Vision Transformer encoder",
+      "U-Net architecture",
+      "depthwise separable convolutions",
+      "medical image segmentation"
+    ]
+  },
+  {
+    "paper_id": "2f4e24987f8f",
+    "broad_tags": ["Human Rights Law", "Higher Education", "Disability Studies"],
+    "specific_tags": [
+      "inclusive third-level education",
+      "UN Convention on the Rights of Persons with Disabilities (CRPD)",
+      "reasonable accommodation",
+      "accessibility in Irish universities",
+      "Irish disability legislation",
+      "students with disabilities"
+    ]
+  },
+  {
+    "paper_id": "ad72baef393b",
+    "broad_tags": ["Education", "Peace & Conflict Studies"],
+    "specific_tags": [
+      "peace education",
+      "critical pedagogy",
+      "peace and conflict studies curriculum",
+      "decolonial higher education",
+      "critique of liberal peace",
+      "classroom narrative inquiry"
+    ]
+  },
+  {
+    "paper_id": "c0eb1218963d",
+    "broad_tags": ["Peace & Conflict Studies", "Environmental Studies"],
+    "specific_tags": [
+      "climate resilient peace",
+      "degrowth theory",
+      "intersectional positive peace",
+      "structural violence",
+      "climate inequality and power structures",
+      "environmental sustainability"
+    ]
+  },
+  {
+    "paper_id": "4867e8ee2844",
+    "broad_tags": ["Public Health"],
+    "specific_tags": [
+      "Galway Consensus Conference",
+      "health promotion core competencies",
+      "health education credentialing",
+      "quality assurance standards",
+      "global health capacity building"
+    ]
+  },
+  {
+    "paper_id": "11b3cbb2e6e1",
+    "broad_tags": ["Criminology", "Human Rights Law", "Public Health"],
+    "specific_tags": [
+      "prisoner mortality",
+      "custodial right to life",
+      "prisoner death datasets",
+      "medico-legal categorizations",
+      "rights-informed data disaggregation",
+      "health equity in prisons"
+    ]
+  },
+  {
+    "paper_id": "d75fc52d00b7",
+    "broad_tags": ["Disability Studies", "Gender Studies", "Sociology"],
+    "specific_tags": [
+      "disabled women",
+      "intimate partner abuse",
+      "coercive control and disability",
+      "economic and sexual abuse",
+      "help-seeking barriers",
+      "Ireland qualitative thematic analysis"
+    ]
+  },
+  {
+    "paper_id": "03e86f6c25da",
+    "broad_tags": ["Consumer Law", "Technology Law"],
+    "specific_tags": [
+      "consumer protection law",
+      "Fourth Industrial Revolution",
+      "data-driven innovation",
+      "regulatory adaptation",
+      "technology and legal frameworks"
+    ]
+  }
+]

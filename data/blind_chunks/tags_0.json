@@ -1,0 +1,1156 @@
+[
+  {
+    "paper_id": "fce8f6500f07",
+    "broad_tags": [
+      "Physical Therapy & Rehabilitation",
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "virtual reality exergame",
+      "cervical range of motion assessment",
+      "HeadTurner VR",
+      "concurrent validity",
+      "digital goniometer",
+      "older adults",
+      "Simulator Sickness Questionnaire"
+    ]
+  },
+  {
+    "paper_id": "fddbecc458aa",
+    "broad_tags": [
+      "Public Health",
+      "Psychology"
+    ],
+    "specific_tags": [
+      "infant feeding bias",
+      "healthcare professionals",
+      "Infant Feeding Implicit Association Test",
+      "Iowa Infant Feeding Attitude Scale",
+      "breastfeeding attitudes",
+      "cross-sectional survey",
+      "UK and Ireland"
+    ]
+  },
+  {
+    "paper_id": "affcd2c103ac",
+    "broad_tags": [
+      "Physical Therapy & Rehabilitation",
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "virtual reality exergame",
+      "HeadTurner VR",
+      "cervical range of motion",
+      "chronic neck pain",
+      "home-based rehabilitation compliance",
+      "three-dimensional neck rotation tracking"
+    ]
+  },
+  {
+    "paper_id": "4f99ab3c65b9",
+    "broad_tags": [
+      "Sports Science & Nutrition"
+    ],
+    "specific_tags": [
+      "sleep promotion",
+      "nutrition interventions",
+      "elite athletes",
+      "sports support staff",
+      "PRISMA scoping review",
+      "tart cherry juice and kiwifruit",
+      "NUQUEST and P2P Matrix tools"
+    ]
+  },
+  {
+    "paper_id": "f9c1d249702e",
+    "broad_tags": [
+      "Sports Science & Nutrition"
+    ],
+    "specific_tags": [
+      "adolescent athletes",
+      "sleep duration and quality",
+      "sports injury risk",
+      "athletic recovery",
+      "nutrition and sleep health",
+      "narrative review"
+    ]
+  },
+  {
+    "paper_id": "0769cff7666b",
+    "broad_tags": [
+      "Physical Therapy & Rehabilitation",
+      "Biomedical Engineering"
+    ],
+    "specific_tags": [
+      "powered exoskeleton",
+      "Ekso GT",
+      "cardiorespiratory demands",
+      "treadmill walking",
+      "neurological impairment rehabilitation",
+      "WHO physical activity guidelines",
+      "able-bodied feasibility study"
+    ]
+  },
+  {
+    "paper_id": "c41b7afc7ae4",
+    "broad_tags": [
+      "Biomedical Engineering",
+      "Machine Learning",
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "data glove sensors",
+      "finger joint kinematics",
+      "range of motion measurement",
+      "neural network calibration",
+      "clinical hand rehabilitation",
+      "sensor repeatability and accuracy"
+    ]
+  },
+  {
+    "paper_id": "9dbaad359194",
+    "broad_tags": [
+      "Health Informatics",
+      "Networks & IoT"
+    ],
+    "specific_tags": [
+      "wearable sensor technology",
+      "connected health",
+      "ambulatory movement tracking",
+      "human activity detection",
+      "long-term physiological monitoring",
+      "sleep and activity measurement"
+    ]
+  },
+  {
+    "paper_id": "f39344b57409",
+    "broad_tags": [
+      "Computer Vision",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "real-time stereo matching",
+      "disparity estimation",
+      "Enhanced ShuffleMixer",
+      "cost volume aggregation",
+      "disparity upsampling",
+      "autonomous systems"
+    ]
+  },
+  {
+    "paper_id": "13d2ad65ec08",
+    "broad_tags": [
+      "Computer Vision",
+      "Robotics",
+      "Agricultural Science"
+    ],
+    "specific_tags": [
+      "precision agriculture",
+      "multi- and hyperspectral imaging",
+      "unmanned aerial vehicles",
+      "agricultural robots",
+      "crop disease monitoring",
+      "biomass estimation",
+      "IoT-enabled weed control"
+    ]
+  },
+  {
+    "paper_id": "911bc6b238e3",
+    "broad_tags": [
+      "Environmental Science",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "urban air quality forecasting",
+      "electric vehicle adoption",
+      "Sentinel-5P satellite remote sensing",
+      "bidirectional LSTM",
+      "random forest regression",
+      "Lahore and Islamabad",
+      "COVID-19 lockdown emissions"
+    ]
+  },
+  {
+    "paper_id": "33ed817beb2c",
+    "broad_tags": [
+      "Artificial Intelligence",
+      "Health Informatics",
+      "Ethics"
+    ],
+    "specific_tags": [
+      "AI transparency in healthcare",
+      "model interpretability",
+      "healthcare data privacy and security",
+      "AI equity and intellectual property",
+      "international professional survey",
+      "stakeholder trust"
+    ]
+  },
+  {
+    "paper_id": "57ec72f669c1",
+    "broad_tags": [
+      "Artificial Intelligence",
+      "Health Informatics",
+      "Oncology"
+    ],
+    "specific_tags": [
+      "breast cancer recurrence prediction",
+      "clinical AI models",
+      "imbalanced medical datasets",
+      "overtreatment prevention",
+      "Kitchenham and Charter systematic review",
+      "prognostic feature selection"
+    ]
+  },
+  {
+    "paper_id": "844bc10945a8",
+    "broad_tags": [
+      "Oncology",
+      "Bioinformatics"
+    ],
+    "specific_tags": [
+      "ER-positive HER2-negative breast cancer",
+      "neoadjuvant chemotherapy",
+      "pathological complete response",
+      "OncoMasTR prognostic signature",
+      "EndoPredict and Oncotype DX",
+      "tumor infiltrating leukocytes",
+      "Gene Expression Omnibus"
+    ]
+  },
+  {
+    "paper_id": "c61ac34b01f9",
+    "broad_tags": [
+      "Biomedical Engineering",
+      "Computer Vision",
+      "Neurology"
+    ],
+    "specific_tags": [
+      "stereotactic electroencephalography",
+      "MRI and CT image fusion",
+      "electrode localization",
+      "electrode segmentation sampling mask",
+      "epileptogenic tissue detection",
+      "RIRE dataset"
+    ]
+  },
+  {
+    "paper_id": "9e78702530fc",
+    "broad_tags": [
+      "Health Informatics",
+      "Oncology"
+    ],
+    "specific_tags": [
+      "clinical decision support systems",
+      "breast cancer therapeutic decisions",
+      "personalized cancer treatment",
+      "Kitchenham and Charter systematic review",
+      "healthcare decision quality"
+    ]
+  },
+  {
+    "paper_id": "14a2c8c15562",
+    "broad_tags": [
+      "Biomedical Engineering",
+      "Computer Vision",
+      "Neurology"
+    ],
+    "specific_tags": [
+      "stereotactic electroencephalography",
+      "multi-modal brain image fusion",
+      "MRI and CT rigid registration",
+      "epileptogenic zone localization",
+      "electrode artifact handling",
+      "Kitchenham literature review"
+    ]
+  },
+  {
+    "paper_id": "93a50206b96c",
+    "broad_tags": [
+      "Health Informatics",
+      "Machine Learning",
+      "Obstetrics & Gynecology"
+    ],
+    "specific_tags": [
+      "gestational diabetes mellitus prediction",
+      "electronic health records",
+      "first-trimester antenatal screening",
+      "logistic regression and XGBoost",
+      "Explainable Boosting Machine",
+      "model calibration and decision-curve analysis",
+      "retrospective cohort study"
+    ]
+  },
+  {
+    "paper_id": "bc0f82259651",
+    "broad_tags": [
+      "Neuroscience",
+      "Psychology"
+    ],
+    "specific_tags": [
+      "interpersonal trust violation",
+      "default mode network",
+      "electroencephalography",
+      "ability benevolence and integrity breaches",
+      "workplace relationships",
+      "social cognitive brain processing"
+    ]
+  },
+  {
+    "paper_id": "6353dae9843a",
+    "broad_tags": [
+      "Public Health",
+      "Obstetrics & Gynecology"
+    ],
+    "specific_tags": [
+      "maternal obesity prevalence",
+      "body mass index in pregnancy",
+      "electronic health records analysis",
+      "linear mixed effects regression",
+      "The Coombe Hospital Dublin",
+      "retrospective observational study"
+    ]
+  },
+  {
+    "paper_id": "b01dcbfc3476",
+    "broad_tags": [
+      "Human-Computer Interaction",
+      "Information Retrieval"
+    ],
+    "specific_tags": [
+      "Físchlár-News",
+      "content-based video retrieval",
+      "broadcast news archival system",
+      "longitudinal user evaluation",
+      "incident diaries and interaction logs",
+      "iterative system design"
+    ]
+  },
+  {
+    "paper_id": "c861f410de62",
+    "broad_tags": [
+      "Human-Computer Interaction",
+      "Computer Vision"
+    ],
+    "specific_tags": [
+      "mobile interaction design",
+      "personal photo management",
+      "content-based image analysis",
+      "context-aware photo annotation",
+      "automatic photo organization",
+      "camera phone interfaces"
+    ]
+  },
+  {
+    "paper_id": "ffc7f2a24cc1",
+    "broad_tags": [
+      "Education",
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "teletandem second language learning",
+      "L2L reflection tool",
+      "automated conversation metrics",
+      "Zoom transcript analysis",
+      "timestamped video playback",
+      "French and English undergraduate learners"
+    ]
+  },
+  {
+    "paper_id": "d06162f5d978",
+    "broad_tags": [
+      "Education",
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "tandem telecollaboration",
+      "second language learning",
+      "conversational volatility metric",
+      "L2 Learning system",
+      "videoconferencing interaction analysis",
+      "French and English speaking dynamics"
+    ]
+  },
+  {
+    "paper_id": "7f411fab0b85",
+    "broad_tags": [
+      "Networks & IoT",
+      "Health Informatics",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "activities of daily living detection",
+      "in-home IoT sensors",
+      "older adult independent living",
+      "NEX monitoring system",
+      "association rule mining",
+      "action research cycle trial"
+    ]
+  },
+  {
+    "paper_id": "13d38b44be1d",
+    "broad_tags": [
+      "Environmental Engineering",
+      "Networks & IoT"
+    ],
+    "specific_tags": [
+      "subsurface landfill gas migration",
+      "methane and carbon dioxide monitoring",
+      "autonomous in situ sensing platform",
+      "perimeter borehole wells",
+      "cloud telemetry and web dashboard",
+      "greenhouse gas compliance monitoring"
+    ]
+  },
+  {
+    "paper_id": "b7d20b24f05c",
+    "broad_tags": [
+      "Artificial Intelligence",
+      "Human-Computer Interaction",
+      "Human Rights Law"
+    ],
+    "specific_tags": [
+      "AI-based cyberbullying interventions",
+      "proactive content moderation",
+      "UN Convention on the Rights of the Child",
+      "youth social norms",
+      "children's digital rights",
+      "Irish youth focus groups"
+    ]
+  },
+  {
+    "paper_id": "e1ca95b246f4",
+    "broad_tags": [
+      "Networks & IoT",
+      "Artificial Intelligence"
+    ],
+    "specific_tags": [
+      "vehicular networks",
+      "fuzzy logic systems",
+      "5G-enabled vehicular networks",
+      "non-deterministic network modeling",
+      "intelligent transportation systems"
+    ]
+  },
+  {
+    "paper_id": "ae54196d2b19",
+    "broad_tags": [
+      "Networks & IoT"
+    ],
+    "specific_tags": [
+      "vehicular ad-hoc networks",
+      "VANET clustering algorithms",
+      "heterogeneous wireless architectures",
+      "smart cities and roads",
+      "network scalability and stability"
+    ]
+  },
+  {
+    "paper_id": "408b6ba0177c",
+    "broad_tags": [
+      "Networks & IoT"
+    ],
+    "specific_tags": [
+      "5G-enabled vehicular ad-hoc networks",
+      "VANET clustering schemes",
+      "heterogeneous wireless networks",
+      "smart cities infrastructure",
+      "clustering performance assessment"
+    ]
+  },
+  {
+    "paper_id": "705ff09307fa",
+    "broad_tags": [
+      "Artificial Intelligence",
+      "Criminal Law & Criminology",
+      "Ethics"
+    ],
+    "specific_tags": [
+      "recidivism risk prediction",
+      "trustworthy AI framework",
+      "algorithmic fairness and transparency",
+      "criminal justice AI accountability",
+      "privacy and data protection",
+      "systematic literature review"
+    ]
+  },
+  {
+    "paper_id": "1a5d4241f350",
+    "broad_tags": [
+      "Human-Computer Interaction",
+      "Multimedia Systems"
+    ],
+    "specific_tags": [
+      "mulsemedia systems",
+      "multiple sensorial media",
+      "multi-media multi-sense interaction",
+      "layered sensory stimulation",
+      "wearable sensory devices"
+    ]
+  },
+  {
+    "paper_id": "957a68962e89",
+    "broad_tags": [
+      "Sports Science & Nutrition"
+    ],
+    "specific_tags": [
+      "carbohydrate loading",
+      "female team sport players",
+      "Loughborough Intermittent Shuttle Test",
+      "simulated soccer match protocol",
+      "sprint and cognitive performance",
+      "double-blind crossover trial"
+    ]
+  },
+  {
+    "paper_id": "593361c5ccb1",
+    "broad_tags": [
+      "Environmental Science",
+      "Data Management & Information Science"
+    ],
+    "specific_tags": [
+      "FAIR data principles",
+      "micrometeorological data",
+      "FAIR Micromet Portal",
+      "standardized metadata workflows",
+      "persistent dataset identifiers",
+      "CA20108 COST Action"
+    ]
+  },
+  {
+    "paper_id": "073185ff88ca",
+    "broad_tags": [
+      "Sports Science & Nutrition",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "rugby sevens",
+      "GPS match activity tracking",
+      "movement category velocity thresholds",
+      "spectral clustering",
+      "elbow method",
+      "gender-specific speed zones"
+    ]
+  },
+  {
+    "paper_id": "5ee64f40f67d",
+    "broad_tags": [
+      "Sports Science & Nutrition",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "actual and perceived motor competence",
+      "Test of Gross Motor Development",
+      "Victorian Fundamental Motor Skills Manual",
+      "Pictorial Scale of Perceived Movement Skill Competence",
+      "machine learning classification",
+      "Irish pediatric motor dataset"
+    ]
+  },
+  {
+    "paper_id": "eed5bb782cd5",
+    "broad_tags": [
+      "Sports Science & Nutrition"
+    ],
+    "specific_tags": [
+      "rugby sevens",
+      "key performance indicators",
+      "sports performance analysis",
+      "operational KPI definitions",
+      "match outcome metrics",
+      "systematic review"
+    ]
+  },
+  {
+    "paper_id": "377ac8080380",
+    "broad_tags": [
+      "Education",
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "serious games design",
+      "abstraction versus realism",
+      "cognitive load and situated learning",
+      "FLIGBY leadership game",
+      "Cipher language-learning game",
+      "contextual skill transfer"
+    ]
+  },
+  {
+    "paper_id": "a06009e3a1ee",
+    "broad_tags": [
+      "Education",
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "computer-assisted language learning",
+      "game-based language learning",
+      "dyslexic learners",
+      "Irish-medium education",
+      "inclusive educational technology",
+      "English language pilot study"
+    ]
+  },
+  {
+    "paper_id": "4bd47044ea29",
+    "broad_tags": [
+      "Education",
+      "Linguistics"
+    ],
+    "specific_tags": [
+      "computer-assisted language learning",
+      "less commonly taught languages",
+      "endangered languages",
+      "Irish Maltese and Jamaican Creole",
+      "Japanese primary education in Ireland",
+      "person-centred CALL methodologies"
+    ]
+  },
+  {
+    "paper_id": "796c0737fa39",
+    "broad_tags": [
+      "Education",
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "Cipher VR",
+      "game-based language learning",
+      "virtual reality immersion",
+      "indigenous and endangered languages",
+      "Irish language learning",
+      "socio-cultural learner-centric design"
+    ]
+  },
+  {
+    "paper_id": "642022ea4ce1",
+    "broad_tags": [
+      "Education",
+      "Artificial Intelligence"
+    ],
+    "specific_tags": [
+      "computer-assisted language learning",
+      "text-to-speech AI",
+      "dyslexic learners",
+      "Irish Cipher game",
+      "cognitive load reduction",
+      "inclusive language education"
+    ]
+  },
+  {
+    "paper_id": "f5762ed52891",
+    "broad_tags": [
+      "Education",
+      "Artificial Intelligence"
+    ],
+    "specific_tags": [
+      "computer-assisted language learning",
+      "natural language processing",
+      "AI image generation",
+      "text-to-speech AI",
+      "Cipher language game",
+      "inclusive educational design"
+    ]
+  },
+  {
+    "paper_id": "870d69416a86",
+    "broad_tags": [
+      "Education",
+      "Artificial Intelligence"
+    ],
+    "specific_tags": [
+      "text-to-image generation",
+      "computer-assisted language learning",
+      "less commonly taught languages",
+      "context-specific visual aids",
+      "Cipher language game",
+      "AI bias and stereotype mitigation"
+    ]
+  },
+  {
+    "paper_id": "aaf1367008d4",
+    "broad_tags": [
+      "Education",
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "computer-assisted language learning",
+      "multidisciplinary co-creation",
+      "Irish game-based CALL",
+      "NLP and pedagogy integration",
+      "educational game development"
+    ]
+  },
+  {
+    "paper_id": "3cd424081cee",
+    "broad_tags": [
+      "Artificial Intelligence",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "explainable artificial intelligence",
+      "cognitively grounded explanation taxonomy",
+      "lifecycle-centric XAI architecture",
+      "tabular image and text modalities",
+      "fidelity completeness and stability metrics",
+      "XAI benchmark survey"
+    ]
+  },
+  {
+    "paper_id": "b208edc8a18a",
+    "broad_tags": [
+      "Distributed Systems",
+      "Data Management & Information Science"
+    ],
+    "specific_tags": [
+      "blockchain-based quality control",
+      "collaborative content generation",
+      "decentralized reputation scoring",
+      "semi-iterative quality algorithm",
+      "citation manipulation mitigation",
+      "PageRank and HITS baselines"
+    ]
+  },
+  {
+    "paper_id": "b7387013287f",
+    "broad_tags": [
+      "Natural Language Processing",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "crowdsourced paraphrase corpora",
+      "malicious worker detection",
+      "cheating behavior analysis",
+      "open-ended text quality assessment",
+      "crowdsourcing prompt design"
+    ]
+  },
+  {
+    "paper_id": "f35b41e47457",
+    "broad_tags": [
+      "Human-Computer Interaction",
+      "Urban Planning"
+    ],
+    "specific_tags": [
+      "BiciZen mobile app",
+      "citizen science crowdsourcing",
+      "urban bikeability",
+      "cycling infrastructure feedback",
+      "low-cycling urban contexts",
+      "stakeholder alignment"
+    ]
+  },
+  {
+    "paper_id": "abd744008802",
+    "broad_tags": [
+      "Machine Learning",
+      "Veterinary Epidemiology"
+    ],
+    "specific_tags": [
+      "bovine tuberculosis prediction",
+      "cattle movement network analysis",
+      "graph database features",
+      "PageRank and Louvain clustering",
+      "Random Forest with random under-sampling",
+      "Irish livestock biosecurity"
+    ]
+  },
+  {
+    "paper_id": "a60ca608c6c6",
+    "broad_tags": [
+      "Machine Learning",
+      "Finance"
+    ],
+    "specific_tags": [
+      "cryptocurrency price forecasting",
+      "MSPCIFormer",
+      "multi-scale patching transformer",
+      "channel-independent self-attention",
+      "volatile financial time series",
+      "non-linear temporal modeling"
+    ]
+  },
+  {
+    "paper_id": "319592bf8597",
+    "broad_tags": [
+      "Actuarial Science & Statistics",
+      "Finance"
+    ],
+    "specific_tags": [
+      "general insurance pricing",
+      "Bayesian hierarchical modeling",
+      "non-differential Berkson measurement error",
+      "Gustafson correction method",
+      "partial pooling",
+      "prior variance sensitivity analysis"
+    ]
+  },
+  {
+    "paper_id": "6eb6fcbbbd8a",
+    "broad_tags": [
+      "Finance",
+      "Artificial Intelligence"
+    ],
+    "specific_tags": [
+      "portfolio optimization",
+      "particle swarm optimization",
+      "dynamic asset clustering",
+      "cryptocurrency and stock portfolios",
+      "Sharpe and Sortino ratios",
+      "missing value and volatility handling"
+    ]
+  },
+  {
+    "paper_id": "1598fd5fa7f7",
+    "broad_tags": [
+      "Education",
+      "Data Science"
+    ],
+    "specific_tags": [
+      "introductory programming education",
+      "student learning behavior analytics",
+      "Principal Component Analysis",
+      "Random Matrix Theory",
+      "online learning log analysis",
+      "higher education dropout prevention"
+    ]
+  },
+  {
+    "paper_id": "a8b24acab756",
+    "broad_tags": [
+      "Computer Vision",
+      "Machine Learning",
+      "Dermatology"
+    ],
+    "specific_tags": [
+      "synthetic facial image generation",
+      "rosacea skin condition",
+      "StyleGAN fine-tuning",
+      "R1 regularization",
+      "limited medical imaging datasets",
+      "dermatologist qualitative evaluation"
+    ]
+  },
+  {
+    "paper_id": "872a0c1e891e",
+    "broad_tags": [
+      "Computer Vision",
+      "Machine Learning",
+      "Dermatology"
+    ],
+    "specific_tags": [
+      "synthetic facial image generation",
+      "rosacea skin condition",
+      "StyleGAN",
+      "R1 regularization",
+      "small-sample medical imaging",
+      "computer-aided dermatological diagnosis"
+    ]
+  },
+  {
+    "paper_id": "4e063cd3820a",
+    "broad_tags": [
+      "Education"
+    ],
+    "specific_tags": [
+      "computer-assisted language learning",
+      "growth mindset",
+      "students as partners",
+      "primary school Spanish instruction",
+      "Irish primary education",
+      "beginner language intervention"
+    ]
+  },
+  {
+    "paper_id": "107a7dfccda0",
+    "broad_tags": [
+      "Natural Language Processing",
+      "Education"
+    ],
+    "specific_tags": [
+      "intelligent computer-assisted language learning",
+      "Irish Word Bricks app",
+      "less-resourced languages",
+      "Irish morphological analyser",
+      "syntactic parser integration",
+      "NLP pipeline reuse"
+    ]
+  },
+  {
+    "paper_id": "54cf32b3b801",
+    "broad_tags": [
+      "Education",
+      "Linguistics"
+    ],
+    "specific_tags": [
+      "EUROCALL conferences",
+      "less commonly taught languages",
+      "computer-assisted language learning",
+      "EU language policy projects",
+      "longitudinal conference trend analysis"
+    ]
+  },
+  {
+    "paper_id": "8df41de16ae8",
+    "broad_tags": [
+      "Education"
+    ],
+    "specific_tags": [
+      "computer-assisted language learning",
+      "CALL normalisation",
+      "primary school language education",
+      "Leakey 3Ps framework",
+      "Bax normalisation framework",
+      "longitudinal classroom study"
+    ]
+  },
+  {
+    "paper_id": "25c7d2145769",
+    "broad_tags": [
+      "Education"
+    ],
+    "specific_tags": [
+      "introductory programming education",
+      "formative assessment quizzes",
+      "adaptive program comprehension model",
+      "multiple-choice programming assessments",
+      "common programming errors",
+      "student motivation and self-confidence"
+    ]
+  },
+  {
+    "paper_id": "820c1a68d0ff",
+    "broad_tags": [
+      "Education",
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "game-based language learning",
+      "Cipher Faoi Gheasa",
+      "Irish language learning",
+      "inverted ICALL error detection",
+      "primary school learners"
+    ]
+  },
+  {
+    "paper_id": "da761683a43d",
+    "broad_tags": [
+      "International Law",
+      "Gender Studies"
+    ],
+    "specific_tags": [
+      "United Nations Security Council",
+      "UNSC Resolution 2532",
+      "Women Peace and Security agenda",
+      "feminist international law",
+      "COVID-19 gendered impacts",
+      "crisis framework critique"
+    ]
+  },
+  {
+    "paper_id": "eee54ee45f7c",
+    "broad_tags": [
+      "International Law",
+      "Human Rights Law"
+    ],
+    "specific_tags": [
+      "CEDAW Committee",
+      "UN Security Council",
+      "women's rights in armed conflict",
+      "human rights treaty accountability",
+      "peacekeeping and sanctions",
+      "institutional synergy"
+    ]
+  },
+  {
+    "paper_id": "1c9d32b5460e",
+    "broad_tags": [
+      "Political Science",
+      "Gender Studies"
+    ],
+    "specific_tags": [
+      "political settlements framework",
+      "feminist and gender analysis",
+      "fragile and conflict-affected states",
+      "elite and non-elite exclusion",
+      "development programming",
+      "implicit gender norms"
+    ]
+  },
+  {
+    "paper_id": "7c5ec66b97f7",
+    "broad_tags": [
+      "Education",
+      "Human-Computer Interaction",
+      "Psychology"
+    ],
+    "specific_tags": [
+      "digital game-based learning",
+      "infinite leaderboards",
+      "Seven Spells maths game",
+      "maths anxiety",
+      "Irish primary school students",
+      "player competitiveness and enjoyment"
+    ]
+  },
+  {
+    "paper_id": "0853a657a22f",
+    "broad_tags": [
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "neural network calibration",
+      "subnetwork ensembling",
+      "data augmentation",
+      "convolutional neural networks",
+      "over-parameterized deep learning",
+      "safety-critical prediction reliability"
+    ]
+  },
+  {
+    "paper_id": "29f16ceda198",
+    "broad_tags": [
+      "Sociology",
+      "Gender Studies"
+    ],
+    "specific_tags": [
+      "scholarly peer review",
+      "gender bias in publishing",
+      "editorial decision processes",
+      "multidisciplinary journal analysis"
+    ]
+  },
+  {
+    "paper_id": "5d9914777c39",
+    "broad_tags": [
+      "Artificial Intelligence",
+      "Machine Learning"
+    ],
+    "specific_tags": [
+      "game AI agents",
+      "imitation learning",
+      "goal-oriented strategic planning",
+      "reinforcement learning",
+      "human-like motion modeling",
+      "believable computer-controlled opponents"
+    ]
+  },
+  {
+    "paper_id": "1a091b407f3b",
+    "broad_tags": [
+      "Software Engineering",
+      "Human-Computer Interaction"
+    ],
+    "specific_tags": [
+      "bug tracking gamification",
+      "application lifecycle management",
+      "auction-based reward mechanism",
+      "mean time to resolution",
+      "Monte Carlo simulation",
+      "developer engagement"
+    ]
+  },
+  {
+    "paper_id": "acb3aa0c549b",
+    "broad_tags": [
+      "Software Engineering"
+    ],
+    "specific_tags": [
+      "open-source software communities",
+      "proactive knowledge retention",
+      "contributor turnover",
+      "project knowledge loss",
+      "knowledge sharing and transfer"
+    ]
+  },
+  {
+    "paper_id": "eb0db3e3387c",
+    "broad_tags": [
+      "Software Engineering"
+    ],
+    "specific_tags": [
+      "continuous software engineering",
+      "microservices architecture",
+      "frequent software delivery",
+      "lead time reduction",
+      "industrial software development case study",
+      "agile and capability maturity frameworks"
+    ]
+  },
+  {
+    "paper_id": "b4147791f366",
+    "broad_tags": [
+      "Political Science",
+      "Gender Studies",
+      "History"
+    ],
+    "specific_tags": [
+      "Irish state gender regime",
+      "1950s Irish parliamentary debates",
+      "gender contract durability",
+      "economic modernization in Ireland",
+      "crisis-based gender regime negotiation"
+    ]
+  },
+  {
+    "paper_id": "cedf02523b06",
+    "broad_tags": [
+      "Political Science",
+      "Gender Studies"
+    ],
+    "specific_tags": [
+      "women's parliamentary representation",
+      "National Assembly of Abkhazia",
+      "de facto states of the Caucasus",
+      "single-mandate majoritarian electoral system",
+      "weak political party systems",
+      "2012 Abkhazian parliamentary election"
+    ]
+  },
+  {
+    "paper_id": "af35ebe60e9b",
+    "broad_tags": [
+      "Constitutional Law",
+      "EU Law",
+      "Environmental Law"
+    ],
+    "specific_tags": [
+      "eco-digital constitutionalism",
+      "digital sustainability principles",
+      "EU Declaration on Digital Rights and Principles",
+      "twin green and digital transition",
+      "EU member state socio-legal analysis",
+      "digital charters"
+    ]
+  },
+  {
+    "paper_id": "bd4df2015c91",
+    "broad_tags": [
+      "Constitutional Law",
+      "EU Law",
+      "Data Protection & Privacy Law"
+    ],
+    "specific_tags": [
+      "mass surveillance constitutionalization",
+      "Court of Justice of the European Union",
+      "post-Snowden strategic litigation",
+      "civil society advocacy",
+      "fundamental rights balancing",
+      "EU legislative inertia"
+    ]
+  },
+  {
+    "paper_id": "204aae1c1b4b",
+    "broad_tags": [
+      "Constitutional Law",
+      "EU Law"
+    ],
+    "specific_tags": [
+      "digital constitutionalism",
+      "European Declaration on Digital Rights and Principles",
+      "EU digital sovereignty",
+      "Internet bills of rights",
+      "EU digital transformation governance",
+      "legislative history analysis"
+    ]
+  }
+]
